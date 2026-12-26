@@ -1,0 +1,43 @@
+{
+  "site_title": "Daily Brief",
+  "news_window_hours": 36,
+  "news_max_per_feed": 20,
+  "research_window_days": 120,
+  "feeds": [
+    {"source": "New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"},
+    {"source": "New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"},
+    {"source": "Washington Post", "url": "https://feeds.washingtonpost.com/rss/national"},
+    {"source": "Washington Post", "url": "https://feeds.washingtonpost.com/rss/world"},
+    {"source": "Washington Post", "url": "https://feeds.washingtonpost.com/rss/politics"},
+    {"source": "Wall Street Journal", "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"},
+    {"source": "Wall Street Journal", "url": "https://feeds.content.dowjones.io/public/rss/RSSUSnews"},
+    {"source": "Wall Street Journal", "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness"},
+    {"source": "NPR", "url": "https://feeds.npr.org/1001/rss.xml"},
+    {"source": "CNN", "url": "https://news.google.com/rss/search?q=when:1d+site:cnn.com&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Fox News", "url": "https://moxie.foxnews.com/google-publisher/latest.xml"},
+    {"source": "NBC News", "url": "https://feeds.nbcnews.com/nbcnews/public/news"},
+    {"source": "CBS News", "url": "https://www.cbsnews.com/latest/rss/main"},
+    {"source": "ABC News", "url": "https://abcnews.go.com/abcnews/topstories"},
+    {"source": "USA Today", "url": "https://news.google.com/rss/search?q=when:1d+site:usatoday.com&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Los Angeles Times", "url": "https://www.latimes.com/world-nation/rss2.0.xml"},
+    {"source": "Politico", "url": "https://rss.politico.com/politics-news.xml"},
+    {"source": "Bloomberg", "url": "https://feeds.bloomberg.com/politics/news.rss"},
+    {"source": "Bloomberg", "url": "https://feeds.bloomberg.com/markets/news.rss"},
+    {"source": "The Atlantic", "url": "https://www.theatlantic.com/feed/all/"},
+    {"source": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/headlines"},
+    {"source": "Axios", "url": "https://api.axios.com/feed/"},
+    {"source": "Associated Press", "url": "https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "Reuters", "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en"},
+    {"source": "BBC", "url": "https://feeds.bbci.co.uk/news/rss.xml"},
+    {"source": "BBC", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"source": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml"}
+  ],
+  "authors": [
+    {"name": "Eli Vlaisavljevich", "openalex_id": "A5071475167"},
+    {"name": "Ning Lu", "openalex_id": "A5080111125"},
+    {"name": "Sarah Duclos", "openalex_id": "A5033413685"},
+    {"name": "Rehman Ali", "openalex_id": "A5044539145"},
+    {"name": "Jeremy Dahl", "openalex_id": "A5091413823"},
+    {"name": "Michael Oelze", "openalex_id": "A5004000426"}
+  ]
+}

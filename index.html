@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Brief</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1b1b1a; --muted: #6a6862; --rule: #dcd8ce;
+    --accent: #9b2c1f; --chip: #ece8de; --chip-on: #1b1b1a; --chip-on-ink: #ffffff; --mark: #fff1b8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --card: #1e1e1c; --ink: #ecebe6; --muted: #9d9a92; --rule: #34332f;
+      --accent: #f0907f; --chip: #2a2926; --chip-on: #ecebe6; --chip-on-ink: #151514; --mark: #4a4016;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  a:hover h2, a:hover h3, a:hover .lead-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px 60px; }
+  header { border-bottom: 3px double var(--ink); padding: 26px 0 14px; margin-bottom: 18px;
+           display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+  header h1 { font: 700 38px/1 Georgia, "Times New Roman", serif; margin: 0; letter-spacing: -0.5px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .note { font: italic 17px/1.45 Georgia, serif; color: var(--muted); margin: 0 0 18px; }
+  .stale { background: var(--mark); padding: 8px 12px; border-radius: 6px; font-size: 14px; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .section-head { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+                  color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 0 0 4px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 6px; }
+  .chip { border: 0; background: var(--chip); color: var(--ink); font: inherit; font-size: 13px;
+          padding: 4px 11px; border-radius: 999px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-ink); }
+  article { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .kicker { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; display: flex; flex-wrap: wrap; gap: 4px 8px; }
+  .kicker .src { font-weight: 700; color: var(--ink); }
+  .kicker .topic { color: var(--accent); font-weight: 600; }
+  h2, h3 { font-family: Georgia, "Times New Roman", serif; margin: 0 0 6px; font-weight: 700; }
+  h2 { font-size: 21px; line-height: 1.28; }
+  article.lead { padding-top: 14px; }
+  .lead-title { font: 700 34px/1.15 Georgia, serif; margin: 0 0 10px; letter-spacing: -0.3px; }
+  article.lead p.sum { font-size: 18px; }
+  h3 { font-size: 17px; line-height: 1.32; }
+  p.sum { margin: 0; color: var(--ink); opacity: 0.88; }
+  .also { margin-top: 7px; font-size: 13px; color: var(--muted); }
+  .also a { text-decoration: underline; text-underline-offset: 2px; }
+  .paper .authors { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+  .paper .authors b { color: var(--ink); background: var(--mark); padding: 0 3px; border-radius: 3px; font-weight: 600; }
+  .paper p.sum { font-size: 14.5px; }
+  .empty { color: var(--muted); padding: 30px 0; }
+  footer { margin-top: 30px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title">Daily Brief</h1>
+    <div class="meta"><span id="today"></span> · <span id="updated"></span></div>
+  </header>
+  <div id="stale" class="stale" hidden></div>
+  <p id="note" class="note" hidden></p>
+  <div class="grid">
+    <main>
+      <div class="section-head">News</div>
+      <div id="chips" class="chips"></div>
+      <div id="news"></div>
+    </main>
+    <aside>
+      <div class="section-head">Research from people you follow</div>
+      <div id="research"></div>
+    </aside>
+  </div>
+  <footer>Headlines and links belong to their publishers. Summaries are written by an AI from the feed text and may contain mistakes, so follow the link before relying on one.</footer>
+</div>
+
+<script src="data/articles.js"></script>
+<script>
+(function () {
+  var D = window.SITE_DATA;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function safeLink(url, child) {
+    var a = el("a");
+    if (/^https?:\/\//i.test(url || "")) { a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    if (child) a.appendChild(child);
+    return a;
+  }
+  function ago(iso) {
+    var mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (isNaN(mins)) return "";
+    if (mins < 1) return "just now";
+    if (mins < 60) return mins + " min ago";
+    if (mins < 60 * 36) return Math.round(mins / 60) + " hr ago";
+    return Math.round(mins / 1440) + " days ago";
+  }
+
+  $("today").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+
+  if (!D) {
+    $("news").appendChild(el("p", "empty", "No data yet. Run:  py pipeline.py fetch  then  py pipeline.py build"));
+    return;
+  }
+
+  document.title = D.title;
+  $("title").textContent = D.title;
+  $("updated").textContent = "updated " + ago(D.updated);
+  var ageHours = (Date.now() - new Date(D.updated).getTime()) / 3600000;
+  if (ageHours > 18) {
+    $("stale").hidden = false;
+    $("stale").textContent = "This page was last refreshed " + ago(D.updated) + ". The scheduled task only runs while the Claude app is open.";
+  } else if (!D.curated) {
+    $("stale").hidden = false;
+    $("stale").textContent = "Showing the most recent headlines without AI selection.";
+  }
+  if (D.note) { $("note").hidden = false; $("note").textContent = D.note; }
+
+  // News, with topic filter chips
+  var topics = [];
+  D.news.forEach(function (n) { if (n.topic && topics.indexOf(n.topic) < 0) topics.push(n.topic); });
+  var active = "All";
+
+  function renderNews() {
+    var box = $("news");
+    box.textContent = "";
+    var list = D.news.filter(function (n) { return active === "All" || n.topic === active; });
+    if (!list.length) box.appendChild(el("p", "empty", "No stories."));
+    list.forEach(function (n, i) {
+      var lead = i === 0 && active === "All";
+      var art = el("article", lead ? "lead" : "");
+      var k = el("div", "kicker");
+      k.appendChild(el("span", "src", n.source));
+      if (n.topic) k.appendChild(el("span", "topic", n.topic));
+      k.appendChild(el("span", "", ago(n.published)));
+      art.appendChild(k);
+      art.appendChild(safeLink(n.url, lead ? el("div", "lead-title", n.title) : el("h2", "", n.title)));
+      if (n.summary) art.appendChild(el("p", "sum", n.summary));
+      if (n.also && n.also.length) {
+        var also = el("div", "also", "Also covered by ");
+        n.also.forEach(function (a, j) {
+          if (j) also.appendChild(document.createTextNode(", "));
+          also.appendChild(safeLink(a.url, document.createTextNode(a.source)));
+        });
+        art.appendChild(also);
+      }
+      box.appendChild(art);
+    });
+  }
+  function renderChips() {
+    var box = $("chips");
+    box.textContent = "";
+    if (topics.length < 2) return;
+    ["All"].concat(topics).forEach(function (t) {
+      var b = el("button", "chip", t);
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(t === active));
+      b.onclick = function () { active = t; renderChips(); renderNews(); };
+      box.appendChild(b);
+    });
+  }
+  renderChips();
+  renderNews();
+
+  // Research
+  var rbox = $("research");
+  if (!D.research.length) rbox.appendChild(el("p", "empty", "No recent papers."));
+  D.research.forEach(function (p) {
+    var art = el("article", "paper");
+    var k = el("div", "kicker");
+    if (p.venue) k.appendChild(el("span", "src", p.venue));
+    k.appendChild(el("span", "", new Date(p.published + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })));
+    if (p.type && p.type !== "article") k.appendChild(el("span", "topic", p.type.replace(/-/g, " ")));
+    art.appendChild(k);
+    art.appendChild(safeLink(p.url, el("h3", "", p.title)));
+    var au = el("p", "authors");
+    (p.authors || []).forEach(function (name, j) {
+      if (j) au.appendChild(document.createTextNode(", "));
+      var last = name.split(" ").pop().toLowerCase();
+      var mine = (p.followed_authors || []).some(function (f) { return f.split(" ").pop().toLowerCase() === last; });
+      au.appendChild(mine ? el("b", "", name) : document.createTextNode(name));
+    });
+    art.appendChild(au);
+    if (p.summary) art.appendChild(el("p", "sum", p.summary));
+    rbox.appendChild(art);
+  });
+})();
+</script>
+</body>
+</html>
