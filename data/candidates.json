@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T03:40+00:00",
+ "fetched": "2026-12-27T04:06+00:00",
  "feed_report": [
   {
    "source": "New York Times",
@@ -69,12 +69,12 @@
   {
    "source": "ABC News",
    "url": "https://abcnews.go.com/abcnews/topstories",
-   "status": "11 items"
+   "status": "10 items"
   },
   {
    "source": "USA Today",
    "url": "https://news.google.com/rss/search?q=when:1d+site:usatoday.com&hl=en-US&gl=US&ceid=US:en",
-   "status": "20 items"
+   "status": "FAILED: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Los Angeles Times",
@@ -140,6 +140,69 @@
  "research_status": "ok",
  "news": [
   {
+   "id": "ne4c792dd4b",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "\"48 Hours\" show schedule",
+   "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+   "published": "2026-12-27T04:00+00:00",
+   "description": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense."
+  },
+  {
+   "id": "ndb68cdc77b",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "This week on \"Sunday Morning\" (Dec. 27)",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+   "published": "2026-12-27T03:59+00:00",
+   "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley."
+  },
+  {
+   "id": "ndbb963a23e",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+   "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+   "published": "2026-12-27T03:58+00:00",
+   "description": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery."
+  },
+  {
+   "id": "n56d853bec7",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Hurricanes score game's last 6 goals, rout Penguins",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUhrSV93a0MtSUVNQm91eDdJQkFhWTZiaFBBeEhvX1VscktiQXEzeC1lbUFreTI4U2p6U1l4UTBoNVlDcXlaWXhwWk55TmJNbmR1UkY3LVhncjRsVlI3c1hhZTFhRXVVNW92ZzBUUnVQSmpCM2p2Ri1hcWhmdXlpSUtOZWVYTVFEMkxLYnJKZWdVOFQxTi00WGUyekhEZTJNRFRR?oc=5",
+   "published": "2026-12-27T03:47+00:00",
+   "description": ""
+  },
+  {
+   "id": "n83682c938e",
+   "kind": "news",
+   "source": "Fox News",
+   "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
+   "url": "https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away",
+   "published": "2026-12-27T03:45+00:00",
+   "description": "Pitt defensive tackle Josh Pittman delivered a bizarre Superman-style punch during a scuffle in the final seconds of the Fenway Bowl at Fenway Park."
+  },
+  {
+   "id": "n719fcdb6e1",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "published": "2026-12-27T03:44+00:00",
+   "description": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene."
+  },
+  {
+   "id": "n56dbd99e82",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Pavel Zacha powers Bruins past Islanders to snap skid",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFBTmdHMFFXM3lWMkl6bVNKM19pc04wTTJyWkMwRkRtT05yWFh5R2pJYUMxY0tNd3NIUkJJbzJZNFBMZ2NILUMyano5WHVhTDhqQVFoeWREcnZiQUN3TkdOZ19LQTh0LXFWWWgtVVV3SWxUWWxUZExublJmVWw2VnVELWRMRjBIMm40LW1fMGdyR0VFaUROcTBMRWJ3Q1JaUHZxTQ?oc=5",
+   "published": "2026-12-27T03:36+00:00",
+   "description": ""
+  },
+  {
    "id": "nb1cff001bb",
    "kind": "news",
    "source": "CNN",
@@ -149,13 +212,22 @@
    "description": ""
   },
   {
-   "id": "n56dbd99e82",
+   "id": "n2e3de16adc",
    "kind": "news",
-   "source": "Reuters",
-   "title": "Pavel Zacha powers Bruins past Islanders to snap skid",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFBTmdHMFFXM3lWMkl6bVNKM19pc04wTTJyWkMwRkRtT05yWFh5R2pJYUMxY0tNd3NIUkJJbzJZNFBMZ2NILUMyano5WHVhTDhqQVFoeWREcnZiQUN3TkdOZ19LQTh0LXFWWWgtVVV3SWxUWWxUZExublJmVWw2VnVELWRMRjBIMm40LW1fMGdyR0VFaUROcTBMRWJ3Q1JaUHZxTQ?oc=5",
+   "source": "Al Jazeera",
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "published": "2026-12-27T03:21+00:00",
+   "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce."
+  },
+  {
+   "id": "nd02be9b988",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
    "published": "2026-12-27T03:11+00:00",
-   "description": ""
+   "description": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says."
   },
   {
    "id": "nd0ed668f2c",
@@ -203,6 +275,15 @@
    "description": ""
   },
   {
+   "id": "nd17fb8af45",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "NHL Scores, News & Stats | Latest NHL News",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
+   "published": "2026-12-27T02:53+00:00",
+   "description": ""
+  },
+  {
    "id": "n728765feb1",
    "kind": "news",
    "source": "CBS News",
@@ -218,6 +299,15 @@
    "title": "Forsberg breaks 3rd-period tie in the Predators’ 3-1 win over the Red Wings",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnAtbnhIVkhrWFlfSVZPbl95eUtOcC1tb1BMV09uVFpGelkzQWV6SmU4OE5WZUhVSC1wR19zZnh0LVdwU3VscnpweHBjbnlsSWo3eXNWOXFjSW10QXdiMi1mVDlyY3l0UUp5bjhIalJFVFZOTE44YUhCbzNaM09iWDhGZFhXMW5EMUlZVDJn?oc=5",
    "published": "2026-12-27T02:50+00:00",
+   "description": ""
+  },
+  {
+   "id": "naa5e29ca4c",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+   "published": "2026-12-27T02:43+00:00",
    "description": ""
   },
   {
@@ -336,15 +426,6 @@
    "url": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
    "published": "2026-12-27T02:11+00:00",
    "description": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports."
-  },
-  {
-   "id": "n5a51d5754a",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "The Rams went all in on a Super Bowl. How did it go so wrong?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUJ6LXp2dmRXLTNsbzJfZmhwLUgtV3N4QU8yTkRtbDl1MXk5RWZRQzNOM19BODJLZWZTWV90X2tHbk9pZmRGZl9tbUVhX0xQOHgtb2s0QnU3aFk3QVN5ZXpFMEVHVjh2ZldEaVgyUEZwZDZFT0FqTlVWcFRIekVIYVNaWHBmbEc3dzhGYUJMS25fbjkwc3pRN3hXdjAzQm11SmpUeFZHUjRLcEd0VHc?oc=5",
-   "published": "2026-12-27T02:10+00:00",
-   "description": ""
   },
   {
    "id": "ne3bdc3359e",
@@ -707,15 +788,6 @@
    "description": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month."
   },
   {
-   "id": "nc019961a83",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Kailyn Lowry opens up on low 'Teen Mom 2,' '16 and Pregnant' paychecks",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkg5UENkNDJabXp5Vk9sTDdrbzItNVpGRUVpVVV6a3oxOUZLWXpBZTd6b2Q0ZEotcFY0SGJ1cTlBT0xTdEVkRWdXejc0MGtaeDZ1QUp4MW9sb1o5MGh4eTNDR1JfUG51V1NPV2RKMHJXQ2N2aGRDT0cyano1MXRsc2FhWDhPOXh5b25CV0FUQ04tWVlxX29RUXRUXzhqdW41VDBBZkFGekhVTmdpN1owa3hjVUhJRTI0WUJQRURicnQydw?oc=5",
-   "published": "2026-12-26T23:55+00:00",
-   "description": ""
-  },
-  {
    "id": "nd8efb1a48a",
    "kind": "news",
    "source": "Al Jazeera",
@@ -759,15 +831,6 @@
    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T23:41+00:00",
    "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
-  },
-  {
-   "id": "n3780ae49c3",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Tampa Bay Lightning at Florida Panthers odds, picks and predictions",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkh3a3JNLW5jMnBld0RqWGdqSlpacHNPT3lNVUk0dDl5SXNHMVdoRlVwLWQ3NV9UNUE2YTN6alUtRTY0dmJGYk1vck5UWEVBbVRKNjVxNEVKMU9pY0V1UWd5bHd5R2ZORkpibDRDbFJ2R1UxM0tqU25ZTzFsNTJHVnV0SS10OTB2ekpOa21VN3lwbXF2cjBUb2d6a25hcEhzcnA1XzY5LWN1dUhGeTdqZTZjVnR3N3JXTFEtdENGbjB2bTg?oc=5",
-   "published": "2026-12-26T23:40+00:00",
-   "description": ""
   },
   {
    "id": "ne591cc2674",
@@ -849,15 +912,6 @@
    "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
    "published": "2026-12-26T23:25+00:00",
    "description": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull."
-  },
-  {
-   "id": "nbb782ed423",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "World juniors hockey schedule, USA roster and how to watch",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFFGN1JyemxfT1EtdVpaQ2ZVZkZ4c252WTFVMWF0R2hsVnhaT3VuVEdYTkNvTS1QbzRuc3FjdWdCR1drUEZydG9jZ0dod1NwLXVPUm10N0NwVnprU3Bpb2VYcEFBb2FYTUQzeGYwWUE1Y09VNFNlRXlJOC00Q3Z1VWZSbk9YVklreFdvMjNCQndvV3ZHZ1ktYTZSYU5zZk4ta1pVeTVBR3ctdkIyNnk4M1Vra2FyLXpRU2lERlE2WQ?oc=5",
-   "published": "2026-12-26T23:24+00:00",
-   "description": ""
   },
   {
    "id": "ndfd65db1c3",
@@ -986,15 +1040,6 @@
    "description": "Northwestern and Virginia coaches resorted to walkie-talkies and signals after a headset outage hit the Pinstripe Bowl in the Bronx with two minutes left."
   },
   {
-   "id": "ncee7e9d391",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Demi Moore shares Christmas photos with 3 daughters and granddaughter",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdmZrZHNaaThhbmhQQkVNNE5JUjdpeGtGZ1JTVFJHU2FXbFZwWmxJMTVjTmtwdjVDYm9LRVF6S1NsVGcxNV9PTE5mcWRXS3RYRnp6eUNkRlpRbWd6TUVnYmJEanBqZlI1dDVGLWI3eGlNLUdPWDRweUxKZjYtZjFBOFo4a2hGaEsycWlybmlzV1RIdGM0RzMzb2h4Vm1lZUYwbFF4NFJ5VDJFRUt3NGFRZzhwcE1TTlF5c3Q0ajZQOHdpRTRoSHc?oc=5",
-   "published": "2026-12-26T22:50+00:00",
-   "description": ""
-  },
-  {
    "id": "n2275569f25",
    "kind": "news",
    "source": "Associated Press",
@@ -1020,15 +1065,6 @@
    "url": "https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific",
    "published": "2026-12-26T22:36+00:00",
    "description": "Three children and a woman were found dead in their St. Petersburg apartment after a 911 caller said he killed his family, police said."
-  },
-  {
-   "id": "nfa8d5f87e4",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Bowl game schedule today: Previewing five college football bowls on Dec. 26",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJhM2tFQVBKRkdoTFZTcHgzNUhnWGxhbk1IT0ZUclQtRm40aVdwSDlydmxLOHo4WHJ5VUxwcVIzSmVQTmNPY1VyUG9GVmtVNW80czNxdDlRSmUwaXZZVHBJc1ZyWXZxZ1dhODRqclBKb3oxLXNxelZqSEF1YjRBVWxBQ1B3SkVGamQxUDIwd1RKRTNlV3E5cFlVX1dxY1pPNXRfQmVzWE5EQXpqTFRTbnZkakI3M0tS?oc=5",
-   "published": "2026-12-26T22:35+00:00",
-   "description": ""
   },
   {
    "id": "n7a829a80c4",
@@ -1085,24 +1121,6 @@
    "description": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan."
   },
   {
-   "id": "n79dfde9fc3",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "King Charles, Idris Elba reveal personal stories in Netflix's 'The Trust'",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcThLbW9JWDkwcENILXN3RlpEbkhCcnFCZzV2YkJYMmlqZlBaMl9Pdm9wQ1RPWEtfd2RDTlJQcGRlbGowZU52ZGV2WFlVMUtyREdHcm5ISzc2T1paYnNGd1I2aV9PbDNyZllzMDhVdGY1MWxRNHJKTmNCMlRVVkVVSThuaDFlcndnRVYwbmdXZG0tN1ppS05EcHBUdlZTd0V3dDYwVlZ2QWxnRENvaFktZGpzZC1abk85?oc=5",
-   "published": "2026-12-26T22:27+00:00",
-   "description": ""
-  },
-  {
-   "id": "n38974d0273",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Rams’ failed QB sneak changed everything vs. Seahawks",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa2RHWEhOTTM1em00eTdDakdZdnVaZFZwdUxGYzZaS2I2eTQ2MmtzelM2aThEZmhQZWNBekR4dFlHaF9NcDVtYjRydEQxdDRyZHdoWVNaTVotejRQbzFUQWdjY01TM19WR0RJOENPVVVnb3FYbFpqcUVxVGx4eHVtZFJtQU9pdld2SUYtTGFXakhuWE1iQ2RMUENvbE4xelJwVzZ5OG1HdTBUQUN2RkhZVXhaNDhCMWtTbEU5dVBVLWh3VWxtSU1UZzNR?oc=5",
-   "published": "2026-12-26T22:27+00:00",
-   "description": ""
-  },
-  {
    "id": "nda28116f64",
    "kind": "news",
    "source": "New York Times",
@@ -1119,15 +1137,6 @@
    "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
    "published": "2026-12-26T22:24+00:00",
    "description": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff."
-  },
-  {
-   "id": "nf16a69a816",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Green Bay Packers Sports News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VV0FRMVY1YUJicWpFU01WQnE3cjQyZE1WWjJZUkNpcTVIMDJ1elQ3T2xydGQzd2JocC14ME5wMG9yNkJ6YktQVEk1bWdDOUZmQllSVmpHUkhDbE5Gc25TUl9BRQ?oc=5",
-   "published": "2026-12-26T22:19+00:00",
-   "description": ""
   },
   {
    "id": "nf044fd528d",
@@ -1175,24 +1184,6 @@
    "description": ""
   },
   {
-   "id": "nb199027387",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Zaire Franklin says he's 'never played dirty,' has gotten threats after Kyle Monangai injury",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV19yLUpaYTZEZnJFTDZBOVlRWjlSQWFvTzJKaWVLMVNKQk9BaVdTemxzM05lOVlmenFFQ201OUxqTTFQQk9PNWd4clUzMGZoUWxqSDgzT1NBTXdXLUNZd2dyRVRPVWF4WWtOMEgtekRaVFh4S08xWFduNlp2TlFNZC1JYV8wdXdJT2M2WDNvYU5qMTRmQ3E2QjNNalpOenpENGVhNDRtTHpNS1dIb09YQllkQXVqbFJ1Wjk2ZEJMem92aEhBaTBaUXFOZW9DTlJVQTNiTmMtYw?oc=5",
-   "published": "2026-12-26T22:00+00:00",
-   "description": ""
-  },
-  {
-   "id": "nd81e57eefc",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5",
-   "published": "2026-12-26T22:00+00:00",
-   "description": ""
-  },
-  {
    "id": "n658760ca5f",
    "kind": "news",
    "source": "BBC",
@@ -1211,33 +1202,6 @@
    "description": "President Donald Trump told Axios on Wednesday that he is \"thinking\" about resuming operations, but \"nothing urgent. Nothing quick.\""
   },
   {
-   "id": "ndb68cdc77b",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "published": "2026-12-26T21:55+00:00",
-   "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley."
-  },
-  {
-   "id": "nbc6925d6af",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Washington Commanders Sports News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSejBDSnAydHppWTBYMDNyNlFLcEFFQmVLV1FuamJULXlDbkRLUVBsT2xwd3pTTGJ6NDlKblBheTc2SnFtTEZHYXZQVlY5YU5GZGRodVlJX0J2VGY0VGx3VUl6SVZERTEw?oc=5",
-   "published": "2026-12-26T21:54+00:00",
-   "description": ""
-  },
-  {
-   "id": "n207768d3b0",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Houston Texans Sports News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vbmo2VnRsMGxBaEtvQVF5MDRjOThoSUtxanU5TFBzMUhvMTBCZm5wNjhPZEJQaEQ4blJPR0ZYbW5RdU41enZsWjhGckNlNE9DcHdyS0cxT04wNkstV1Jz?oc=5",
-   "published": "2026-12-26T21:51+00:00",
-   "description": ""
-  },
-  {
    "id": "n8895e8d3bb",
    "kind": "news",
    "source": "Reuters",
@@ -1254,24 +1218,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
    "published": "2026-12-26T21:44+00:00",
    "description": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks."
-  },
-  {
-   "id": "nf73b8757d6",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Brewing nor'easter could 'intensify explosively,' driving rain and wind",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEZtS0tjT1hMQ2t3a1E2WklVYW13OGNXcHNMNEliRGtWZHpqSWZKeDFZVVFEYXVXcUV5QTFHWFF0MnRYR2lHaDhIbXRWUUVXUUJpRXZSbGhrQ1o4X0UzbEFxRm1BRDgtZ3Q4N2tKQ1JFSS1Id212LXNwWFJKYUFrUnZfR1l2eUROT2xRQTY1cjU2czFsWER4alhFZktOZ3V0QXBQR3pQdG5IdktlOHc?oc=5",
-   "published": "2026-12-26T21:41+00:00",
-   "description": ""
-  },
-  {
-   "id": "n3edd02f186",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Agent Drew Rosenhaus comes to Zaire Franklin’s defense after 'dirty' hit on Kyle Monangai",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDVrbUdGRzl5RXlMdVhkcDJGeW1ZNjJZOGs4Ujg4bVc1OHZyYkluVFl5NEFyamJyZmRJUFo3Q2tkX09TanpiLTZoSm9TUUt1MEFMOG9iS1Y3UEJRWjltOWF3c3hvQnNrR25GbGd5Wm5jb2RDdDJRMUFrVHUteTFDbU9fdHdxX3hqY1g0VTNpNllnVm9EamJhclgtWEdnVE1LTnhGaXh0NG0xZTBiLWdSaG12SG5uZkZVc3EtWVAzWkU1ZFRaVm9xVWtzYUM2dw?oc=5",
-   "published": "2026-12-26T21:40+00:00",
-   "description": ""
   },
   {
    "id": "n5ae874156d",
@@ -1310,51 +1256,6 @@
    "description": ""
   },
   {
-   "id": "n710d9fee21",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "OSCE agrees four-year plan for future chairs, Switzerland says",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlXLUFWdllud2hXUEhoXzFPRW8ybjZJNnFGWl8wWk5idnk1S2JmUFU2TV9YTEY5RVlnS013LTQ2WHBDSGVCaDEzU3Jyb2daTjFBMlhFWGhkazRpUFJyV0VOSnpiODZ0RnhHZElHT2RQUGpuRkNFSnpOVHlYc19OWTlTdGNvMmtFZ3lhTTIydHVPMjdOR3hIMS1HUnI3OVk2?oc=5",
-   "published": "2026-12-26T21:35+00:00",
-   "description": ""
-  },
-  {
-   "id": "n7d04314602",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "J.K. Rowling's reaction to HBO's 'Harry Potter' draws pushback from film fans",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQV9KZV9BSWRVVFAxNjdUb2MzdmlDSVdiRnJTeTh0ajBWay1HQ1JUbDFmXzBnTWFLTnA2MXQ2ZHFaQm1yRkh6bkM2OHRvekZWVEllRG9udWdSTFIwSVhWWjRuWllXT0VNMl9QdEZZSW85dFZ4cnFCOEQ2RkdjZmdPRktRV3BSZ1FpWHhUZjNYRnRZN1NqVUN5NHhvdktVc3BiNEVkMVVxZlF3SGFxQ0xrVnYtMVRTUHEzM2RQb1pZZFBSNy1TbzZUSEV3?oc=5",
-   "published": "2026-12-26T21:32+00:00",
-   "description": ""
-  },
-  {
-   "id": "n28e4fa8263",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Israeli military targets Hezbollah chief of staff",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXdQY25xeWlMU1pvNTVKQW1WUVotZEhnVlVGLVhjRnRyeUd2WlJNNDcxbElGNVJTQmliaUhCamR0VGZCblRUZFlYZ1JwZ3lIRHg3RkpsUTFXRU0zOERvOGdqTGhxaTdrdDM3eGllZ0ZUUk5xbFFDbmRFaUhKUkxGckE4d3NSVzB1dlNOMjNNVl9qSDRLMkl6cjBWakREUkl3SGNBYjhEM2l1bk5tdV94aUs4c3RPQQ?oc=5",
-   "published": "2026-12-26T21:31+00:00",
-   "description": ""
-  },
-  {
-   "id": "n41b459c6e0",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Oregon's Dylan Raiola, Dakorien Moore focused on Alamo Bowl, not 2027",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT2FPOVFHa0oxVUJ4QWNoRlV4eVBIcm9maFoyWlZhMGJiNlJGXzFhRkNtTVRDVG9sSzZ2d1lKTElkZm9mTXlJRW1kdWVNX3dwX1B0OVdac2VwLUV2ZEwyUGVtU0RvYnlJd0VGVkt2MFdscXNHT3RDdm9FcjdnWmJWV1Nsa2NuZVRHUVEtUE1CMTcyS21CbHhVUmMwczdIcC1hOUhCcW9PTDFLNnF3VENCR3djQldxU3hVVjFjWlpCdTB4M1Z1YW0xaEpkQVI5cFNwLW9aVFNXcmtDVFB0cHRjNFc1U1VYVzNB?oc=5",
-   "published": "2026-12-26T21:29+00:00",
-   "description": ""
-  },
-  {
-   "id": "n0d00c99734",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-   "published": "2026-12-26T21:27+00:00",
-   "description": ""
-  },
-  {
    "id": "nb87fb1f275",
    "kind": "news",
    "source": "Al Jazeera",
@@ -1371,15 +1272,6 @@
    "url": "https://abcnews.com/video/139184752/",
    "published": "2026-12-26T21:24+00:00",
    "description": "ABC News' Danny New provides updates on New Year's celebrations and a preview of “Dick Clark's New Year's Rockin' Eve.”"
-  },
-  {
-   "id": "n3356f4ae48",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "New England Patriots Sports News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85NDBOZkhXTkpKYngtMHdOMmlwMDZRS1J0VDVkLWRjbDZOMV8tVEljUWFZdS1FZWE3OVJyRUVPa0ZtVy15cEozREJBX0E2cEtpeENQLURwYlAwUzVmN0pONzZFV052V1k?oc=5",
-   "published": "2026-12-26T21:24+00:00",
-   "description": ""
   },
   {
    "id": "nba950cbc95",
@@ -1400,15 +1292,6 @@
    "description": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger"
   },
   {
-   "id": "n8f699f3cc4",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "49ers injury update: 3rd-year RB downgraded to out vs. Chiefs",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekw0eXEtZ3pUeHNKaF9FaktSamd1NmpORDE4Y0hlM2NiTWxRUThQSmxvYkpfWjl0VHAtMWg1TzM2UFQ4NXhEMGpaUDV6TXExWFluS1MxZ1FPSVVmcXhlcmhRZmRBeU1yZWZld1FWNmN1UDdIeERuZDFJZnV4S3QxRVVqQUluS1J6aThHMHZFRFd1ajVXVy1FWUJQWmlaNi1wYVM2ZHM0d1hCNjFBLTl4VDdsNzJnQlZMM01RTGxn?oc=5",
-   "published": "2026-12-26T21:20+00:00",
-   "description": ""
-  },
-  {
    "id": "n9cfb210832",
    "kind": "news",
    "source": "Fox News",
@@ -1425,15 +1308,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T21:16+00:00",
    "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
-  },
-  {
-   "id": "n8466d0cb6f",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Minnesota Vikings Sports News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55a2prWjJ1UjdTNU96VjZSc2lscTFhRjBVTjFZWFJWWVJ0MTVZV3haRGVDdWlDMXYtUkhxSzlZcXd3VzExU21QZ1ZuVnVXak5LZDlxb2k5VjZNQ1NrSFJMTXJncw?oc=5",
-   "published": "2026-12-26T21:12+00:00",
-   "description": ""
   },
   {
    "id": "n0836a94c0b",
@@ -1542,15 +1416,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXI4WDczQ292bHNWRWM0SjFyUTJhekMtMzNLRmtQQzRpb2VVbmJ6d2FuNmpScTRGdGVRTUQwRy1sbm5UWkFJYTJwd1JXclMzZkhvMUgzTlFHRkJtNXM0M3pscndVMG5UazZ6OWhwaDFMZVVkZXR1aVNieElXTS1Za3pnOFBfTjFSY2JSVFFmZ2dfYnM?oc=5",
    "published": "2026-12-26T20:36+00:00",
    "description": ""
-  },
-  {
-   "id": "n7bf809d574",
-   "kind": "news",
-   "source": "Fox News",
-   "title": "Tacko Fall palms Kevin Hart's head like a basketball in viral moment before Lakers-76ers game",
-   "url": "https://www.foxnews.com/outkick-sports/tacko-fall-palms-kevin-hart-head-like-basketball-viral-moment-lakers-76ers-game",
-   "published": "2026-12-26T20:35+00:00",
-   "description": "Kevin Hart got his head palmed by 7-foot-6 Tacko Fall before the Lakers took on LeBron James and the Philadelphia 76ers on Christmas Day in Los Angeles."
   },
   {
    "id": "n98abf65f28",
@@ -1679,15 +1544,6 @@
    "description": "The West Coast is also looking at more rain and snow at the beginning of the week."
   },
   {
-   "id": "n2afc317a85",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "published": "2026-12-26T19:31+00:00",
-   "description": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America."
-  },
-  {
    "id": "nb49593e2ea",
    "kind": "news",
    "source": "PBS NewsHour",
@@ -1695,15 +1551,6 @@
    "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
    "published": "2026-12-26T19:14+00:00",
    "description": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later."
-  },
-  {
-   "id": "n264e820c38",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Can the US block China’s access to AI chips?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "published": "2026-12-26T19:04+00:00",
-   "description": "Trump says he will sign a bill tightening export controls."
   },
   {
    "id": "n48bf71ab20",
@@ -1740,15 +1587,6 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
    "published": "2026-12-26T18:48+00:00",
    "description": "The US ambassador to the United Nations described Cuba’s communist-led government as “shaky” and isolated as the US builds up military forces in the region and some Republican lawmakers warn against an attack."
-  },
-  {
-   "id": "n914a6acc6f",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-   "published": "2026-12-26T18:44+00:00",
-   "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year."
   },
   {
    "id": "ne31c5f65ed",
@@ -1949,20 +1787,20 @@
    "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
   },
   {
-   "id": "n5ac7e236cb",
-   "kind": "news",
-   "source": "CNN",
-   "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "published": "2026-12-26T16:45+00:00",
-   "description": ""
-  },
-  {
    "id": "n58f35003a3",
    "kind": "news",
    "source": "CNN",
    "title": "Gov. Whitmer says she wants to meet the men who plotted to kidnap her",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHB0a2wxV2EzelY4Uk1pNFYzemtIN1dRVlJXLXVxdi1hbHVyWnRUaFJWdEgwMWx4UldzRUxnVWJZY2hwSjBQMjh6X0JnRWRoRE1iNUdaMUlEZVZhVlpXNzRTVi0zcHBiaEpLbHhYalhmTUZPX0pNc2tsS3l4RTEwd0JoamJNQXFQRm5Iak40ODlFVHhpNlFBM2JfVnhKSzFGbHlXZWltLWxqdWZCdnlTRUM1SVhlNTVBSjNF?oc=5",
+   "published": "2026-12-26T16:45+00:00",
+   "description": ""
+  },
+  {
+   "id": "n5ac7e236cb",
+   "kind": "news",
+   "source": "CNN",
+   "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
    "published": "2026-12-26T16:45+00:00",
    "description": ""
   },
@@ -2084,15 +1922,6 @@
    "description": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load."
   },
   {
-   "id": "n2892c51d13",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-   "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-   "published": "2026-12-26T15:50+00:00",
-   "description": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba. Olivia Rinaldi has more."
-  },
-  {
    "id": "n1b39e0b40a",
    "kind": "news",
    "source": "New York Times",
@@ -2136,6 +1965,15 @@
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
    "published": "2026-12-26T15:33+00:00",
    "description": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains."
+  },
+  {
+   "id": "n0eb5d9bf56",
+   "kind": "news",
+   "source": "CNN",
+   "title": "The places you can’t visit in 2027",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HM2dGaHVmSjN1QWduRU15MHRDUk05cGY3Njg4dlYyaFBfdE1YM01RVEY3Z20xbHAtenBoSUtDSXVfTEZTZ0h3WFUxcVhpeENuaWVMQkJJSXB5dkNBQlN4ZGg2WjNLdExVOEJCb0l5SUM?oc=5",
+   "published": "2026-12-26T15:33+00:00",
+   "description": ""
   },
   {
    "id": "n4e0aca05f8",
@@ -2226,15 +2064,6 @@
    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "published": "2026-12-26T14:20+00:00",
    "description": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages."
-  },
-  {
-   "id": "nd1a2f2e827",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "12/26: CBS Saturday Morning",
-   "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
-   "published": "2026-12-26T14:00+00:00",
-   "description": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more."
   },
   {
    "id": "n524f570d88",
@@ -2579,15 +2408,6 @@
    "description": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figured out its purpose with the help of AI."
   },
   {
-   "id": "n8272f37d80",
-   "kind": "news",
-   "source": "NPR",
-   "title": "How one family went from auto shop owners to environmental campaigners",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-   "published": "2026-12-26T10:00+00:00",
-   "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
-  },
-  {
    "id": "n5e005bd659",
    "kind": "news",
    "source": "NPR",
@@ -2595,6 +2415,15 @@
    "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
    "published": "2026-12-26T10:00+00:00",
    "description": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance."
+  },
+  {
+   "id": "n8272f37d80",
+   "kind": "news",
+   "source": "NPR",
+   "title": "How one family went from auto shop owners to environmental campaigners",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "published": "2026-12-26T10:00+00:00",
+   "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
   },
   {
    "id": "n8473312d8a",
@@ -3063,15 +2892,6 @@
    "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
    "published": "2026-12-25T16:07+00:00",
    "description": "Day 25 of the 2026 Space Telescope Advent Calendar"
-  },
-  {
-   "id": "nf5b5cd6ec3",
-   "kind": "news",
-   "source": "ABC News",
-   "title": "WATCH: The stories that made us smile this holiday season",
-   "url": "https://abcnews.com/video/139178671/",
-   "published": "2026-12-25T16:03+00:00",
-   "description": "ABC News' Danny New looks back at some of his favorite holiday stories from this season."
   }
  ],
  "research": [
@@ -3113,6 +2933,78 @@
    "abstract": ""
   },
   {
+   "id": "r2cc6335deb",
+   "kind": "research",
+   "title": "Steered Boiling Histotripsy with a Truncated Annular Array",
+   "url": "https://doi.org/10.1109/tuson.2026.3763727",
+   "published": "2026-12-14",
+   "venue": "IEEE Transactions on Ultrasonics",
+   "type": "article",
+   "authors": [
+    "Gilles Thomas",
+    "Tatiana D. Khokhlova",
+    "Pavel B. Rosnitskiy",
+    "Vera A. Khokhlova",
+    "Oleg A. Sapozhnikov"
+   ],
+   "followed_authors": [
+    "Tatiana Khokhlova",
+    "Vera Khokhlova"
+   ],
+   "abstract": "This study investigates focus steering strategies in steered boiling histotripsy (SBH) with a system optimized for it: a truncated annular array (1.25 MHz, 16 elements, F-numbers of 0.8 and 1.06) and fast phase-switching high power driving electronics. This transducer truncation, along with a large rectangular central opening to accommodate a curvilinear ultrasound imaging probe, reduced the amplitude of prefocal grating lobes by disrupting the kerf periodicity and maximized the axial steering range. The design also introduced a high-amplitude X-shaped pattern of secondary lobes in the prefocal region that significantly enhanced lesion formation. The secondary lobes triggered cavitation through shock scattering at high acoustic power and low F-number, resulting in wider single boiling histotripsy (BH) and SBH lesions. Power modulation during pulse delivery enabled precise control of the lesion shape: modulated SBH generated quasi-cylindrical uniform lesions, while non-modulated exposures generated wider, conical lesions. In SBH exposures of ex vivo tissues, lesion shapes closely matched those in gel phantoms. Non-power-modulated SBH achieved more rapid liquefaction but with some thermal effects in the lesion content. These results demonstrate that SBH with a truncated annular array and the possibility for rapid phase switching and power modulation offers both versatility and speed for mechanical ablation."
+  },
+  {
+   "id": "r62e0a5be86",
+   "kind": "research",
+   "title": "Achieving Long‐Term Stability of Phase‐Shift Perfluorocarbon Nanodroplets for Diagnosis Through Dendron‐Mediated Interfacial Engineering",
+   "url": "https://doi.org/10.1002/smll.77124",
+   "published": "2026-12-09",
+   "venue": "Small",
+   "type": "article",
+   "authors": [
+    "Hagop Abadian",
+    "Marc Schmutz",
+    "Marine Rey",
+    "Thomas Ador",
+    "Maurice Millet",
+    "Anthony Novell",
+    "Delphine Felder‐Flesch",
+    "Marie Pierre Krafft"
+   ],
+   "followed_authors": [
+    "Anthony Novell"
+   ],
+   "abstract": "Incorporating low molar fractions of amphiphilic oligo(ethylene glycol) alkyl dendrons into phospholipid-shelled perfluorohexane (F-hexane) nanodroplets drastically improves their stability and dictates their morphology. Rather than the typical spherical shape of liquid droplets, these nanodroplets exhibit faceted morphologies, as observed by cryogenic transmission electron microscopy (cryo-TEM), and feature internal gaseous F-hexane nanodomains. Their polyhedral shape and an average size of approximately 140 nm are retained for at least 14 months at 4°C, whereas reference droplets stabilized by phospholipid alone become polydisperse and rapidly evolve from spherical to elongated forms. Gas chromatography-mass spectrometry (GC/MS) demonstrates that the mixed DPPC/dendron monolayer effectively retains F-hexane encapsulation for at least one month, unlike DPPC-only stabilized nanodroplets, which start losing their content within hours. These findings are further supported by micro-differential scanning calorimetry (µ-DSC). Similar faceted morphologies, internal gaseous nanodomains, and colloidal stability are also observed for perfluoropentane (F-pentane) nanodroplets. Proof-of-concept nonlinear contrast ultrasound imaging reveals an acoustic contrast signal even before focused ultrasound exposure, which is further enhanced upon ultrasound stimulation. These findings highlight the potential of dendron-mediated interfacial engineering to produce long-term stable, hybrid…"
+  },
+  {
+   "id": "r934ee3a586",
+   "kind": "research",
+   "title": "Subcallosal cingulate functional connectivity associated with remission following electroconvulsive therapy: a pilot study in treatment-resistant depression",
+   "url": "https://doi.org/10.1016/j.brs.2026.103275",
+   "published": "2026-12-02",
+   "venue": "Brain stimulation",
+   "type": "article",
+   "authors": [
+    "Adèle Henensal",
+    "David Attali",
+    "François Ramon",
+    "Cécile Paolillo",
+    "Mylène Moyal",
+    "Alexandre Haroche",
+    "Ghita Dadi",
+    "Clément Stéphan Debacker",
+    "Sylvain Charron",
+    "Maliesse Liu",
+    "Tarek Sharshar",
+    "Aurélien Mazeraud",
+    "et al."
+   ],
+   "followed_authors": [
+    "Jean-François Aubry"
+   ],
+   "abstract": "BACKGROUND: Major Depressive Disorder is highly prevalent, and approximately 30% of patients develop treatment-resistant depression (TRD). Electroconvulsive therapy (ECT) remains the most effective treatment for TRD. Given the central role of the subcallosal cingulate (SCC) in depression, we investigated whether baseline SCC functional connectivity predicts ECT response and whether default mode network (DMN) connectivity changes are associated with clinical improvement. METHODS: In this longitudinal study, data from 30 patients with TRD undergoing ECT and 22 matched healthy controls (HC) were included in the fMRI analyses. Depression severity (Montgomery-Åsberg Depression Rating Scale, MADRS) and rs-fMRI were assessed at baseline, after five ECT sessions, and at the end of treatment. SCC functional connectivity was investigated using seed-based and region-of-interest analyses. RESULTS: ECT was associated with a reduced SCC-medial prefrontal cortex connectivity, a core DMN region (pFDR = 0.001). A baseline seed-based analysis identified a left prefrontal cluster distinguishing future remitters from non-remitters. Its SCC connectivity was associated with greater clinical improvement in the whole MDD sample (ρ = -0.70; p < 0.001). This connectivity was positive in remitters, negative in non-remitters, and near zero in HC. Complementary network-level analyses further identified baseline differences between remitters and non-remitters within a posterior cingulate cortex…"
+  },
+  {
    "id": "r693c3b78e7",
    "kind": "research",
    "title": "Ventriculoperitoneal Shunt Biofilm Ablation Using Histotripsy",
@@ -3133,6 +3025,33 @@
     "Eli Vlaisavljevich"
    ],
    "abstract": "Background The current guideline-based approach to ventriculoperitoneal (VP) shunt infections involves complete shunt removal and treatment with systemic antimicrobials prior to shunt reimplantation. Repeated infections and shunt replacements can lead to abdominal adhesions that necessitate escalation to riskier shunt placements. VP shunt infections are difficult to treat due to the formation of biofilms, often caused by Staphylococcus epidermidis. Histotripsy is a focused, high-powered, non-thermal ultrasound therapy which has been previously demonstrated to ablate biofilms in surgical meshes and urinary catheters, but has not been evaluated in VP shunts. Applied to an infected VP shunt, histotripsy could provide a pathway to shunt salvage. Figure 1:Histotripsy Dose vs Biofilm BiomassSignificant reduction in biofilm biomass was observed for all doses of histotripsy compared to untreated control groups. Biofilm was quantified using a Crystal Violet (CV) assay, measured at an optical density (OD) 590 nm. From left to right, p=0.005, 0.035, 0.005, and 0.004, respectively. No significant difference was observed between the highest dose (750 Hz for 2 min) and the lowest dose (250 Hz for 1 min), p=0.8099.Figure 2:Histotripsy Dose vs Bacterial ViabilityBacterial viability after treatment with histotripsy, measured in colony-forming units per mL (CFU/mL). A 1-log reduction in viability was observed for bacteria treated with histotripsy at 250 Hz for 1 min compared to the untreated…"
+  },
+  {
+   "id": "rdb7ae4784a",
+   "kind": "research",
+   "title": "Evaluating the benefits of integrating connected care to reshape the cochlear implant care pathway (CONNECT-IC): a multicentre randomised non-inferiority study",
+   "url": "https://doi.org/10.1136/bmjopen-2026-122196",
+   "published": "2026-12-02",
+   "venue": "BMJ Open",
+   "type": "article",
+   "authors": [
+    "Amel Mekaoui",
+    "Pierre Reynard",
+    "Ruben Hermann",
+    "David Bakhos",
+    "Damien Bonnard",
+    "Mathieu Marx",
+    "Michel Mondain",
+    "Stéphanie Bourdy",
+    "Karine Buchet-Poyau",
+    "R. Quatre",
+    "Charles-Alexandre Joly",
+    "Hung Thai-Van"
+   ],
+   "followed_authors": [
+    "David Bakhos"
+   ],
+   "abstract": "Introduction In France, the increasing number of cochlear implant (CI) recipients places growing pressure on a care pathway defined in 2009 that is now inflexible and poorly scalable. This study aims to optimise adult CI follow-up by combining early activation based on objective intraoperative measurements with remote monitoring. The primary objective is to demonstrate non-inferiority in speech understanding in noise at 12 months compared with standard care. Secondary objectives include quality of life, hearing outcomes, organisational efficiency, costs and the feasibility and acceptability of this new care pathway. Methods and analysis CONNECT-IC is a national, multicentre, prospective, randomised, open-label non-inferiority trial. Patients with CI are randomised to either standard follow-up care (control arm) or a new hybrid care pathway (experimental arm) combining early activation and remote monitoring. Patients are followed for 12 months post-activation. In the experimental arm, follow-up includes on-site visits with remote monitoring at 3 and 12 months and optional remote assistance when clinically indicated. Outcomes are assessed at 12 months post-activation. This study will provide evidence to support new recommendations for a modernised care pathway for adult CI recipients. By integrating digital health innovations, the proposed model aims to improve quality of care, optimise resource allocation and better address the growing demand for cochlear implantation. In the…"
   },
   {
    "id": "r30340cd0e3",
@@ -3156,6 +3075,130 @@
    "abstract": "Conventional traveling-wave focusing in high-intensity focused ultrasound (HIFU) produces an elongated lesion whose axial extent limits spatial precision. A spherical cavity transducer generates standing-wave focusing (SWF) with sub-wavelength confinement and increased acoustic pressure gain by threefold. Both thermal ablation and boiling histotripsy (BH) experiments were conducted in gel phantoms and ex vivo bovine liver using SWF. Temperature elevation, thermal dose, and lesion morphology in the thermal ablation were evaluated using thermocouples and pathology, where cavitation activity in the BH was determined by passive cavitation detection (PCD). The evolution of those features was measured during the progress of both thermal and mechanical ablation. In the gel phantom, SWF created near-circular necrosis and reached 92.09 °C ± 10.09 °C at the focus in 0.5 s. In ex vivo bovine livers, the minimum energy required for visible thermal damage was 1440 J. Cavitation analysis revealed strong initial activity with a peak PCD amplitude of 5.1 ± 0.43 V, followed by rapid decay of inertial cavitation dose. Liquefaction regions expand predominantly in the lateral direction, which is consistent with the thermal lesion. Altogether, ultrasound focusing mode plays a critical role in thermal and mechanical ablation. SWF has great potential in clinical HIFU procedures."
   },
   {
+   "id": "re8898c37e0",
+   "kind": "research",
+   "title": "NOVEL METHODS TO IMPROVE PRECISION IN TRANSCRANIAL LOW-INTENSITY FOCUSED ULTRASOUND",
+   "url": "https://doi.org/10.1016/j.neurom.2026.07.575",
+   "published": "2026-12-01",
+   "venue": "Neuromodulation: Technology at the Neural Interface",
+   "type": "conference-abstract",
+   "authors": [
+    "Jean‐François Aubry"
+   ],
+   "followed_authors": [
+    "Jean-François Aubry"
+   ],
+   "abstract": ""
+  },
+  {
+   "id": "r30be2fc15f",
+   "kind": "research",
+   "title": "Numerical evaluation of the potential for shock waves in burst wave lithotripsy",
+   "url": "https://doi.org/10.1121/10.0047635",
+   "published": "2026-12-01",
+   "venue": "JASA Express Letters",
+   "type": "article",
+   "authors": [
+    "Fedor A. Nartov",
+    "Wayne Kreider",
+    "Oleg A. Sapozhnikov",
+    "Robin O. Cleveland",
+    "Vera A. Khokhlova"
+   ],
+   "followed_authors": [
+    "Vera Khokhlova"
+   ],
+   "abstract": "Acoustic simulations were performed to determine whether burst-wave lithotripsy (BWL) creates shock waves in water similar to other shock-wave lithotripters. While shock wave lithotripsy (SWL) relies on sequences of single acoustic pulses, often with shock fronts, BWL uses focused tone bursts at nominally 350 kHz to fragment urinary stones for natural passage. Given lower pressures and shorter focal lengths of BWL compared to SWL, combined with relatively low frequencies of BWL bursts, we investigated whether shock fronts form in BWL waveforms at the focus. To address this question, the \"HIFU beam\" software package was used to simulate nonlinear focusing of bursts generated in water by two distinct transducers characteristic of a clinical BWL system: the first one with a smaller aperture and longer focal length, and the second one with a larger aperture and shorter focal length. It was shown that shock fronts in water of up to 40 MPa can form at the focus of a BWL field while maintaining a peak negative pressure below 10 MPa, which represents the current upper limit for clinical BWL pulses as typically calibrated in laboratory measurements."
+  },
+  {
+   "id": "rcd8513a017",
+   "kind": "research",
+   "title": "Enhancing oxime brain delivery: Recent strategies and the emergence of focused ultrasound",
+   "url": "https://doi.org/10.1016/j.biopha.2026.120077",
+   "published": "2026-11-27",
+   "venue": "Biomedicine & Pharmacotherapy",
+   "type": "review",
+   "authors": [
+    "Lépinard Lucie",
+    "José Dias",
+    "Anthony Novell",
+    "Karine Thibault",
+    "Grégory Dal Bo"
+   ],
+   "followed_authors": [
+    "Anthony Novell"
+   ],
+   "abstract": "Organophosphorus (OP) compounds, including nerve agents and pesticides, irreversibly inhibit acetylcholinesterase (AChE), causing life-threatening cholinergic toxicity and long-term neurological sequelae in survivors. Current pharmacotherapy combines atropine and an oxime, but the permanently charged oximes used clinically (e.g., 2-PAM, HI-6) poorly cross the blood-brain barrier (BBB), leaving the central nervous system unprotected. This review outlines recent strategies to improve delivery of oximes to the brain. Chemical modifications have been explored to bypass the BBB, including uncharged oximes, prodrugs, halogenated analogues, and sugar-oxime conjugates. However, these compounds often suffer from limited reactivation potency, high toxicity, or insufficient brain uptake. Alternative formulations and routes, such as liposomal, transferrin-targeted, or polymeric nanoparticles, as well as intranasal delivery, have shown encouraging but still modest preclinical efficacy. Another approach relies on transient BBB permeabilization. While osmotic disruption, methamphetamine, or transcranial magnetic stimulation raise safety concerns, focused ultrasound (FUS) combined with circulating microbubbles offers a non-invasive, spatially controlled, and reversible opening of the BBB. Recent preclinical data show that FUS combined with HI-6 significantly reactivates brain AChE, improves survival, and prevents neuroinflammation in VX-exposed mice, without exacerbating toxicity. Recent…"
+  },
+  {
+   "id": "re193510352",
+   "kind": "research",
+   "title": "Isotopic Labeling of the Tyrosine Kinase Inhibitor Binimetinib with Fluorine-18 and Preclinical Evaluation",
+   "url": "https://doi.org/10.1021/acs.jmedchem.6c02001",
+   "published": "2026-11-19",
+   "venue": "Journal of Medicinal Chemistry",
+   "type": "article",
+   "authors": [
+    "Rémi Pelletier",
+    "Charles Truillet",
+    "Benoit Jégo",
+    "Caroline Denis",
+    "Bertrand Kühnast",
+    "Simon Specklin"
+   ],
+   "followed_authors": [
+    "Charles Truillet"
+   ],
+   "abstract": "The Ras-Raf-MEK-ERK signaling pathway is involved in numerous cancers. Monitoring its overactivation by PET imaging remains challenging, yet it holds significant potential for personalized diagnostics. Here, we report the fluorine-18 isotopic radiolabeling of binimetinib, an FDA-approved specific allosteric MEK1/2 inhibitor, for the treatment of BRAF-positive melanoma. The inherent structure of binimetinib makes its radiolabeling a strong challenge, addressed by evaluating seven precursors using a simplified model compound. A fully automated, four-step, one-pot radiosynthesis afforded [18F]binimetinib with a 9 ± 5% radiochemical yield after 100 min with >95% radiochemical purity. In vitro evaluation of [18F]binimetinib demonstrated specific uptake in H358 cells with activated Ras-Raf-MEK-ERK. PET imaging of an H358 xenograft mouse model revealed promising tumor uptake at 4 h post-injection with 1.96 ± 0.51 % ID.cm-3 in the tumor. This study provides insight into the in vivo pharmacokinetic profile derived from PET imaging of [18F]binimetinib and its potential for investigating MEK target availability in tumors."
+  },
+  {
+   "id": "raf7ae4839b",
+   "kind": "research",
+   "title": "Fluorinated Poly(malic acid), a Water‐Soluble Biodegradable Polymer to Stabilize Microbubbles for Ultrasound‐Induced Blood–Brain Barrier Opening and Prolonged Imaging",
+   "url": "https://doi.org/10.1002/adhm.72003",
+   "published": "2026-11-19",
+   "venue": "Advanced Healthcare Materials",
+   "type": "article",
+   "authors": [
+    "Claire Spitzlei",
+    "Laurence Moine",
+    "Thomas Ador",
+    "Ambre Dauba",
+    "Laurène Jourdain",
+    "Lim‐Anna Sieu",
+    "Erwan Selingue",
+    "Jean‐Pierre Baltaze",
+    "Boris Gouilleux",
+    "Caroline Denis",
+    "Charles Truillet",
+    "Jean‐Luc Gennisson",
+    "et al."
+   ],
+   "followed_authors": [
+    "Charles Truillet",
+    "Anthony Novell"
+   ],
+   "abstract": "Clinical lipid-based microbubbles suffer from limited in vivo persistence and rely on organic solvent-based formulations, restricting emerging ultrasound applications including blood-brain barrier opening and ultrasound localization microscopy. To address these limitations, we report the synthesis of a new class of water-soluble fluorinated biodegradable polymer based on poly(malic acid) grafted with different percentages of short fluorinated moieties. This material, distinct from previous fluorinated polymers, enables the direct formulation of perfluorocarbon-microbubbles in water, without any organic solvent nor the use of lipids. The fluorinated moieties confer exceptional interfacial properties to the polymer, enhancing gas-shell interactions, leading to improved stability compared to the commercial lipid agent SonoVue and ultrasound responsiveness. In vivo, decafluorobutane polymer-stabilized microbubbles exhibit prolonged circulation, achieving a fourfold increase in hepatic mean transit time in mice (326 vs. 75 s) and a twofold increase in cerebral half-life in rats assessed by ultrasound localization microscopy (83 vs. 46 s). Safe and effective BBB-opening was achieved at mechanical indices of 0.25 and above, without detectable brain damage. By combining solvent-free formulation, lipid-free composition, tunable fluorination, and improved in vivo persistence, fluorinated poly(malic acid) microbubbles represent a promising and robust alternative to SonoVue for contrast…"
+  },
+  {
+   "id": "r23ded38fc0",
+   "kind": "research",
+   "title": "Syndrome de Lemierre post-cholestéatome : l’urgence à ne pas manquer",
+   "url": "https://doi.org/10.1016/j.aforl.2025.11.005",
+   "published": "2026-11-18",
+   "venue": "Annales françaises d'Oto-rhino-laryngologie et de Pathologie Cervico-faciale",
+   "type": "article",
+   "authors": [
+    "Fabrice Micaletti",
+    "E. Caillaud",
+    "David Bakhos"
+   ],
+   "followed_authors": [
+    "David Bakhos"
+   ],
+   "abstract": ""
+  },
+  {
    "id": "ra4a3164c54",
    "kind": "research",
    "title": "Deep-Learning-Assisted Full Waveform Inversion for Attenuation Reconstruction in Ultrasound Computed Tomography",
@@ -3171,6 +3214,27 @@
     "Michael Oelze"
    ],
    "abstract": "Acoustic attenuation is more challenging to reconstruct and has received less attention than sound speed in ultrasound computed tomography using full-waveform inversion (FWI). In this study, a deep-learning (DL)-assisted FWI framework was proposed for attenuation reconstruction based on our previous work. Some numerical experiments were conducted to investigate the strategy and the effectiveness of using DL to help accelerate and improve the reconstruction quality of attenuation imaging in FWI. The results indicated that DL saved computational cost by 28% and improved attenuation reconstruction accuracy by 70% when combined with sufficiently accurate sound speed estimates. The result supports the potential of DL initialization to improve the computational efficiency and reconstruction quality of joint SOS and attenuation FWI."
+  },
+  {
+   "id": "r0035b52a56",
+   "kind": "research",
+   "title": "Effects of pulse amplitude, pulse phase duration, and stimulation mode on loudness growth in cochlear implant users",
+   "url": "https://doi.org/10.1016/j.heares.2026.109875",
+   "published": "2026-11-13",
+   "venue": "Hearing Research",
+   "type": "article",
+   "authors": [
+    "John J. Galvin",
+    "David Bakhos",
+    "Matthew Robier",
+    "Bradford C. Backus",
+    "Emily R. Spitzer",
+    "David M. Landsberger"
+   ],
+   "followed_authors": [
+    "David Bakhos"
+   ],
+   "abstract": ""
   },
   {
    "id": "rbddd0eaec4",
@@ -3378,9 +3442,33 @@
     "Adam D. Maxwell"
    ],
    "followed_authors": [
-    "Eli Vlaisavljevich"
+    "Eli Vlaisavljevich",
+    "Adam Maxwell"
    ],
    "abstract": "Histotripsy is a focused ultrasound technique that mechanically liquefies tissue through cavitation bubble activity and has shown promise for noninvasive tumor ablation. However, treating fibrous, mechanically robust tissues remains challenging, and the influence of pulse parameters on cavitation dynamics and liquefaction efficiency in these tissues is not well understood. Here, we systematically investigated the combined effects of pulse duration and pulse repetition frequency (PRF) on cavitation behavior and lesion formation in a fibrous tissue-mimicking double-network hydrogel. Pulse duration and PRF were varied over four orders of magnitude while maintaining a constant 1% duty cycle. High-speed photographic imaging, shear wave elastography (SWE), B-mode ultrasound, and open-top light-sheet (OTLS) microscopy were used to relate cavitation behavior to phantom damage and liquefaction. The 1-cycle condition produced the largest bubble cloud area at longer exposure times, while the 1 and 10-cycle conditions exhibited higher frame-to-frame correlation and greater spatial persistence. In contrast, longer-pulse, low-PRF exposures (≥ 100 cycles) produced more localized cavitation and contiguous lesion formation. Among the tested parameters, 1,000 -cycle pulses at 10 Hz yielded the highest volumetric liquefaction rates. In contrast, short-pulse, high-PRF conditions generated substantial total damage but little to no fully liquefied volume. These findings show that pulse duration…"
+  },
+  {
+   "id": "r8a9158163d",
+   "kind": "research",
+   "title": "A High-Gain Broadband Capacitive Micromachined Ultrasonic Transducer with Integrated Electronics for Passive Acoustic Mapping",
+   "url": "https://doi.org/10.1109/ius62466.2026.11774224",
+   "published": "2026-10-01",
+   "venue": "IEEE International Ultrasonics Symposium",
+   "type": "conference-paper",
+   "authors": [
+    "Etienne Muller",
+    "Thierry Potier",
+    "Fabien Barcella",
+    "Yilihamu Abudujiasuer",
+    "Étienne Lemaire",
+    "Rémi Rouffaud",
+    "Anthony Novell",
+    "Dominique Certon"
+   ],
+   "followed_authors": [
+    "Anthony Novell"
+   ],
+   "abstract": ""
   },
   {
    "id": "r1e8f26faa4",
@@ -3529,6 +3617,23 @@
    "abstract": ""
   },
   {
+   "id": "rf0f5e929c6",
+   "kind": "research",
+   "title": "Engineering a snake toxin as a positron emission tomography agent for diagnosing metastatic renal carcinoma",
+   "url": "https://doi.org/10.17952/38eps.2026.p052",
+   "published": "2026-09-30",
+   "venue": "European Peptide Symposium (EPS)",
+   "type": "conference-paper",
+   "authors": [
+    "Goran Stanajic Petrovic",
+    "Charles Truillet"
+   ],
+   "followed_authors": [
+    "Charles Truillet"
+   ],
+   "abstract": ""
+  },
+  {
    "id": "rdef92d200a",
    "kind": "research",
    "title": "Ultrasound Imaging: A Cornerstone of the Entire High-Intensity Focused Ultrasound Tumor Treatment Continuum",
@@ -3585,6 +3690,7 @@
     "Eli Vlaisavljevich"
    ],
    "followed_authors": [
+    "Adam Maxwell",
     "Eli Vlaisavljevich"
    ],
    "abstract": "OBJECTIVE: Single-cycle histotripsy was investigated for the rapid ablation of porcine liver using high pulse repetition frequency (PRF) pulsing methods. Recent evidence from our group has suggested that single-cycle histotripsy does not experience a decrease in ablation efficiency across a wide range of PRFs. METHODS: Histotripsy ablation efficiency was quantified in a 1% agarose gel phantom containing a layer of red blood cells using a 500 kHz transducer with an F# of 0.61. Lesions were generated using PRFs of 500-2500 Hz at peak negative pressures of 15, 24 and 42 MPa with an 800 pulse exposure, with results compared to a low PRF control (1 Hz). Second, high PRFs were used for volumetric ablations of porcine liver using doses of 400-800 pulses per point. Tissue damage was assessed via ultrasound imaging and histologically using Masson's trichrome staining. RESULTS: Ablation experiments in red blood cell gel phantoms showed no significant differences in ablation efficacy as PRF increased from 500 to 2500 Hz, supporting the hypothesis that single-cycle histotripsy can achieve efficient tissue ablation at high PRFs. Volumetric tissue ablation experiments showed that single-cycle histotripsy resulted in effective tissue ablation for all tested PRFs, with near complete or complete ablation observed after 600-800 applied pulses. Partial ablation in some samples at lower doses (400 pulses for 500-1500 Hz PRF, 600 pulses for 2000-2500 Hz PRF and 800 pulses for 2500 Hz PRF)…"
@@ -3612,6 +3718,7 @@
     "Hal R. Holmes"
    ],
    "followed_authors": [
+    "Adam Maxwell",
     "Eli Vlaisavljevich"
    ],
    "abstract": "Point-of-care (POC) molecular detection has enabled rapid and accessible testing at or near the site of need, facilitating timely decision-making in clinical, field, and industrial settings. Despite these advancements, molecular detection platforms remain limited in their ability to prepare DNA from complex tissue matrices, restricting their applicability to a narrow range of sample types. To address sample preparation inefficiencies, focused ultrasound extraction (FUSE) has been developed for the rapid release of DNA from robust tissue matrices. FUSE disintegrates target tissue and releases DNA by delivering high pressure ultrasound pulses that generate a cavitation bubble cloud. In prior work, FUSE was performed using large, laboratory-based equipment. Here, a miniaturized FUSE device was designed and tested to enable POC DNA sample preparation. Design constraints were defined based on prior FUSE experiments, and based on these metrics, a 750 kHz cylindrical transducer was fabricated. The pressure output was measured, and high-speed optical imaging demonstrated that the transducer generated sustained cavitation within the defined focal region. The feasibility of DNA extraction from piscine and timber tissues was evaluated, and results show that the device can release DNA with quality suitable for PCR-based detection from both tissue types. These results demonstrate the potential of this device to rapidly extract DNA from complex samples and expand the applicability of…"
@@ -3661,6 +3768,64 @@
    "abstract": "Development of nondestructive ultrasound molecular imaging (UMI) is essential for early cancer detection through real-time, free-hand screening using clinical ultrasound systems. Current techniques face challenges in accurately detecting targeted microbubbles (MBs) bound to specific biomarkers, primarily due to false-positive detections of unbound free-floating MBs. We propose a transformer model designed for time-series data processing, aimed at improving the differentiation of bound MBs in UMI. We propose a hierarchical transformer, termed \"MBFormer\" (microbubble transformer), featuring a positional-embedding-free encoder and a lightweight decoder. This model leverages attention mechanisms within 3D spatio-temporal data to effectively capture stationary signals from bound MBs while suppressing non-stationary signals from unbound MBs. Given that MBs manifest as relatively small textures compared with conventional segmentation targets in medical imaging, such as organs and tumors, we optimized the model with two hierarchical layers, each with an attention block, to process spatio-temporal (ultrasound video) data. The network outputs the molecular signal amplitude to visualize fine MB textures. Performance evaluation was conducted using an in vivo animal model of breast cancer, with comparisons made against a prior convolutional neural network (CNN)-based UMI method and SegFormer3D, a representative 3D transformer backbone. The results indicate that MBFormer (AUC = 0.943)…"
   },
   {
+   "id": "r25bb769cb1",
+   "kind": "research",
+   "title": "Organoids and Spheroids for the Design and the Evaluation of Therapeutic Strategies",
+   "url": "https://doi.org/10.3390/pharmaceutics18101199",
+   "published": "2026-09-22",
+   "venue": "Pharmaceutics",
+   "type": "editorial",
+   "authors": [
+    "Jean‐Michel Escoffre",
+    "Dévina C. Ung"
+   ],
+   "followed_authors": [
+    "Jean-Michel Escoffre"
+   ],
+   "abstract": "The design and the evaluation of effective therapeutic modalities have long relied on experimental models that only partially reproduce human physiology [...]."
+  },
+  {
+   "id": "rc6275c8d44",
+   "kind": "research",
+   "title": "Memory-Saving Version of k-Wave Toolbox for Single-Frequency Simulations",
+   "url": "https://doi.org/10.1109/tuson.2026.3736315",
+   "published": "2026-09-22",
+   "venue": "IEEE Transactions on Ultrasonics",
+   "type": "article",
+   "authors": [
+    "Pavel B. Rosnitskiy",
+    "Oleg A. Sapozhnikov",
+    "Tatiana D. Khokhlova",
+    "Vera A. Khokhlova"
+   ],
+   "followed_authors": [
+    "Tatiana Khokhlova",
+    "Vera Khokhlova"
+   ],
+   "abstract": "Numerical modeling of high-intensity and low-intensity focused ultrasound (HIFU and LIFU) fields in heterogeneous tissues is essential for medical ultrasound research and treatment planning. A widely used tool is the open-source k-Wave toolbox, which provides MATLAB interfaces for C++ CPU/GPU simulation cores. Despite its flexible pseudospectral formulation, k-Wave has limitations, including high RAM/VRAM usage and errors when spherically focused sources are mapped onto a Cartesian grid. Here, we present a memory-saving k-Wave update, developed as an LGPL-3.0-compliant fork, with new CPU/GPU cores for single-frequency simulations. These cores use an amplitude-phase source representation instead of the conventional transient representation, reducing RAM/VRAM use. To simplify the workflow, the updated k-Wave toolbox was combined with the xDDx toolbox to create the \"xDDx add-on\" for k-Wave. The add-on introduces an adaptive boundary condition (ABC), which projects the field from the spherical transducer surface onto an automatically selected flat ABC plane in front of the body model with Cartesian grid, reducing simulation volume and memory use. The toolbox was tested using an acoustic model of a uterine fibroids case and a 1.2-MHz, 200-mm-aperture, 150 mm radius of curvature Fully Populated Random Array (FPRA). The ABC reduced the simulation volume by 71% compared with imposing the boundary condition at the transducer surface. The new core provided additional RAM/VRAM savings…"
+  },
+  {
+   "id": "r349feea392",
+   "kind": "research",
+   "title": "Implementation of subharmonic imaging on a clinical scanner for optimal ambient pressure sensitivity with SonoVue microbubbles",
+   "url": "https://doi.org/10.1109/tuson.2026.3736424",
+   "published": "2026-09-22",
+   "venue": "IEEE Transactions on Ultrasonics",
+   "type": "article",
+   "authors": [
+    "Lance H. De Koninck",
+    "Hanna Michaelis",
+    "Gautam Babu",
+    "Jeffry Powers",
+    "Nico de Jong",
+    "Michalakis A. Averkiou"
+   ],
+   "followed_authors": [
+    "Michalakis Averkiou"
+   ],
+   "abstract": "Subharmonic imaging for ambient pressure estimation is a noninvasive alternative to catheter pressure measurements currently used to diagnose multiple disease processes. However, current implementations of subharmonic imaging settings lack important attributes necessary for accurate generation and detection of the subharmonic component. Some implementations employ frequencies near the resonance frequency of microbubbles, requiring high acoustic pressure to generate subharmonic signals. Others utilize short pulses (2-6 cycles) resulting in scattered spectra where the fundamental and subharmonic frequencies overlap. We investigated longer pulses at twice the resonance frequency of SonoVue microbubbles and detected the subharmonic component as a method sensitive to ambient pressure changes. We used an in-vitro pressure chamber filled with SonoVue to vary the ambient pressure (0-140 mmHg) while collecting subharmonic images. We considered multiple frequencies, pulse lengths, acoustic pressures (0-900 kPa), pulsing schemes, imaging arrays, and microbubble concentrations. Native linearized image data and radiofrequency data were used to accurately measure the subharmonic signal. Transmitting at twice the resonance frequency (4.2 MHz) results in the greatest change in subharmonic signal with ambient pressure, a 16 dB increase from 0-80 mmHg (+0.2 dB/mmHg) at 70 kPa acoustic pressure. At low acoustic pressures the sensitivity of subharmonic imaging to ambient pressure changes was…"
+  },
+  {
    "id": "r2797dd5968",
    "kind": "research",
    "title": "Complementary-Aperture Pulse Sequencing for Fundamental-Band Nonlinearity Parameter Imaging",
@@ -3678,6 +3843,22 @@
     "Michael Oelze"
    ],
    "abstract": "The depletion method (DM) enables the estimation of the acoustic nonlinearity parameter, B/A, in pulse-echo ultrasound using fundamental-band signals from low- and high-pressure acquisitions, but requires accurate knowledge of the acoustic-pressure scaling factor. This requirement limits experimental translation because of the slightly nonlinear scaling between excitation voltage set on the ultrasound system and pressure at the probe. We propose a complementary-aperture pulse sequence (CAPS) that recovers the linearly scaled low-pressure signal by coherently summing radio-frequency acquisitions from interleaved transmit subapertures, whereas a full-aperture transmission provides the high-pressure signal maintaining the same excitation voltage configured in the ultrasound system. In silico phantoms of a homogeneous sample and a reference evaluated four aperture partitions of CAPS and compared them with the DM under relative scaling factor errors from 0.01% to 10%. Using the DM, errors of 0.1% and 1% produced absolute B/A biases of up to 27.3% and 58.3%, respectively. CAPS yielded mean B/A values of 8.9 for a prescribed value of 9, with biases of less than 1.3% across all partitions, matching an ideally calibrated DM. These results demonstrate that CAPS preserves depletion-based B/A estimation without using the pressure scaling factor as a reconstruction input, supporting experimental and in vivo implementation without pressure-ratio calibration."
+  },
+  {
+   "id": "r73fe8aee4f",
+   "kind": "research",
+   "title": "Pilot study of noninvasive canine lipoma ablation by histotripsy focused ultrasound therapy",
+   "url": "https://doi.org/10.48321/d1b81ef386",
+   "published": "2026-09-12",
+   "venue": "California Digital Library",
+   "type": "other",
+   "authors": [
+    "Adam D. Maxwell"
+   ],
+   "followed_authors": [
+    "Adam Maxwell"
+   ],
+   "abstract": "This is a project for a pilot trial to treat canine lipomas with histotripsy, a noninvasive focused ultrasound ablation method. Lipomas are benign growths, representing the most common skin tumor in the dog. Management of simple lipomas may only require observation. However, larger or complex lipomas may need intervention, which is surgical with radiation in specific cases, and may be an overly aggressive approach for a benign, non-life- threatening tumor. Histotripsy is a non-thermal focused ultrasound method that can precisely target and destroy abnormal tissues, without incisions or radiation. This study will evaluate the feasibility of treating canine lipomas with histotripsy, with the long-term goal of developing a safe and effective noninvasive alternative for this disease. In this study, dogs with lipomas will be treated. The expected outcomes are that histotripsy treatment will produce shrinkage of the lipoma, without causing adverse effects to the patient."
   },
   {
    "id": "r3522dcf51a",

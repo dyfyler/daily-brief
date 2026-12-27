@@ -165,7 +165,7 @@ def fetch_research(cfg, now):
     followed = {a["openalex_id"]: a["name"] for a in cfg["authors"]}
     since = (now - dt.timedelta(days=cfg["research_window_days"])).date().isoformat()
     flt = "author.id:%s,from_publication_date:%s" % ("|".join(followed), since)
-    url = ("https://api.openalex.org/works?per-page=100&sort=publication_date:desc&filter="
+    url = ("https://api.openalex.org/works?per-page=200&sort=publication_date:desc&filter="
            + urllib.parse.quote(flt))
     results = json.loads(http_get(url, timeout=40))["results"]
     papers, seen = [], set()
