@@ -1,239 +1,254 @@
 {
- "note": "Russia renews strikes on Kyiv after a Christmas truce, Israel targets Hezbollah's military chief and U.S. pressure on Cuba grows.",
+ "note": "Israel's killing of a top Hezbollah commander near Beirut leads today's news.",
  "news": [
   {
-   "id": "naf27f68db4",
+   "id": "n8e38cba3fd",
    "topic": "World",
-   "summary": "Russia resumed missile and drone strikes on Kyiv and other areas after a two-day Christmas ceasefire ended, the first of three planned over the holidays. At least one person was killed and more than a dozen wounded in the capital.",
-   "places": [
-    "UA"
-   ],
-   "also": [
-    "n4f2f1f68c8",
-    "nb49593e2ea",
-    "n8473312d8a",
-    "n4e0aca05f8"
-   ]
-  },
-  {
-   "id": "n9f92ca6717",
-   "topic": "World",
-   "summary": "Israel says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in an air strike south of Beirut. The strike threatens Lebanon's fragile truce.",
-   "places": [
-    "LB",
-    "IL"
-   ],
-   "also": [
-    "nda28116f64",
-    "n8a69b314ba",
-    "nd02be9b988",
-    "ncbb41470b7"
-   ]
-  },
-  {
-   "id": "na6ff27001e",
-   "topic": "World",
-   "summary": "The U.S. military is drilling near Cuba, where a Navy warship was spotted, as President Trump weighs possible military action. Lawmakers from both parties are cautioning against an operation.",
-   "places": [
-    "CU"
-   ],
-   "also": [
-    "n2b62dcb125",
-    "ne3bdc3359e",
-    "nd0ed668f2c",
-    "na8cb8f18d8"
-   ]
-  },
-  {
-   "id": "n7945a44772",
-   "topic": "World",
-   "summary": "Right-wing protesters clashed with police at a large Tel Aviv rally against Israel's new government under Prime Minister Gadi Eisenkot. Police say 31 officers were injured and 29 people arrested.",
-   "places": [
-    "IL"
-   ],
-   "also": [
-    "nf163061b81",
-    "n9aa8572da2",
-    "n460193e836",
-    "n89ebb7ebe9"
-   ]
-  },
-  {
-   "id": "n836ed3c6ec",
-   "topic": "World",
-   "summary": "All flights at Beirut airport were suspended as Hezbollah supporters blocked roads in a sit-in. It is described as the worst showdown between Hezbollah and the government in years.",
+   "summary": "Israel killed a senior Hezbollah military commander in a strike in the Mount Lebanon area near Beirut on Saturday. It was Israel's closest attack to the Lebanese capital in some time, and supporters have since gathered for the funeral.",
    "places": [
     "LB"
    ],
    "also": [
-    "ndac5730f04",
-    "n8895e8d3bb"
+    "n9027f02aff",
+    "nacc2ebfb86",
+    "n0bc38a9761",
+    "n52a38f56c2"
    ]
   },
   {
-   "id": "n3931d30578",
+   "id": "n301d555109",
    "topic": "World",
-   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad to evacuate, escalating a dispute over government moves to disarm militias. Iraq has put security forces on high alert.",
+   "summary": "Russian attacks killed 12 people in Ukraine, while European nations reported drone crashes and incursions. Both sides have leaned more on long-range strikes as the front line stagnates.",
    "places": [
-    "IQ"
+    "UA"
    ],
    "also": [
-    "nd8efb1a48a",
-    "ne7622979c9",
-    "n9fa9089195"
+    "n72e809ec7e",
+    "n8b458d7486",
+    "nf41bb5fcc8",
+    "naf27f68db4"
+   ]
+  },
+  {
+   "id": "nd0ed668f2c",
+   "topic": "World",
+   "summary": "Lawmakers from both parties are cautioning the Trump administration against a potential military operation targeting Cuba. A U.S. warship has been seen near the island amid military drills.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "nfa0e215080",
+    "n45791cedb8",
+    "n663d7c8841",
+    "n1ce1207ee6"
+   ]
+  },
+  {
+   "id": "n8d67588ea8",
+   "topic": "World",
+   "summary": "Serbia is voting for president as the student movement takes over parts of the power structure built under Vucic. Radomir Saicic, a chemistry academic running for the Students List, is seen as the front-runner.",
+   "places": [
+    "RS"
+   ],
+   "also": [
+    "nbd84b81e74",
+    "n706be9c111",
+    "n220991c18b",
+    "nd9d419bb1a"
+   ]
+  },
+  {
+   "id": "n54e7fa4358",
+   "topic": "World",
+   "summary": "Unrest led by Benjamin Netanyahu is an early test for Prime Minister Gadi Eisenkot, who took office two weeks ago. Eisenkot has vowed a crackdown after violent anti-government protests.",
+   "places": [
+    "IL"
+   ],
+   "also": [
+    "nc2c8627add",
+    "n9dbf3fa7f6",
+    "nf5212fcafa",
+    "nc82bc45e4c"
+   ]
+  },
+  {
+   "id": "n109ee98725",
+   "topic": "World",
+   "summary": "Debris from an intercepted Houthi missile killed two women in Riyadh, officials say. They are the first deaths in the Saudi capital from the fighting with the Iran-backed group since October.",
+   "places": [
+    "SA"
+   ],
+   "also": [
+    "n0a08398beb",
+    "nf30ca5530b",
+    "na3895efeaa",
+    "n04a2fc50b4"
    ]
   },
   {
    "id": "n52e86bc31c",
    "topic": "Health",
-   "summary": "Congo's Ebola outbreak, its fastest growing, has passed 7,000 deaths. Fighting in the mineral-rich east is hampering efforts to contain the virus.",
+   "summary": "Congo's fast-growing Ebola outbreak has passed 7,000 deaths. Violence in the mineral-rich east is hampering efforts to contain the virus.",
    "places": [
     "CD"
-   ]
-  },
-  {
-   "id": "nf30ca5530b",
-   "topic": "World",
-   "summary": "A Houthi attack on Riyadh killed two people, Saudi authorities say. The Iran-allied group had earlier struck the city's international airport.",
-   "places": [
-    "SA"
    ],
    "also": [
-    "n04a2fc50b4",
-    "n5ac7e236cb"
+    "n1cfcf99474",
+    "ne14f15f838"
    ]
   },
   {
-   "id": "nfb4a2dc770",
+   "id": "nd8aad28a0a",
    "topic": "World",
-   "summary": "Finland says it downed a suspected Russian cruise missile carrying explosives and has since reported a second airspace violation by Russia. Poland also says a Russian drone crashed on its territory.",
+   "summary": "Finland accused Russia of a new airspace violation, days after shooting down a suspected missile. An investigation has been launched.",
    "places": [
-    "FI",
-    "PL"
+    "FI"
    ],
    "also": [
-    "nd8aad28a0a",
-    "nb87fb1f275",
-    "nd089b6005b",
-    "nb9f0551b79"
+    "nfb4a2dc770",
+    "nd089b6005b"
    ]
   },
   {
-   "id": "ncc276c3a55",
+   "id": "n89d465f948",
    "topic": "World",
-   "summary": "A crowd crush among people waiting for Christmas food and gifts in Nigeria killed about 20, a day after a similar stampede in the southern city of Calabar.",
+   "summary": "Vessels in the Strait of Hormuz are coming under attack as the Iran war engulfs the waterway, with sailors killed and oil spills mounting.",
    "places": [
-    "NG"
-   ],
-   "also": [
-    "n6b21c09f7a",
-    "nd1c9e49357",
-    "n1b39e0b40a"
+    "IR",
+    "OM"
    ]
   },
   {
-   "id": "n1a5bc3ad37",
+   "id": "nf4faf35548",
    "topic": "U.S.",
-   "summary": "A powerful nor'easter threatens post-Christmas travel on the East Coast, with 62 million people facing flood alerts. Storms are also expected on the West Coast.",
+   "summary": "A study commissioned by the Air Force found it was unprepared for the first weeks of the Iran war. It warned of consequences if the failures are not fixed.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n3931d30578",
+   "topic": "World",
+   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate. The threat escalates its dispute with the United States and with Iraq's government, which has moved to disarm militias.",
+   "places": [
+    "IQ"
+   ],
+   "also": [
+    "nc02386f180",
+    "n12db3643db"
+   ]
+  },
+  {
+   "id": "n52639684c4",
+   "topic": "World",
+   "summary": "",
+   "places": [
+    "IR"
+   ]
+  },
+  {
+   "id": "n640adc38ce",
+   "topic": "World",
+   "summary": "An analysis of more than a decade of ship movements shows how China's navy is extending its reach in the Pacific.",
+   "places": [
+    "TW"
+   ],
+   "also": [
+    "n5a2e7b9893"
+   ]
+  },
+  {
+   "id": "na47c3da466",
+   "topic": "World",
+   "summary": "At least 21 people were killed in a stampede as thousands of fans headed to a military stadium in Yaoundé for a concert by French rapper Tiakola.",
+   "places": [
+    "CM"
+   ],
+   "also": [
+    "n6dce20bd58",
+    "n77a411f002",
+    "n63b46aa478",
+    "ncdeb341aed"
+   ]
+  },
+  {
+   "id": "n3ddec67688",
+   "topic": "U.S.",
+   "summary": "A nor'easter is set to hit the East Coast, putting millions at risk and threatening travel ahead of a busy holiday week.",
    "places": [
     "US"
    ],
    "also": [
     "nb04daa3f6b",
-    "na2d3f143c3",
-    "n8ee27a5e8b"
+    "n67cf665507",
+    "neb8aadd16a",
+    "n1a5bc3ad37"
    ]
   },
   {
-   "id": "n5c40dffa0d",
-   "topic": "Health",
-   "summary": "Health experts warn that flu, a new COVID-19 variant and RSV are all circulating at once across the U.S.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n6d3164d13a",
-   "topic": "Politics",
-   "summary": "At least 80 subpoenas have been issued in a sweeping criminal investigation into Representative Ilhan Omar's immigration history.",
+   "id": "n5f7f3b4e85",
+   "topic": "Technology",
+   "summary": "Congress did not set federal safety rules for artificial intelligence this year. California representatives are positioned to lead a new effort to create the first ones.",
    "places": [
     "US"
    ],
    "also": [
-    "n3de84b188e"
+    "n33588520ed"
+   ]
+  },
+  {
+   "id": "n96e6eaaefd",
+   "topic": "U.S.",
+   "summary": "A Washington Post review identified nearly two dozen new ICE officers allegedly involved in excessive force, lying under oath or illegal arrests, linked to recruits being rushed into the job.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n44a9b94e17",
+   "topic": "Health",
+   "summary": "Drugmakers made significant strides in 2026, developing new medicines and vaccines for some of the deadliest cancers.",
+   "places": []
+  },
+  {
+   "id": "n36dde66eed",
+   "topic": "Science",
+   "summary": "A little-known federal program called X-Labs offers large awards for extremely ambitious research ideas. Some scientists welcome it as an alternative to the status quo.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n73c54e41b6",
+   "topic": "Climate",
+   "summary": "Severe floods linked to El Niño are forcing families in Paraguay, Brazil and Ecuador to evacuate their towns.",
+   "places": [
+    "PY",
+    "BR",
+    "EC"
+   ],
+   "also": [
+    "n592a876d21"
+   ]
+  },
+  {
+   "id": "ncc276c3a55",
+   "topic": "World",
+   "summary": "A crowd crush killed 21 people waiting for food and Christmas gifts in Nigeria, a day after at least 19 died in similar incidents in the country's south.",
+   "places": [
+    "NG"
+   ],
+   "also": [
+    "n6b21c09f7a",
+    "n1b39e0b40a"
    ]
   },
   {
    "id": "n9f965b9a96",
    "topic": "World",
-   "summary": "Under heavy pressure from the Trump administration, Japan agreed to pay 50 percent more toward hosting U.S. troops over the next five years despite its heavy debt.",
+   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record increase in payments for U.S. troops over five years, despite a heavy debt load.",
    "places": [
     "JP"
-   ]
-  },
-  {
-   "id": "nd918ad07ca",
-   "topic": "Technology",
-   "summary": "Data from North Korean hackers shows they used American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims. The FBI says it stole $400 million.",
-   "places": [
-    "KP"
-   ]
-  },
-  {
-   "id": "nfde87977c7",
-   "topic": "World",
-   "summary": "The Dominican Republic says it seized a diesel shipment bound for Cuba, with help from U.S. agencies, as Washington increases pressure on Havana.",
-   "places": [
-    "DO"
-   ],
-   "also": [
-    "naab88379ff"
-   ]
-  },
-  {
-   "id": "n5bbaf48c9a",
-   "topic": "World",
-   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations, after government criticism of its coverage of a deadly attack on a mining project. The network says the move undermines press freedom.",
-   "places": [
-    "PK"
-   ],
-   "also": [
-    "nf56981a5a2"
-   ]
-  },
-  {
-   "id": "neb6a971d27",
-   "topic": "Business",
-   "summary": "Companies have learned that customers will mostly pay higher prices, creating a stubborn inflation threat for the Federal Reserve.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "n9189011ea1"
-   ]
-  },
-  {
-   "id": "ne31c5f65ed",
-   "topic": "Business",
-   "summary": "Average U.S. residential electricity prices rose 10.9% from 2024 to 2026, according to the Energy Information Administration.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n2351908371",
-   "topic": "Health",
-   "summary": "New data shows U.S. life expectancy has reached a record high.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n11e1f6b5ef",
-   "topic": "Business",
-   "summary": "China plans to regulate solar and lithium-battery production capacity next year to tackle disorderly competition.",
-   "places": [
-    "CN"
    ]
   }
  ],
