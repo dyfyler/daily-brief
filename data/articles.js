@@ -1,8 +1,8 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-26T23:20+00:00",
+ "updated": "2026-12-27T00:08+00:00",
  "curated": true,
- "note": "Middle East escalation and the end of the Christmas truce in Ukraine lead a quiet holiday weekend.",
+ "note": "Israel's strike targeting Hezbollah's military chief near Beirut leads, alongside rising U.S. pressure on Cuba and renewed Russian attacks on Kyiv.",
  "news": [
   {
    "id": "n9f92ca6717",
@@ -11,7 +11,7 @@ window.SITE_DATA = {
    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T21:38+00:00",
-   "summary": "Israel said it struck near Beirut to target Bilal Abu Issa, whom it identifies as Hezbollah's top military commander. Outlets describe it as the first Israeli strike near the Lebanese capital in months and the most significant since Gadi Eisenkot became prime minister.",
+   "summary": "Israel says it targeted Hezbollah's top military commander in an air strike near Beirut. The BBC calls it the most significant Israeli attack on the group since Gadi Eisenkot became prime minister this month.",
    "topic": "World",
    "also": [
     {
@@ -27,36 +27,8 @@ window.SITE_DATA = {
      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
     },
     {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
-    }
-   ]
-  },
-  {
-   "id": "nb49593e2ea",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-   "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-   "published": "2026-12-26T19:14+00:00",
-   "summary": "Russia hit Kyiv with missiles shortly after a 48-hour Christmas truce expired, the first of three U.S.-backed holiday ceasefires. Zelensky warned that Russia may be preparing a massive attack before New Year's.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-    },
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-    },
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
     }
    ]
   },
@@ -67,16 +39,16 @@ window.SITE_DATA = {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
    "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
    "published": "2026-12-26T16:37+00:00",
-   "summary": "A U.S. warship was seen off Cuba and more than a dozen Air Force tankers flew to Florida as President Trump weighs military action. The Pentagon called the activity training events, and lawmakers are warning against intervention.",
+   "summary": "A U.S. warship was seen off Cuba after a series of military drills in the area, as President Trump weighs military action.",
    "topic": "World",
    "also": [
     {
      "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald"
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows"
     },
     {
      "source": "Al Jazeera",
@@ -89,138 +61,58 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n7945a44772",
+   "id": "naf27f68db4",
    "kind": "news",
    "source": "New York Times",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "published": "2026-12-26T22:42+00:00",
-   "summary": "Large crowds of Benjamin Netanyahu's supporters rallied against Israel's new government, and at least 13 police officers were reported injured in clashes. Prime Minister Gadi Eisenkot warned against incitement.",
+   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "published": "2026-12-26T17:51+00:00",
+   "summary": "Russia struck Kyiv after a 48-hour Christmas cease-fire ended. The truce, negotiated by the Trump administration, was the first of three planned for the holidays.",
    "topic": "World",
    "also": [
     {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
     },
     {
      "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "nd8aad28a0a",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T16:48+00:00",
-   "summary": "Finland reported a second Russian airspace violation in a week, days after shooting down a suspected cruise missile, and Poland said a Russian drone crashed on its territory.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
+     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
     },
     {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": "n3931d30578",
+   "id": "n460193e836",
    "kind": "news",
-   "source": "New York Times",
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "published": "2026-12-26T18:51+00:00",
-   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad to evacuate, and Iraq put its security forces on highest alert.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
-    },
-    {
-     "source": "ABC News",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
-    }
-   ]
-  },
-  {
-   "id": "n04a2fc50b4",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "Houthi Attack Kills Two in Saudi Capital",
-   "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
-   "published": "2026-12-26T16:49+00:00",
-   "summary": "Two women were killed in Riyadh in a Houthi missile attack, reportedly by debris from an interception, as fighting between Saudi Arabia and the Houthis escalates.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": "n344715b436",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-   "published": "2026-12-26T15:42+00:00",
-   "summary": "Hezbollah supporters blocked the road to Beirut's airport again, forcing travellers to walk with their luggage, and flights were suspended.",
+   "source": "Washington Post",
+   "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+   "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+   "published": "2026-12-26T22:39+00:00",
+   "summary": "Thousands protested Israel's new government after Benjamin Netanyahu called for demonstrations, and police officers were injured in clashes. Some officials are alarmed by his refusal to accept the election results.",
    "topic": "World",
    "also": [
     {
      "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ncc276c3a55",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T20:45+00:00",
-   "summary": "A crowd crush killed about 20 people waiting for food and Christmas gifts in northern Nigeria, a day after at least 19 died in a similar incident in the south.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution"
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
     }
    ]
   },
@@ -231,20 +123,152 @@ window.SITE_DATA = {
    "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
    "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
    "published": "2026-12-26T16:15+00:00",
-   "summary": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
+   "summary": "Deaths in Congo's fast-growing Ebola outbreak have topped 7,000. Violence in the mineral-rich east is hampering efforts to contain the virus.",
    "topic": "Health",
    "also": []
   },
   {
-   "id": "n2f72e3e395",
+   "id": "n3931d30578",
    "kind": "news",
-   "source": "Fox News",
-   "title": "Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
-   "url": "https://www.foxnews.com/health/popular-flu-drug-linked-worse-outcomes-certain-severely-ill-patients-study-finds",
-   "published": "2026-12-26T20:30+00:00",
-   "summary": "A REMAP-CAP trial published in The Lancet found that oseltamivir (Tamiflu) showed no survival benefit in certain severely ill patients.",
-   "topic": "Health",
+   "source": "New York Times",
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "published": "2026-12-26T18:51+00:00",
+   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate, escalating its dispute with the United States and the Iraqi government.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "nd8aad28a0a",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T16:48+00:00",
+   "summary": "Finland reported a new suspected Russian violation of its airspace, days after shooting down a suspected missile. An investigation has been launched.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": "nb09d9e1e31",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "published": "2026-12-26T16:55+00:00",
+   "summary": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
+   "topic": "World",
    "also": []
+  },
+  {
+   "id": "nb4aae85d55",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "published": "2026-12-26T17:54+00:00",
+   "summary": "Missile debris killed two women in Riyadh as fighting tied to Yemen intensified, the first conflict-related deaths in the Saudi capital since October.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n1a5bc3ad37",
+   "kind": "news",
+   "source": "NBC News",
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "published": "2026-12-26T16:53+00:00",
+   "summary": "A powerful nor'easter threatens the East Coast and post-Christmas travel, with 62 million people facing flood alerts.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+    }
+   ]
+  },
+  {
+   "id": "nfc6dc6f169",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "published": "2026-12-26T15:43+00:00",
+   "summary": "At least 20 people died when a crowd surged through a gate at an event in Nigeria's Bauchi state, a day after 19 were killed in a similar crush in Calabar.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+    }
+   ]
   },
   {
    "id": "n264e820c38",
@@ -253,7 +277,7 @@ window.SITE_DATA = {
    "title": "Can the US block China’s access to AI chips?",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
    "published": "2026-12-26T19:04+00:00",
-   "summary": "President Trump says he will sign a bill that further restricts China's access to advanced AI chips.",
+   "summary": "President Trump says he will sign a bill tightening export controls aimed at China's access to advanced AI chips.",
    "topic": "Technology",
    "also": [
     {
@@ -263,44 +287,18 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nd918ad07ca",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-   "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-26T02:00+00:00",
-   "summary": "A trove of the operatives’ own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.",
-   "topic": "Technology",
-   "also": []
-  },
-  {
-   "id": "n33588520ed",
-   "kind": "news",
-   "source": "Axios",
-   "title": "Congress \"literally can't keep up\" with all the AI bills",
-   "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-   "published": "2026-12-26T12:00+00:00",
-   "summary": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental questions about how the…",
-   "topic": "Technology",
-   "also": []
-  },
-  {
-   "id": "nf56981a5a2",
+   "id": "n836ed3c6ec",
    "kind": "news",
    "source": "BBC",
-   "title": "Al Jazeera network banned from operating in Pakistan",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T07:05+00:00",
-   "summary": "Pakistan shut down Al Jazeera's Islamabad bureau, citing regulatory violations. The move followed government criticism of the network's coverage of a militant attack.",
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:03+00:00",
+   "summary": "Beirut suspended all flights as protesters blocked roads again, in the worst showdown between Hezbollah and the government in years.",
    "topic": "World",
    "also": [
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
     }
    ]
   },
@@ -311,25 +309,9 @@ window.SITE_DATA = {
    "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
    "published": "2026-12-26T15:50+00:00",
-   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
    "topic": "World",
    "also": []
-  },
-  {
-   "id": "n4d4bb7c82c",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T15:19+00:00",
-   "summary": "Boko Haram killed 56 Chadian soldiers near the Niger border, according to the army, amid a resurgence of jihadist violence around Lake Chad.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-    }
-   ]
   },
   {
    "id": "n6d3164d13a",
@@ -338,20 +320,56 @@ window.SITE_DATA = {
    "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
    "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
    "published": "2026-12-26T20:06+00:00",
-   "summary": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
+   "summary": "At least 80 subpoenas have been issued in a sprawling criminal investigation into Representative Ilhan Omar's immigration history.",
    "topic": "Politics",
    "also": []
   },
   {
-   "id": "nc2a8306c47",
+   "id": "nd918ad07ca",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-   "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
-   "published": "2026-12-26T11:00+00:00",
-   "summary": "The cost of the Iran war and renewed interest in joining the military have taxed the Pentagon’s budget and fueled Democrats’ accusations of mismanagement.",
-   "topic": "Politics",
+   "source": "Wall Street Journal",
+   "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+   "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T02:00+00:00",
+   "summary": "Data from North Korean operatives shows them using American chatbots throughout a scheme that hit more than 1,400 victims. The FBI says $400 million was stolen.",
+   "topic": "Technology",
    "also": []
+  },
+  {
+   "id": "n5bbaf48c9a",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "published": "2026-12-26T22:27+00:00",
+   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations. The move followed government criticism of the network's coverage of a deadly attack on a mining project.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": "n08b269ed20",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Rescuers search for survivors after deadly Ecuador landslides",
+   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T03:50+00:00",
+   "summary": "At least 17 people have been killed in landslides caused by torrential rain in Ecuador's Esmeraldas province, the government says.",
+   "topic": "Climate",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods"
+    }
+   ]
   },
   {
    "id": "neb6a971d27",
@@ -360,54 +378,12 @@ window.SITE_DATA = {
    "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
    "url": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
    "published": "2026-12-26T02:00+00:00",
-   "summary": "After years of shocks, executives have learned that customers will mostly pay up, creating a stubborn inflation threat for the Fed.",
+   "summary": "Companies keep raising prices after finding that customers will mostly pay, creating a stubborn inflation threat for the Federal Reserve.",
    "topic": "Business",
-   "also": []
-  },
-  {
-   "id": "ne31c5f65ed",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Why your electric bills have gone up so much in recent years",
-   "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-   "published": "2026-12-26T18:22+00:00",
-   "summary": "Average national retail residential electricity prices rose 10.9% from 2024 to 2026, according to the U.S. Energy Information Administration.",
-   "topic": "Business",
-   "also": []
-  },
-  {
-   "id": "n1a5bc3ad37",
-   "kind": "news",
-   "source": "NBC News",
-   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-   "published": "2026-12-26T16:53+00:00",
-   "summary": "A developing nor'easter threatens post-Christmas travel on the East Coast, with tens of millions under flood alerts and more rain and snow expected in the West early in the week.",
-   "topic": "U.S.",
    "also": [
     {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
-    },
-    {
-     "source": "ABC News",
-     "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
-    }
-   ]
-  },
-  {
-   "id": "n27cc32d432",
-   "kind": "news",
-   "source": "ABC News",
-   "title": "Four killed, including three children, in stabbing in Florida apartment",
-   "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-   "published": "2026-12-26T22:10+00:00",
-   "summary": "Three children and a woman were stabbed to death in a St. Petersburg, Florida apartment. Police say the suspect called 911 himself.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=pls_whats_news_us_business_f"
     }
    ]
   },
@@ -418,19 +394,19 @@ window.SITE_DATA = {
    "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
    "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
    "published": "2026-12-25T22:09+00:00",
-   "summary": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act.",
+   "summary": "U.S. wildlife officials were left in the dark when the administration overhauled the Endangered Species Act. The finalized change could benefit developers and oil and gas companies.",
    "topic": "Climate",
    "also": []
   },
   {
-   "id": "n60bc9f5795",
+   "id": "n2f72e3e395",
    "kind": "news",
-   "source": "NPR",
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "published": "2026-12-25T17:33+00:00",
-   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-   "topic": "Science",
+   "source": "Fox News",
+   "title": "Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
+   "url": "https://www.foxnews.com/health/popular-flu-drug-linked-worse-outcomes-certain-severely-ill-patients-study-finds",
+   "published": "2026-12-26T20:30+00:00",
+   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill patients.",
+   "topic": "Health",
    "also": []
   }
  ],
@@ -454,7 +430,7 @@ window.SITE_DATA = {
     "Rehman Ali",
     "Jeremy Dahl"
    ],
-   "summary": "Adapts a seismic technique, wave-equation migration velocity analysis, to pulse-echo ultrasound. Because reverse-time migration is differentiable with respect to sound speed, the method can recover a sound speed map that minimizes aberration in the B-mode image."
+   "summary": "The authors used wave simulation and reverse-time migration to estimate sound speed maps that reduce aberration in synthetic aperture ultrasound images. The approach, a form of diffraction tomography borrowed from seismic imaging, works because the reconstruction is differentiable with respect to sound speed."
   },
   {
    "id": "r693c3b78e7",
@@ -476,7 +452,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "Tests histotripsy as a way to break up bacterial biofilms on infected ventriculoperitoneal shunts, which currently have to be removed and replaced. Histotripsy has cleared biofilms on surgical meshes and catheters before but had not been evaluated on shunts."
+   "summary": "This work set out to test whether histotripsy, a non-thermal focused ultrasound therapy, can destroy bacterial biofilm in infected brain shunts. Histotripsy has removed biofilm from surgical mesh and urinary catheters before, but the available abstract text ends before the shunt results."
   },
   {
    "id": "ra4a3164c54",
@@ -493,7 +469,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Michael Oelze"
    ],
-   "summary": "Uses deep learning to assist full-waveform inversion for attenuation imaging in ultrasound tomography. In simulations it cut computational cost by 28% and improved attenuation accuracy by 70% when sound speed estimates were accurate enough."
+   "summary": "Researchers used deep learning to assist full waveform inversion for mapping acoustic attenuation in ultrasound computed tomography. In simulations it cut computing cost by 28% and improved accuracy by 70% when paired with sufficiently accurate sound speed estimates."
   },
   {
    "id": "rbddd0eaec4",
@@ -513,7 +489,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Jeremy Dahl"
    ],
-   "summary": "Proposes a U-Net that combines several quantitative ultrasound parameter maps to estimate liver fat fraction pixel by pixel, trained against MRI proton density fat fraction. The aim is to detect uneven fat accumulation in fatty liver disease."
+   "summary": "The team proposed a U-Net network that combines several quantitative ultrasound measures to estimate liver fat fraction pixel by pixel. The goal is to detect uneven fat buildup, though the available abstract text ends before the results."
   },
   {
    "id": "rf593eed963",
@@ -535,7 +511,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "A mouse study of combining mechanical focused ultrasound ablation with anti-PD1 immunotherapy for osteosarcoma, building on earlier ablation work in dogs with spontaneous tumors."
+   "summary": "This mouse study proposes combining mechanical focused ultrasound ablation with an anti-PD1 immunotherapy drug to treat osteosarcoma. The authors hypothesize the pairing will improve tumor control, and the available abstract text ends before any results."
   },
   {
    "id": "r83299e90c5",
@@ -584,7 +560,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "A systematic review of adverse events across 141 histotripsy studies, 27 of them clinical. Acute safety looks acceptable in selected settings, but serious events such as bowel perforation, kidney injury, vascular injury and thrombosis call for caution."
+   "summary": "A systematic review of 141 studies examined adverse events from histotripsy ablation in living subjects. Early data suggest acceptable short-term safety in some settings, but reports of serious events such as bowel perforation, kidney injury and blood vessel injury call for caution."
   },
   {
    "id": "r65d057a20f",
@@ -610,7 +586,7 @@ window.SITE_DATA = {
     "et al."
    ],
    "followed_authors": [],
-   "summary": "Describes an initiative to build a large open collection of raw ultrasound channel data. Most public datasets hold only reconstructed images, which limits work on general-purpose and foundation models that operate on the signals themselves."
+   "summary": "The authors introduce an initiative to build a large open collection of raw ultrasound channel data. They argue that scarce raw data limits methods that work directly on ultrasound signals, including for problems like aberration correction."
   },
   {
    "id": "r600ea885bd",
@@ -653,7 +629,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Michael Oelze"
    ],
-   "summary": "Derives closed-form expressions for fundamental and harmonic pressure amplitudes in media with arbitrary power-law attenuation. For linear frequency dependence, simulation error in fundamental-band depletion fell from 35-42% with the classical expressions to 0-2%."
+   "summary": "The authors derived closed-form expressions for harmonic pressure amplitudes in tissue whose attenuation follows any power law. In simulations with linear frequency dependence, error fell from 35-42% with classical formulas to 0-2% with the new ones."
   },
   {
    "id": "rd723eeb47e",
@@ -676,7 +652,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "Systematically varies histotripsy pulse duration and pulse repetition frequency in a fibrous tissue-mimicking hydrogel to see how they shape cavitation and liquefaction, since tough fibrous tissue remains hard to treat."
+   "summary": "Researchers varied histotripsy pulse length and repetition rate to see how they affect cavitation and liquefaction in a fibrous tissue-mimicking gel. The study addresses how to treat tough tissues more effectively, though the available abstract text ends before the main findings."
   },
   {
    "id": "r1e8f26faa4",
@@ -846,7 +822,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "Investigates single-cycle histotripsy at pulse repetition frequencies of 500 to 2500 Hz for rapid ablation, in red blood cell phantoms and porcine liver, compared against a 1 Hz control."
+   "summary": "The study tested single-cycle histotripsy at high pulse repetition rates for faster tissue ablation, using gel phantoms and porcine liver. It built on earlier evidence that efficiency holds up across a wide range of rates, but the available abstract text ends before the results."
   },
   {
    "id": "rc6a5ef515d",
@@ -873,7 +849,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "Presents a miniaturized focused ultrasound extraction (FUSE) system that breaks down tough tissue samples to release DNA, aimed at making sample preparation fast enough for point-of-care genetic testing."
+   "summary": "The authors developed a miniaturized focused ultrasound system that breaks up tough tissue to release DNA for point-of-care genetic testing. It aims to widen the range of samples such tests can handle, though the available abstract text ends before performance results."
   },
   {
    "id": "rf5767be32e",
@@ -895,7 +871,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Jeremy Dahl"
    ],
-   "summary": "Introduces a frequency estimator for H-scan ultrasound that combines 2D autocorrelation with a matched filter, to suppress noise in uniform regions while keeping tissue boundaries sharp."
+   "summary": "Researchers introduced a frequency estimator that combines 2D autocorrelation with a matched filter for H-scan tissue characterization. It is designed to reduce noise in uniform regions while keeping tissue boundaries sharp."
   },
   {
    "id": "r394831bdc8",
@@ -917,7 +893,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Jeremy Dahl"
    ],
-   "summary": "Proposes MBFormer, a transformer for 3D time-series ultrasound data that separates microbubbles bound to molecular targets from free-floating ones, to reduce false positives in nondestructive ultrasound molecular imaging."
+   "summary": "The authors propose MBFormer, a transformer model that analyzes time-series ultrasound data to tell targeted microbubbles bound to biomarkers from free-floating ones. The aim is fewer false positives in ultrasound molecular imaging for early cancer detection."
   },
   {
    "id": "r2797dd5968",
@@ -936,7 +912,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Michael Oelze"
    ],
-   "summary": "Proposes a pulse sequence that sums acquisitions from interleaved transmit subapertures to recover a linearly scaled low-pressure signal. This removes the need to know the pressure scaling factor when estimating the nonlinearity parameter B/A."
+   "summary": "Researchers proposed a pulse sequence using interleaved transmit subapertures to recover the low-pressure signal needed for nonlinearity parameter imaging. This is meant to remove the need to know an acoustic pressure scaling factor, which has limited experimental use."
   },
   {
    "id": "r3522dcf51a",
@@ -959,7 +935,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Michael Oelze"
    ],
-   "summary": "Introduces DAM-PACT, a photoacoustic tomography framework that improves 3D vascular imaging using standard linear arrays in place of complex custom transducer geometries."
+   "summary": "The authors introduced a photoacoustic tomography framework that modulates the detection aperture to improve 3D vascular imaging. It is designed to work with standard linear arrays rather than complex custom transducers."
   }
  ]
 };
