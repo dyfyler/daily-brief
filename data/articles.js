@@ -430,7 +430,7 @@ window.SITE_DATA = {
     "Rehman Ali",
     "Jeremy Dahl"
    ],
-   "summary": "The authors used wave simulation and reverse-time migration to estimate sound speed maps that reduce aberration in synthetic aperture ultrasound images. The approach, a form of diffraction tomography borrowed from seismic imaging, works because the reconstruction is differentiable with respect to sound speed."
+   "summary": "The authors used wave simulation and reverse-time migration to estimate sound speed maps that reduce aberration in synthetic aperture ultrasound images. In phantoms, point target resolution improved from 1.22 to 0.32 mm and lesion contrast rose from 3.05 to 4.39 dB."
   },
   {
    "id": "r693c3b78e7",
@@ -452,7 +452,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "This work set out to test whether histotripsy, a non-thermal focused ultrasound therapy, can destroy bacterial biofilm in infected brain shunts. Histotripsy has removed biofilm from surgical mesh and urinary catheters before, but the available abstract text ends before the shunt results."
+   "summary": "This study tested whether histotripsy, a non-thermal focused ultrasound therapy, can destroy bacterial biofilm on infected brain shunts. All tested doses significantly reduced biofilm compared with untreated controls, and a 1-log drop in bacterial viability was reported."
   },
   {
    "id": "ra4a3164c54",
@@ -489,7 +489,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Jeremy Dahl"
    ],
-   "summary": "The team proposed a U-Net network that combines several quantitative ultrasound measures to estimate liver fat fraction pixel by pixel. The goal is to detect uneven fat buildup, though the available abstract text ends before the results."
+   "summary": "The team built a U-Net network that combines several quantitative ultrasound maps to estimate liver fat fraction pixel by pixel, using data from 30 participants. Combining H-scan, attenuation and Nakagami parameters worked best, with a correlation of 0.92 and an area under the curve of 0.98."
   },
   {
    "id": "rf593eed963",
@@ -511,7 +511,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "This mouse study proposes combining mechanical focused ultrasound ablation with an anti-PD1 immunotherapy drug to treat osteosarcoma. The authors hypothesize the pairing will improve tumor control, and the available abstract text ends before any results."
+   "summary": "This mouse study combined mechanical focused ultrasound ablation with an anti-PD1 immunotherapy drug to treat osteosarcoma. Low and medium dose combinations did better than either treatment alone or no treatment."
   },
   {
    "id": "r83299e90c5",
@@ -586,7 +586,7 @@ window.SITE_DATA = {
     "et al."
    ],
    "followed_authors": [],
-   "summary": "The authors introduce an initiative to build a large open collection of raw ultrasound channel data. They argue that scarce raw data limits methods that work directly on ultrasound signals, including for problems like aberration correction."
+   "summary": "The authors introduce Open-H-RF, a community dataset of about 40 TB of raw ultrasound channel data in 19,332 acquisitions from 39 institutions. It spans living subjects, phantoms and simulations, and supports tasks such as aberration correction and sound speed estimation."
   },
   {
    "id": "r600ea885bd",
@@ -652,7 +652,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "Researchers varied histotripsy pulse length and repetition rate to see how they affect cavitation and liquefaction in a fibrous tissue-mimicking gel. The study addresses how to treat tough tissues more effectively, though the available abstract text ends before the main findings."
+   "summary": "Researchers varied histotripsy pulse length and repetition rate to see how they affect cavitation and liquefaction in a fibrous tissue-mimicking gel. Pulses of 1,000 cycles at 10 Hz liquefied volume fastest, while short, rapid pulses caused much damage but little full liquefaction."
   },
   {
    "id": "r1e8f26faa4",
@@ -822,7 +822,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "The study tested single-cycle histotripsy at high pulse repetition rates for faster tissue ablation, using gel phantoms and porcine liver. It built on earlier evidence that efficiency holds up across a wide range of rates, but the available abstract text ends before the results."
+   "summary": "The study tested single-cycle histotripsy at high pulse repetition rates for faster tissue ablation, using gel phantoms and porcine liver. Efficacy in phantoms did not differ significantly from 500 to 2500 Hz, and liver ablation was complete or nearly so after 600 to 800 pulses."
   },
   {
    "id": "rc6a5ef515d",
@@ -849,7 +849,7 @@ window.SITE_DATA = {
    "followed_authors": [
     "Eli Vlaisavljevich"
    ],
-   "summary": "The authors developed a miniaturized focused ultrasound system that breaks up tough tissue to release DNA for point-of-care genetic testing. It aims to widen the range of samples such tests can handle, though the available abstract text ends before performance results."
+   "summary": "The authors built a miniaturized focused ultrasound device that breaks up tough tissue to release DNA for point-of-care genetic testing. It produced sustained cavitation and released DNA suitable for PCR-based detection from fish and timber tissues."
   },
   {
    "id": "rf5767be32e",
