@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T23:20+00:00",
+ "fetched": "2026-12-27T00:07+00:00",
  "feed_report": [
   {
    "source": "New York Times",
@@ -59,7 +59,7 @@
   {
    "source": "NBC News",
    "url": "https://feeds.nbcnews.com/nbcnews/public/news",
-   "status": "16 items"
+   "status": "17 items"
   },
   {
    "source": "CBS News",
@@ -89,17 +89,17 @@
   {
    "source": "Bloomberg",
    "url": "https://feeds.bloomberg.com/politics/news.rss",
-   "status": "7 items"
+   "status": "6 items"
   },
   {
    "source": "Bloomberg",
    "url": "https://feeds.bloomberg.com/markets/news.rss",
-   "status": "7 items"
+   "status": "8 items"
   },
   {
    "source": "The Atlantic",
    "url": "https://www.theatlantic.com/feed/all/",
-   "status": "14 items"
+   "status": "10 items"
   },
   {
    "source": "PBS NewsHour",
@@ -109,7 +109,7 @@
   {
    "source": "Axios",
    "url": "https://api.axios.com/feed/",
-   "status": "8 items"
+   "status": "7 items"
   },
   {
    "source": "Associated Press",
@@ -140,6 +140,132 @@
  "research_status": "ok",
  "news": [
   {
+   "id": "n7945a44772",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "published": "2026-12-27T00:02+00:00",
+   "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government."
+  },
+  {
+   "id": "n729776b57a",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+   "published": "2026-12-26T23:56+00:00",
+   "description": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month."
+  },
+  {
+   "id": "n6f1d6bdcd0",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+   "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:51+00:00",
+   "description": "How much attention did you pay to what happened in the world over the past seven days?"
+  },
+  {
+   "id": "nf163061b81",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:50+00:00",
+   "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+  },
+  {
+   "id": "n8916062e4b",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Montana All-American WR Brooks Davis to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTlfN2VlR2hjeDhacGZfblN2QkhZWS00SG81X2paelcxS0EtM1VyNzlhMUZNX3gzcUlnSXZ4MWlDVWp5aFhDOGNzU1pPY2U3eWFjRmdGblNzeFpZWkNzai13RENEV1dxVDMwUG1PMWZVVzBmQk5mcjFFeDVzcmRBVnYzbXY2VXlvWHRTaXd5LTRzaHJuaktNT1VoakZQb0hyYTcyZGpJUjVDdw?oc=5",
+   "published": "2026-12-26T23:41+00:00",
+   "description": ""
+  },
+  {
+   "id": "na41f11aac4",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+   "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:41+00:00",
+   "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+  },
+  {
+   "id": "n3780ae49c3",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Tampa Bay Lightning at Florida Panthers odds, picks and predictions",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkh3a3JNLW5jMnBld0RqWGdqSlpacHNPT3lNVUk0dDl5SXNHMVdoRlVwLWQ3NV9UNUE2YTN6alUtRTY0dmJGYk1vck5UWEVBbVRKNjVxNEVKMU9pY0V1UWd5bHd5R2ZORkpibDRDbFJ2R1UxM0tqU25ZTzFsNTJHVnV0SS10OTB2ekpOa21VN3lwbXF2cjBUb2d6a25hcEhzcnA1XzY5LWN1dUhGeTdqZTZjVnR3N3JXTFEtdENGbjB2bTg?oc=5",
+   "published": "2026-12-26T23:40+00:00",
+   "description": ""
+  },
+  {
+   "id": "ne591cc2674",
+   "kind": "news",
+   "source": "NBC News",
+   "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+   "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+   "published": "2026-12-26T23:35+00:00",
+   "description": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress."
+  },
+  {
+   "id": "nb04daa3f6b",
+   "kind": "news",
+   "source": "NPR",
+   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+   "published": "2026-12-26T23:30+00:00",
+   "description": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country."
+  },
+  {
+   "id": "nc916286cf4",
+   "kind": "news",
+   "source": "Fox News",
+   "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+   "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+   "published": "2026-12-26T23:27+00:00",
+   "description": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States as a U.S. Navy warship is spotted off the coast of Cuba on Christmas Eve."
+  },
+  {
+   "id": "n9aa8572da2",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "published": "2026-12-26T23:26+00:00",
+   "description": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces."
+  },
+  {
+   "id": "ne890756a5e",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+   "published": "2026-12-26T23:25+00:00",
+   "description": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull."
+  },
+  {
+   "id": "n9fec5c477e",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Naz Reid scores 31, Hornets keep rolling with win over Hawks",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjhQaXNydHJvVWYtRDQyZml0ZUE4aEtmTXNZUVVYeEZfanRkQlNuWjZKaU1VZHVadHo2NXdMY01Sc2F2SklVZU92M2MzdzBDelpfX1pHQTJFN1hQVFV1My11NmFsZHl6NXNMVnVaYkJoM3VJWEFyQ01aLTRRbW9lM1dZckVrREZQbnNEZmpmb01qVTNad3cxTlRETUoxallEeHNQSUZ2VzE3bGRtbExnS1IzSVlzeHU5Y1E?oc=5",
+   "published": "2026-12-26T23:24+00:00",
+   "description": ""
+  },
+  {
+   "id": "ndfd65db1c3",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Coinbase says hackers exploited bug to steal corporate cash",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+   "published": "2026-12-26T23:24+00:00",
+   "description": ""
+  },
+  {
    "id": "nb9fd4fb1d8",
    "kind": "news",
    "source": "Fox News",
@@ -147,6 +273,24 @@
    "url": "https://www.foxnews.com/outkick-sports/photo-shows-referees-missed-critical-call-broncos-fumble-sealed-bills-comeback-win",
    "published": "2026-12-26T23:10+00:00",
    "description": "A photo appears to show Pat Bryant's knee was down before the fumble that sealed the Buffalo Bills' Christmas Day comeback over the Denver Broncos."
+  },
+  {
+   "id": "nc4999bcc7b",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+   "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:06+00:00",
+   "description": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country."
+  },
+  {
+   "id": "nfed2cf5257",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Korean food is having a global moment - but is struggling at home",
+   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:05+00:00",
+   "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
   },
   {
    "id": "n9bdf04de58",
@@ -199,7 +343,7 @@
    "source": "Associated Press",
    "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
-   "published": "2026-12-26T22:53+00:00",
+   "published": "2026-12-26T22:56+00:00",
    "description": ""
   },
   {
@@ -212,13 +356,13 @@
    "description": "Northwestern and Virginia coaches resorted to walkie-talkies and signals after a headset outage hit the Pinstripe Bowl in the Bronx with two minutes left."
   },
   {
-   "id": "n7945a44772",
+   "id": "n2275569f25",
    "kind": "news",
-   "source": "New York Times",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "published": "2026-12-26T22:42+00:00",
-   "description": "Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police."
+   "source": "Associated Press",
+   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+   "published": "2026-12-26T22:45+00:00",
+   "description": ""
   },
   {
    "id": "n460193e836",
@@ -227,7 +371,7 @@
    "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
    "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
    "published": "2026-12-26T22:39+00:00",
-   "description": "At least 13 police officers were injured in clashes with protesters as Netanyahu accused the new government of \"selling the country to supporters of terrorism.\""
+   "description": "At least 13 police officers were injured in clashes with protesters. Some officials have raised alarm about Netanyahu’s refusal to accept the election results."
   },
   {
    "id": "nee7cdea911",
@@ -275,6 +419,15 @@
    "description": "Sean McVay took full blame for a fourth-and-1 quarterback sneak that Matthew Stafford was stuffed on, one play before Sam Darnold's game-winning TD."
   },
   {
+   "id": "na6de6ec5c6",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Former UFC signee Ahmad Hassanzada convicted of sexually assaulting children",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3Vod3NwTjI1d1M2SVdKWWVjeGpveF8xQ0lGREpVdWViS1g3cVljRHludnlYbnZleUY1azhtdmhEeXJQR2tmTm5RSXFseWtfdUJqWVByNXJiUUQ0Sm5fcnlCN1ZtcTgxcVgzZ205MDJneGVMSm90Z0xaSEczejFJczlrSktQYk00WG1EdzlHcl8xMmcwVEgzSmVPYXJuaHFkaXh3d2dwbXRKVTUzamwwN0xn?oc=5",
+   "published": "2026-12-26T22:30+00:00",
+   "description": ""
+  },
+  {
    "id": "n5b21b8f6c7",
    "kind": "news",
    "source": "Reuters",
@@ -300,6 +453,15 @@
    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
    "published": "2026-12-26T22:27+00:00",
    "description": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan."
+  },
+  {
+   "id": "n1074d2a2ea",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Man City regain second place despite Donnarumma error at Newcastle",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ19ZaFQyUWlzUklzTm40aWdOMW9WSnk5RlVYQWxVNlVGaXd1WS01SWV2X2lZemVlU2pxdE9uY1llX3RJLTkwZUxWTUptNml5QXdTRHI2Vl9JRkI0T0NQOTFna2owbjYwMnVoSU9nY1NuRnVjekV0d0RoQzJzUkdJVTdTdEdoU1ItSEUzZlFhUnpCSDBfUnhQVG9rbWJzU3ZESGZxU2t5RkV6MTAySmpCdEhObw?oc=5",
+   "published": "2026-12-26T22:27+00:00",
+   "description": ""
   },
   {
    "id": "nda28116f64",
@@ -338,6 +500,24 @@
    "description": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target."
   },
   {
+   "id": "n75aca6e6d2",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Bulls bring record-setting bench production into matchup with Pistons",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzNRWXpSemNYeTZGeFU4cXQ0eDltSUtOOTVxMkV1eGpkYXRlQXJOV2RHb1YyUWlXWXh1cDQ2VzA4ZzFzVjNDRmlxZkZodU02UW4tZjB1UlVWUTl0aGFMMm9LTkpRckNFX2drdEkzZW95dHVHbnhMdGpGQ0NxZWV6clpKbzk4VmtXb3hHNFE1YVdKVUR1dmNBUXVQaXF2SG15T0dyM0J4VDdiQ0IwdXk0ck0zVDA1WDhaVEdEYVBaWmJma21GWEVn?oc=5",
+   "published": "2026-12-26T22:17+00:00",
+   "description": ""
+  },
+  {
+   "id": "nc76a876c8d",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "published": "2026-12-26T22:11+00:00",
+   "description": ""
+  },
+  {
    "id": "n5f605b2510",
    "kind": "news",
    "source": "Fox News",
@@ -374,6 +554,15 @@
    "description": ""
   },
   {
+   "id": "n7129039b71",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+   "published": "2026-12-26T22:03+00:00",
+   "description": ""
+  },
+  {
    "id": "n794670c0f3",
    "kind": "news",
    "source": "ABC News",
@@ -381,6 +570,24 @@
    "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
    "published": "2026-12-26T22:02+00:00",
    "description": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday."
+  },
+  {
+   "id": "n6fbc3ece1b",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "7840.ODX - | Stock Price & Latest News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSF8yVnRRSzVXYnhab2l3LS04clB6RFZQLUlCZmJsb09EaTFJU05tMDdVeDRoRFAxeWVoYUlDN21rSkFLaHUtUmxWMHd1Z0JZaTdyZzV6Y2hXd3BrZTYtazNFeWdPd3hvTURTUHNBeWdQb19SU3IxTENGRzBqSUg5XzU3eS1rMExPQWU0amhKaWhUZw?oc=5",
+   "published": "2026-12-26T22:01+00:00",
+   "description": ""
+  },
+  {
+   "id": "nd81e57eefc",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5",
+   "published": "2026-12-26T22:00+00:00",
+   "description": ""
   },
   {
    "id": "nbb782ed423",
@@ -410,13 +617,13 @@
    "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley."
   },
   {
-   "id": "nc8b67719a8",
+   "id": "n60066326d1",
    "kind": "news",
-   "source": "Associated Press",
-   "title": "In a season of close losses, the Texans finally close one out against the Eagles",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeERsanRLaXhnR0toVzFTWklnT1FNV1dqYmw5bERNTmlYbVNuWDRuZ0lGTmhpcFRoWGtQd2FyUXBFNjFiWThnQVY5dzRrakFjMWNyMEhoZnpYY0w0TzFzLU16ZHg4QVctUmtvZE1LT0pCZWdlSks1RE0teWhWTl9HdzBBTDFJQQ?oc=5",
-   "published": "2026-12-26T21:50+00:00",
-   "description": ""
+   "source": "New York Times",
+   "title": "New Law Makes It Easier for New Yorkers to Buy Pepper Spray",
+   "url": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+   "published": "2026-12-26T21:54+00:00",
+   "description": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales."
   },
   {
    "id": "nbe8e27c15a",
@@ -444,6 +651,24 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
    "published": "2026-12-26T21:44+00:00",
    "description": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks."
+  },
+  {
+   "id": "n6a5451631a",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTh5TnlNMEh5R3VZeEtvT2dsOVlhSTdWbzJuTjNsVE04bE5ZWUJWUllCWjRGM1NvMXgxWWc3a1VPS2ZLeU93R1Mzdk1Tc1dHR1REOUdHSDZacDFvOEllMDZuUjlmMTZXVHBrZzdkNFFXUjFHYjRzdDhrTWQwSW0xZ3dKbjBvUjJnVGRJZ0FuTFltVkNPRWZkZXVZRElwSGstR2lSWQ?oc=5",
+   "published": "2026-12-26T21:43+00:00",
+   "description": ""
+  },
+  {
+   "id": "nf73b8757d6",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Brewing nor'easter could 'intensify explosively,' driving rain and wind",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEZtS0tjT1hMQ2t3a1E2WklVYW13OGNXcHNMNEliRGtWZHpqSWZKeDFZVVFEYXVXcUV5QTFHWFF0MnRYR2lHaDhIbXRWUUVXUUJpRXZSbGhrQ1o4X0UzbEFxRm1BRDgtZ3Q4N2tKQ1JFSS1Id212LXNwWFJKYUFrUnZfR1l2eUROT2xRQTY1cjU2czFsWER4alhFZktOZ3V0QXBQR3pQdG5IdktlOHc?oc=5",
+   "published": "2026-12-26T21:41+00:00",
+   "description": ""
   },
   {
    "id": "n5ae874156d",
@@ -500,12 +725,21 @@
    "description": ""
   },
   {
-   "id": "n43afc2f270",
+   "id": "na3e68d57a7",
    "kind": "news",
    "source": "Associated Press",
-   "title": "College Football Full FBS Schedule",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16eW1Td0daU1ZoSWxZbzZwUHFJZ1JQRmRnbmRLRXJPZkt4dmtLWDdfenJtZDA3WENFYnZ2eDQ4TlYxOVVGNWpCTndyLUZSSXRyVEVrSDY2QWtYOFBlQzRvcGxfd1U3WE9a?oc=5",
-   "published": "2026-12-26T21:27+00:00",
+   "title": "Gary Trent Jr. takes the court for Portland after a messy finish to his time in Milwaukee",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1FzUnVodEowWWo3cXl6cU5PTVg5dEFHUEtzR1VMZzl3ZExxb2RwRDlLX21hN21YZGhFVnBvS2VtUXc2SEtEVFpjbmxhWUQ5bnE4emxGSjNRSmdFTG1icS1Vc2JxZmg5S1FDbDBWeDE1d1QwLS1rX0hnN1RMV2RDY1ZycnY2UmxVQkFhdkw2M19FSVRMcnI4eUFDVHQ?oc=5",
+   "published": "2026-12-26T21:32+00:00",
+   "description": ""
+  },
+  {
+   "id": "n28e4fa8263",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Israeli military targets Hezbollah chief of staff",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXdQY25xeWlMU1pvNTVKQW1WUVotZEhnVlVGLVhjRnRyeUd2WlJNNDcxbElGNVJTQmliaUhCamR0VGZCblRUZFlYZ1JwZ3lIRHg3RkpsUTFXRU0zOERvOGdqTGhxaTdrdDM3eGllZ0ZUUk5xbFFDbmRFaUhKUkxGckE4d3NSVzB1dlNOMjNNVl9qSDRLMkl6cjBWakREUkl3SGNBYjhEM2l1bk5tdV94aUs4c3RPQQ?oc=5",
+   "published": "2026-12-26T21:31+00:00",
    "description": ""
   },
   {
@@ -590,24 +824,6 @@
    "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
   },
   {
-   "id": "n9750fd0554",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "YNLGta.SI - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84RWpwcjVLQkJ5bW01MkdvSUo1aUtHaUR2dE8yOVprSVZ1eTdQY3hzdFRRY3cyVVRVUHFXZEppZXNjT01mNG9hRmxsTm1FRzFFSElwNm5PTkdhaEE1ZjdhVUNWelZNaC1WM2dzZURaTFF5UDNVRFc4bGJKbzg?oc=5",
-   "published": "2026-12-26T21:15+00:00",
-   "description": ""
-  },
-  {
-   "id": "n723a3e2e8b",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "PCASF.PQ - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kbW44OGUtbWRVWmp6cGlGMWFuV2FzVzVVYVFIRFRydWk5eE9vQjAtM0ltcFNhRVF0bkR4UkRXX1RjazZNNzlXMGxYLVVuTm54R2xaMlBuWXIxeTRTX2tvRGtGOUNESDBhNFBnUlk1d0RIRGtfeEZDUmt3?oc=5",
-   "published": "2026-12-26T21:11+00:00",
-   "description": ""
-  },
-  {
    "id": "n0836a94c0b",
    "kind": "news",
    "source": "PBS NewsHour",
@@ -615,33 +831,6 @@
    "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
    "published": "2026-12-26T21:09+00:00",
    "description": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government."
-  },
-  {
-   "id": "na0fdd0bc9a",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "Gianluigi Donnarumma makes another big mistake for Man City to concede goal against Newcastle",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaU1VR09VMXNBY0xwUTBELWZ4cmtQaVA5TjZMUG4weUtsdkR1NUNRb2NLVmctd0hJU0NKSTFWQ3FyQ284RVZOdEppMGhDdE9PaUVkZmYzbVhLTldyUllpYUxZdDJ3TXRhTm5ZOEMxaUFDYTBTVFdIQlJTVFpieF93ckt4aXVRZw?oc=5",
-   "published": "2026-12-26T21:09+00:00",
-   "description": ""
-  },
-  {
-   "id": "nfad804d014",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "7073.JAX - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05Ui1WcmQ0WURIcGZZbHNhS2hnczlvVDYzQjlvbmtLS1ZKZDdtRTJkMzI4R2oyUEZfOUMxaVRFUjV6WlpuQkJDa3dlNXY1cWxYUlEtQXN1UXItdnpyTDd6bnBHMXNSclUzOVZOTE1hT3JfLThPTVVWNG1mMA?oc=5",
-   "published": "2026-12-26T21:09+00:00",
-   "description": ""
-  },
-  {
-   "id": "nf03c4d6e80",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "UCHf.TXEA - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12Uk10SzN0anphZnFFbTFHSmE0X2x6Ujk2ZFNKaFp6eE95cGtId29LdGRuNi1rN1VNNEJZU1ZHckJmVkxYamloLVcyQUlXZUZMNklSa2EwYlhONklpT1pQRjRsdjlveUhsQlp2VnlvS2Q0QUd0WE9QVWl0OA?oc=5",
-   "published": "2026-12-26T21:07+00:00",
-   "description": ""
   },
   {
    "id": "ncbb41470b7",
@@ -671,20 +860,11 @@
    "description": ""
   },
   {
-   "id": "n7129039b71",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "published": "2026-12-26T21:03+00:00",
-   "description": ""
-  },
-  {
-   "id": "nab1d41e1f9",
+   "id": "n2fa47f9441",
    "kind": "news",
    "source": "CNN",
    "title": "Make time for the ‘sobremesa,’ the post-meal tradition that stops time from Mexico City to Buenos Aires",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWnVJRVUxem5iY3l5RG44Y3hlLV9mTkdyR21lMHZCNzVSNkZUS1RmMmdBb0V2OW1rRzZ6NWJfa2cxbkNKQjhMc2cydC1ubXVvM2JsX3lKX01hdXBsT1ZEbUhIa21wMzg3TjVUMWptbm1LTjlrU2RGSnUwcTNnM1hGa2Foa2Y?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdTd2OGhfZmxGSVFUeGhzYUFTR25GTVVUR0EybjRrWG9UUmluSDlRNk1FaG1VcE9uTE9fSUx3VVg1cE10Q1JpSXNNZFZYWFhjWlVrdEd2Rkd6SnBqMm51Sy1yX3VMOGFkaFZMSEJYUURTR291M3ZVcWJXLXZ5WE0?oc=5",
    "published": "2026-12-26T21:01+00:00",
    "description": ""
   },
@@ -770,15 +950,6 @@
    "description": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October."
   },
   {
-   "id": "n2275569f25",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
-   "published": "2026-12-26T20:45+00:00",
-   "description": ""
-  },
-  {
    "id": "ncc276c3a55",
    "kind": "news",
    "source": "BBC",
@@ -786,6 +957,15 @@
    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T20:45+00:00",
    "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+  },
+  {
+   "id": "n9bb02c20fa",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "At least 20 people died in Christmas crowd crush in northern Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rMVJVYmk2ZkRjMG1fb0ZtVWdDTEJ4bFVIc3pZNTktdjNMUXlJYWlQS0pyS0hJcWx2WTdlLTBYdVFsVXRkYmJlVFJ1ekdqVF9OWnZuWjgyVHVGdzh3VUhTZnVjbjg3cms?oc=5",
+   "published": "2026-12-26T20:44+00:00",
+   "description": ""
   },
   {
    "id": "nf3460ab694",
@@ -896,11 +1076,11 @@
    "description": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday."
   },
   {
-   "id": "n4b8267150a",
+   "id": "neba4daa606",
    "kind": "news",
    "source": "CNN",
-   "title": "Nor’easter to renew rain, snow and wind threats in wake of Christmas week storm",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZDladU1mcWFIRTNWSFdEQ1NzRFZZS0UtZWpMbW95b2NKaGhOUWhQTWlNS2JCdnFyNDBTM05nOVgzeDFJb3d3bkRxcE5UbElMU0ZEMXhDVWlRZ2VHRDNNNGJHTHlZRUFKRnZraXpLOGwxWDhMaUdQSjY0Zk5hZGlQSnNYN2hYcTFYMWtvY191UktKZVBxY0VCbGNXRXp6aXBOWExSWmZVZXBsVF90VHZpR2x3SktzNlNnX3BrUWMzb181RHYzbFp4MVZXNWtTTVNuUWZKWWJWMDRYOUQ3eEs4Wmc5NThPbjlZQXI1a2FxY1Z3bVdOVnREUVFfNFBnWThS?oc=5",
+   "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5",
    "published": "2026-12-26T20:22+00:00",
    "description": ""
   },
@@ -959,15 +1139,6 @@
    "description": ""
   },
   {
-   "id": "n04c7a7f1b1",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Is 'SNL' new tonight? See show's schedule for rest of 2026",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEp2ak8xU2dUYXZDaDA3Ykk2MmZ3RG5MakhTMWphNEtlT2xKdlVlZ2dUODd3M0xrRm5mZ2JFdFFiNDc0T3IyVktHN085c05ZSEJwLVZHdGpCMUNPUnJvSmNZaTQxNEdtaGlpSDBqaFkzOWlFOTJhTnBpVFBURWpyRFY5WG03M2RmaUNKM0NLbF8tWk0wNTNnRkxwUVZtY2w3dmR6Yy1aalNFeWVQYWNqc0prVEFmc1E?oc=5",
-   "published": "2026-12-26T20:02+00:00",
-   "description": ""
-  },
-  {
    "id": "n1bd07a2c6f",
    "kind": "news",
    "source": "CBS News",
@@ -1004,21 +1175,21 @@
    "description": "Podcast host Rich Zeoli blasts Rep.-elect Darializa Avila Chevalier's remarks on policing after Jacky Liang's fatal subway beating as NYC logs its eleventh transit murder of 2026."
   },
   {
+   "id": "n4553ead088",
+   "kind": "news",
+   "source": "NBC News",
+   "title": "Franklin: ‘I’ve never played dirty in my life’",
+   "url": "https://www.nbcnews.com/video/packers-franklin-responds-to-play-with-bears-monangai-275911237819",
+   "published": "2026-12-26T19:51+00:00",
+   "description": "Green Bay Packers linebacker Zaire Franklin said his family was threatened after he was involved in a play that resulted in a knee injury for Chicago Bears running back Kyle Monangai."
+  },
+  {
    "id": "nf5144b660a",
    "kind": "news",
    "source": "CNN",
    "title": "Passengers film train derailment in Taiwan",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVpucEYxOUFtRGlwZ1lDUHRTZ2FOX255Nl91T1l3LVl1M2VkNWtDbEhQOUxpTkl6ZkRDV1JjYVBxcThPNFpWbUQtUVdPTjhYYjJWSV9wb2RLbkl6SGNzc0VXcGREbi13cmNqaUZIMUE0eFMyYUNHclBoSkJDRUNJQ0ZVTjFka2Fnc2cxbnpLQzliQlE?oc=5",
    "published": "2026-12-26T19:48+00:00",
-   "description": ""
-  },
-  {
-   "id": "nc76a876c8d",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "published": "2026-12-26T19:44+00:00",
    "description": ""
   },
   {
@@ -1049,6 +1220,15 @@
    "description": ""
   },
   {
+   "id": "n7882c84005",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Steelers TE Pat Freiermuth downgraded to out vs. Panthers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FSWTJ5RlJVLUtzODJXWDdkTW9aNXd0X2tYZmNjazFBYXZVdVhlNEZUQmJRR2JnUEJ1a09Yb1BPOGtwVkxyQ2djZEREdzBFckZaa0d1b2ZpS0NIV3RueURrYUZDYVZ5WElZYk8wUGIxX2R0alFaRXhaNE8xWFZsb1Y3d0VZWjNySDRRc25DV2t6N29WajlCN2VFbkxtYkVVV2Yw?oc=5",
+   "published": "2026-12-26T19:41+00:00",
+   "description": ""
+  },
+  {
    "id": "n1006e67440",
    "kind": "news",
    "source": "USA Today",
@@ -1065,15 +1245,6 @@
    "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
    "published": "2026-12-26T19:36+00:00",
    "description": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&T payments made 22 days before the council doubled the contract."
-  },
-  {
-   "id": "n92ee18c6ea",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-   "published": "2026-12-26T19:35+00:00",
-   "description": ""
   },
   {
    "id": "n35f00b05bf",
@@ -1112,6 +1283,15 @@
    "description": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America."
   },
   {
+   "id": "n2dca484b61",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Daniel Cormier: Ilia Topuria will be 'very, very dangerous' upon UFC return",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVBjcDV3SVhhUlNfbEN4S3dYMXRqNVI0ck9hbHJnRk9uNXJWNUdOVFh6RGc4V2ZNbkhlLXFVMzhhVnExTllsaDZNQkdfZldnYlZrcy1MQktLY1Z4RGx2VlFSVjhyMm00YjVCdU5ISExDal85Zl9ETnNUb3lCb2lpZWdXYWZUUkxMNkhTM0kxNDgzSXhyRVpQMlZxZmVvR0tuNVRkWC00RGk0T1NocmZxQ1NuamZEdXlmazVVTjJLQ09FQzktRWlsTDdrR21DMGhuYWtwZURLQnhuQXdnUHRIag?oc=5",
+   "published": "2026-12-26T19:30+00:00",
+   "description": ""
+  },
+  {
    "id": "na328c2cabc",
    "kind": "news",
    "source": "Fox News",
@@ -1119,15 +1299,6 @@
    "url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
    "published": "2026-12-26T19:28+00:00",
    "description": "Radomir Saičić, the front-runner in Serbia's presidential election, warns against rushing to blame Russia for the Barič factory blasts that killed 20."
-  },
-  {
-   "id": "n962dd7ae2b",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
-   "published": "2026-12-26T19:23+00:00",
-   "description": ""
   },
   {
    "id": "n827e92140a",
@@ -1157,15 +1328,6 @@
    "description": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later."
   },
   {
-   "id": "nea4ed11234",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "6835.JSD - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZzN4UzhHTm1CMnUxR0NUMlo5QUJqR0l1NHJVYURHbjFiZU1EVDZLSXAwS2duT1RYR1JLLUgzTUU0djNMclN5NFc5Q0hrV3IyZVE4b052VlZZTXpTZHotdkViUXBycHVXcll1WXFmREpGWUJoX0RnZl9B?oc=5",
-   "published": "2026-12-26T19:10+00:00",
-   "description": ""
-  },
-  {
    "id": "nc3d78550aa",
    "kind": "news",
    "source": "USA Today",
@@ -1181,15 +1343,6 @@
    "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
    "published": "2026-12-26T19:08+00:00",
-   "description": ""
-  },
-  {
-   "id": "n96403de874",
-   "kind": "news",
-   "source": "Reuters",
-   "title": "SIPDx.JK%5EC09 - | Stock Price & Latest News",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2xhdWo1SDM2aHRrNk1EMF9tMFVlN2lXa1VYWDhXRnFGTWZjenhrU1V4Sm5PdGgtMXlLRVpjSW5VdDZMT29jX1p1N0k4VlF2WGRFblNWQjlqVjZ2ZEEyTzVqUTUxTGY3Y2hjZWJkMC1sSVJwWXBsbUJqVDBVS0FDeUZpeVhnQQ?oc=5",
-   "published": "2026-12-26T19:04+00:00",
    "description": ""
   },
   {
@@ -1209,6 +1362,15 @@
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T19:03+00:00",
    "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+  },
+  {
+   "id": "na860b31db3",
+   "kind": "news",
+   "source": "USA Today",
+   "title": "Bills' Ed Oliver reveals he was playing through problem against the Broncos",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzJDSlpvSm9jcWlDZXZKX3VGd2JEa1RkQjE0LUFHVFp1Z3FwUDh3Nl9KV1RWbi1pbFZSNXUtbUdsZ1FnaHpDSzdFMS1xYlZ2V0tVNUFBRmVaYV9GUEZqXzRqbjUtbkI5T2FWRXQ2SjBDazY1MmxXRFdncW5MVVpUWk9IekFha0M0XzNCWmYwYklVLVVwMkFUencwS09Td3VJbkJGSGk4Y3RQalhOa0VTUFE1YnpuQWt6NFdGbnFQNHczVE9OS0FYRjgxTmIzQ3dWOWxnbWdMalo?oc=5",
+   "published": "2026-12-26T19:02+00:00",
+   "description": ""
   },
   {
    "id": "n4f89149a79",
@@ -1232,7 +1394,7 @@
    "id": "n4f67bb781d",
    "kind": "news",
    "source": "Fox News",
-   "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
+   "title": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
    "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
    "published": "2026-12-26T19:00+00:00",
    "description": "Principal Financial customers can log in again after its outage, but passkeys, two-factor authentication and strong passwords can help protect a 401(k)."
@@ -1254,24 +1416,6 @@
    "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
    "published": "2026-12-26T18:59+00:00",
    "description": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's Brandi Carlile performing \"You Without Me.\""
-  },
-  {
-   "id": "n22f11bb984",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "Knicks make it official, sign Karl-Anthony Towns to a big extension",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3FZVzBBVHBvZHpVLUM5ZjAzSkhvSENnS1ZSOGFpR2ZYS3FlUXBaZURyXzJTSjhfV043dzc1T1l6eDVyYlI4QjhrZzQwd0pIcVQ5N3YyRnVsVThSc1FzQkxORHVkUHFDNEcweldGcW5vdkdyR0FfUWVuUEVjVjYyUGJnTUxjb1lfLWtuZjZWREpXUS1CWjBkZmpTeDFDbXRtRldoMTlFa0lWOGc?oc=5",
-   "published": "2026-12-26T18:58+00:00",
-   "description": ""
-  },
-  {
-   "id": "n60e2472c8c",
-   "kind": "news",
-   "source": "Fox News",
-   "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-   "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-   "published": "2026-12-26T18:57+00:00",
-   "description": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year's, as strikes on Kyiv leave 3,000 apartment buildings without heating."
   },
   {
    "id": "n3931d30578",
@@ -1299,15 +1443,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
    "published": "2026-12-26T18:44+00:00",
    "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year."
-  },
-  {
-   "id": "n85055b0385",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "NFL Christmas winners and losers: DJ Moore saves Bills; Rams beyond saving as JSN keeps rolling",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeXRZWHlDc1lXT2UtNWxWQmNXLWVUaWczUlVadWZtUXBvaFVvZXI1TTFrb0tVYVNpVkluYm9wMnh6b0xRd2VTY08wYUQ2Rzh5dVFQY08yX3RXU2E0QXBGbnlxRUpZZFE0RS1oYllHR3V2aE1qMzR1Q0hCVWxPdHRBZk1tTmdYVlYxb3dwbW90MHZkUi1ISlRCeTVjckhLcmtlNmQ4VXFuRFozQUxZb09QRmZIUmJQOEJhT05nTUhNelB4UFV5UktQQjZTSmVqTFh2djZr?oc=5",
-   "published": "2026-12-26T18:24+00:00",
-   "description": ""
   },
   {
    "id": "ne31c5f65ed",
@@ -1371,15 +1506,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
    "published": "2026-12-26T17:54+00:00",
    "description": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis."
-  },
-  {
-   "id": "nffab319eb4",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "The Morning After...the Bears' playoff-clinching win vs. Packers",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXBiOVZqeWc4Qk1INDZUV1R1Y0Jya0wyUEVtWUhIbHlnWVpXcFBBRVR6SW5QQ0RJb1psNE5YQnJ5NGQtTnBNalc3WDczQ2ZvR1RFZ0czclMwZjlmdUtRQ1ZBcEJHWjJMeEFYRFJWZEtDckZNS0YtbEprX1ozWVQ2aDJvS0lPaUkwVEtNeHZDRDhQcHFWNzNIWHdDSFdNTkJDbnBBTjJxVlV1MkY0S2RqQTdoMXdMLUtpM25jNA?oc=5",
-   "published": "2026-12-26T17:52+00:00",
-   "description": ""
   },
   {
    "id": "naf27f68db4",
@@ -1499,15 +1625,6 @@
    "description": "Car riders were dazzled by the \"Lights Under Louisville,\" which features more than 7 million points of light. Outside Orlando, Florida, one house was covered in 40,000 elaborate holiday lights."
   },
   {
-   "id": "n7676733726",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "The Rams felt the underlying cost of the Myles Garrett trade",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkVzNVlWN01MQlVUclB1ZHpfMkFyTWx0TUZyeXVnN3dsa0ZKZG1zRFU2aThnRUtBWldEMUlRMkFoSXNwalp3UWN0MnpXOFBMcG5LODNOSmQ0emdFMnhEQzdmYXRQUUd1S2Z2a3ZGOXZBQzVFaVRQYm5COEZORUNBdDI4dExvMTRwVTlOdEhycDlmYU56emt4Y3RUR3p5eUZDb1Y1Rk56Y0dHbnhQU2U2Z3BqSnJkZw?oc=5",
-   "published": "2026-12-26T17:15+00:00",
-   "description": ""
-  },
-  {
    "id": "n996780c196",
    "kind": "news",
    "source": "NPR",
@@ -1542,15 +1659,6 @@
    "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
    "published": "2026-12-26T17:03+00:00",
    "description": "The Ealing Beaver Project brought beavers to London to help solve a problem at a tube station. Upstream from areas prone to flooding, the busy urban mammals mitigate the deluge by doing what they do best -- building dams."
-  },
-  {
-   "id": "n00bb16bdbc",
-   "kind": "news",
-   "source": "USA Today",
-   "title": "UFC Dallas fighter withdraws due to injury",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVlsaENKbkQ2LVdpbDlrQk1YQllOVkoxbkdyaVVzODE3cFpDcnJETVE5U2hZTXZRZXZ0eWdIVHpWUGszaENOVnl1bDNsbmVtT3EzU1kySXNZMTZkRGFraERObDRKUDQwV2I0ZVdHNG5yNjBGZ0g3dnJIcG9nNHo3Q2xNTlY0UVNfR3RUZjU5THZrblA4c3VzM3lwaTgyb0pRbWdJOF9YYXAzSTZEN0duRUwxS0I5MFd5aHBrcVdOWGtvYWc?oc=5",
-   "published": "2026-12-26T17:01+00:00",
-   "description": ""
   },
   {
    "id": "n8ee27a5e8b",
@@ -1622,7 +1730,7 @@
    "title": "Houthi Attack Kills Two in Saudi Capital",
    "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
    "published": "2026-12-26T16:49+00:00",
-   "description": "The strike comes as the kingdom targets Houthi energy infrastructure and war escalates."
+   "description": "The missile strike comes as the kingdom targets the Iranian-backed rebels’ energy infrastructure and the war escalates."
   },
   {
    "id": "ndd8d0e6707",
@@ -1724,6 +1832,15 @@
    "description": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
   },
   {
+   "id": "nbb4405b640",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
+   "published": "2026-12-26T16:30+00:00",
+   "description": ""
+  },
+  {
    "id": "n24585daa45",
    "kind": "news",
    "source": "PBS NewsHour",
@@ -1776,15 +1893,6 @@
    "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
    "published": "2026-12-26T16:15+00:00",
    "description": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack."
-  },
-  {
-   "id": "n368edb39ea",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenNJRk44cHVtdG9EdmVMOWtsQVhKN3FmbS1DajBHcjlzVU5mS2h3TVRtZFpVdkhMbFAwclhwN2ViWUNlNG95VDQ2WmMteGZEejR6NFZHVWExYnV5WlJRcEY5MUc4Z2NzTW04aC1TNDZSMGpxY1V4ZUlvWkNRZDdCOGdrRjU2RXp4alNuRG5WOFFnSmdhdnF2QWFic0pReFQxakZiOHpYdmZadl9IZ0RyZjg0MmJNUGlET3BYSXN3OUo?oc=5",
-   "published": "2026-12-26T16:14+00:00",
-   "description": ""
   },
   {
    "id": "nc01ece5839",
@@ -1859,15 +1967,6 @@
    "description": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”"
   },
   {
-   "id": "nda36b7b3e7",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "published": "2026-12-26T15:53+00:00",
-   "description": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported."
-  },
-  {
    "id": "n9f965b9a96",
    "kind": "news",
    "source": "New York Times",
@@ -1931,15 +2030,6 @@
    "description": "Three children and a woman were stabbed to death at an apartment complex in St."
   },
   {
-   "id": "n344715b436",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-   "published": "2026-12-26T15:42+00:00",
-   "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport."
-  },
-  {
    "id": "n67d7657856",
    "kind": "news",
    "source": "New York Times",
@@ -1974,15 +2064,6 @@
    "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
    "published": "2026-12-26T15:30+00:00",
    "description": "At least four people have been killed and 25 injured across Ukraine since the first of three holiday ceasefires ended, local authorities said."
-  },
-  {
-   "id": "ndf10fb4b1c",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Ukrainian war widow joins border guards after husband’s death",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-   "published": "2026-12-26T15:27+00:00",
-   "description": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard."
   },
   {
    "id": "n91f8f3ddb3",
@@ -2091,6 +2172,15 @@
    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "published": "2026-12-26T14:20+00:00",
    "description": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages."
+  },
+  {
+   "id": "nd1a2f2e827",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "12/26: CBS Saturday Morning",
+   "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+   "published": "2026-12-26T14:00+00:00",
+   "description": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more."
   },
   {
    "id": "n524f570d88",
@@ -2417,15 +2507,6 @@
    "description": "After a brutal 2026, some legacy brands are betting billions on radical reinventions. Buckle up for a slightly disorienting ride."
   },
   {
-   "id": "n4a3084a010",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
-   "url": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
-   "published": "2026-12-26T10:01+00:00",
-   "description": "The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park."
-  },
-  {
    "id": "n1c822925c8",
    "kind": "news",
    "source": "New York Times",
@@ -2505,15 +2586,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
    "published": "2026-12-26T08:04+00:00",
    "description": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
-  },
-  {
-   "id": "n52077e2153",
-   "kind": "news",
-   "source": "BBC",
-   "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
-   "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T07:43+00:00",
-   "description": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\"."
   },
   {
    "id": "nf56981a5a2",
@@ -2678,33 +2750,6 @@
    "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned."
   },
   {
-   "id": "nbba7e710e9",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "UK to Ban Unlicensed Gambling Firms From Sporting Sponsorship",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
-   "published": "2026-12-26T00:01+00:00",
-   "description": "The UK will ban gambling firms without a British license from sponsorship deals from August, as ministers push ahead with plans to protect customers from unregulated companies."
-  },
-  {
-   "id": "n1cdf2b5abc",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-   "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T00:00+00:00",
-   "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year."
-  },
-  {
-   "id": "n954e4afa7d",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-   "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T00:00+00:00",
-   "description": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?"
-  },
-  {
    "id": "n9fd3ad15f0",
    "kind": "news",
    "source": "PBS NewsHour",
@@ -2831,15 +2876,6 @@
    "description": "A Brooklyn man cleared of rape charges was killed in a car crash along with his parents and one of his brothers Wednesday night as they headed home from the jail where he had been held, according to authorities."
   },
   {
-   "id": "n48a9a46ccc",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Bruce Willis' wife calls for US dementia registry",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T21:01+00:00",
-   "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
-  },
-  {
    "id": "n4c330e5ce4",
    "kind": "news",
    "source": "Wall Street Journal",
@@ -2903,15 +2939,6 @@
    "description": "When AI came along, my high-school classmates started choosing topics with the chatbot in mind."
   },
   {
-   "id": "n387062d507",
-   "kind": "news",
-   "source": "BBC",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T19:26+00:00",
-   "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
-  },
-  {
    "id": "n6b9ea48962",
    "kind": "news",
    "source": "NPR",
@@ -2928,24 +2955,6 @@
    "url": "https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors",
    "published": "2026-12-25T18:46+00:00",
    "description": "The classic multigenerational Christmas gathering is getting harder to take for granted: More Americans live alone, fewer families have children at home and grandparenthood is becoming less common. Why it matters: Christmas isn't disappearing from American life. But the…"
-  },
-  {
-   "id": "n435a1d1521",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Harry Potter fans and critics give their verdicts on new TV show",
-   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T17:42+00:00",
-   "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
-  },
-  {
-   "id": "n60bc9f5795",
-   "kind": "news",
-   "source": "NPR",
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "published": "2026-12-25T17:33+00:00",
-   "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste."
   },
   {
    "id": "nac09ad2497",
@@ -3090,51 +3099,6 @@
    "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking",
    "published": "2026-12-25T12:10+00:00",
    "description": "From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home. Why it matters: Nine in 10 U.S. adults celebrate Christmas, according to a…"
-  },
-  {
-   "id": "n6faebd2785",
-   "kind": "news",
-   "source": "The Atlantic",
-   "title": "The Misunderstood Story of Two of America’s Most Famous Songs",
-   "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
-   "published": "2026-12-25T12:00+00:00",
-   "description": "“God Bless America” and “This Land Is Your Land” grew out of a divisive World War II–era political debate. But more unites the songs and their authors than separates them."
-  },
-  {
-   "id": "ned8b9c530d",
-   "kind": "news",
-   "source": "The Atlantic",
-   "title": "Joe Biden’s Winter",
-   "url": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/?utm_source=feed",
-   "published": "2026-12-25T12:00+00:00",
-   "description": "A former president with a long legacy is now remembered for his worst decision."
-  },
-  {
-   "id": "n69255d1824",
-   "kind": "news",
-   "source": "The Atlantic",
-   "title": "The Surprising Thing About the New Harry Potter Series",
-   "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/?utm_source=feed",
-   "published": "2026-12-25T12:00+00:00",
-   "description": "More than previous adaptations, the HBO show attempts to define itself as something emotionally new."
-  },
-  {
-   "id": "n73ae5ba273",
-   "kind": "news",
-   "source": "The Atlantic",
-   "title": "68 Facts That Blew Our Minds in 2026",
-   "url": "https://www.theatlantic.com/science/2026/12/68-science-health-tech-facts/689904/?utm_source=feed",
-   "published": "2026-12-25T12:00+00:00",
-   "description": "Corned porpoise, anyone?"
-  },
-  {
-   "id": "n97898521b5",
-   "kind": "news",
-   "source": "Axios",
-   "title": "Why sad Christmas songs make us feel good",
-   "url": "https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like",
-   "published": "2026-12-25T12:00+00:00",
-   "description": "Christmastime is known for being merry and bright, but the music can pack a surprisingly sad punch. Think about \"Blue Christmas,\" \"Hard Candy Christmas\" and \"Last Christmas.\" Even \"I'll Be Home for Christmas\" and \"Have Yourself a Merry Little Christmas\" have a bittersweet bent.…"
   }
  ],
  "research": [
