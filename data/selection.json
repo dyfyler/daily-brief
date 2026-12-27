@@ -2,178 +2,215 @@
  "note": "Israel's strike targeting Hezbollah's military chief near Beirut leads, alongside rising U.S. pressure on Cuba and renewed Russian attacks on Kyiv.",
  "news": [
   {
-   "id": "n9f92ca6717",
+   "id": "n0836a94c0b",
    "topic": "World",
-   "summary": "Israel says it targeted Hezbollah's top military commander in an air strike near Beirut. The BBC calls it the most significant Israeli attack on the group since Gadi Eisenkot became prime minister this month.",
-   "also": [
-    "nda28116f64",
-    "n8a69b314ba",
-    "ncbb41470b7",
-    "n0836a94c0b"
-   ],
+   "summary": "Israel says it struck a Hezbollah official identified as the group's military chief of staff, its first attack near Beirut in months. The strike comes amid a growing power struggle between Hezbollah and Lebanon's government.",
    "places": [
     "LB",
     "IL"
+   ],
+   "also": [
+    "n9f92ca6717",
+    "nda28116f64",
+    "n8a69b314ba",
+    "n0233191550"
    ]
   },
   {
-   "id": "n05e5414523",
+   "id": "ne3bdc3359e",
    "topic": "World",
-   "summary": "A U.S. warship was seen off Cuba after a series of military drills in the area, as President Trump weighs military action.",
-   "also": [
-    "ne3bdc3359e",
-    "na8cb8f18d8",
-    "n8a31a8313c",
-    "n291a473397"
-   ],
+   "summary": "The U.S. ambassador to the United Nations called Cuba's government shaky as military activity nearby fuels speculation that Washington is weighing action against the island.",
    "places": [
     "CU"
+   ],
+   "also": [
+    "n05e5414523",
+    "n291a473397",
+    "n8a31a8313c",
+    "na8cb8f18d8"
    ]
   },
   {
    "id": "naf27f68db4",
    "topic": "World",
-   "summary": "Russia struck Kyiv after a 48-hour Christmas cease-fire ended. The truce, negotiated by the Trump administration, was the first of three planned for the holidays.",
-   "also": [
-    "n126f0cb43b",
-    "nb49593e2ea",
-    "n914a6acc6f",
-    "nc89fbb4aa1"
-   ],
+   "summary": "Russia struck Kyiv with missiles after a 48-hour Christmas cease-fire ended. The truce, negotiated by the Trump administration, was the first of three planned for the holidays.",
    "places": [
     "UA"
+   ],
+   "also": [
+    "nb49593e2ea",
+    "n914a6acc6f",
+    "n4e0aca05f8",
+    "n126f0cb43b"
    ]
   },
   {
    "id": "n460193e836",
    "topic": "World",
-   "summary": "Thousands protested Israel's new government after Benjamin Netanyahu called for demonstrations, and police officers were injured in clashes. Some officials are alarmed by his refusal to accept the election results.",
+   "summary": "Thousands rallied in Israel against the new government at Benjamin Netanyahu's call, and at least 13 police officers were injured in clashes. Some officials are alarmed by Netanyahu's refusal to accept the election results.",
+   "places": [
+    "IL"
+   ],
    "also": [
     "nf163061b81",
     "n7945a44772",
     "n9aa8572da2",
     "n89ebb7ebe9"
-   ],
-   "places": [
-    "IL"
    ]
   },
   {
-   "id": "n52e86bc31c",
-   "topic": "Health",
-   "summary": "Deaths in Congo's fast-growing Ebola outbreak have topped 7,000. Violence in the mineral-rich east is hampering efforts to contain the virus.",
+   "id": "n836ed3c6ec",
+   "topic": "World",
+   "summary": "Beirut suspended all flights as protests blocked roads again, forcing travellers to drag luggage on foot in the worst showdown between Hezbollah and the government in years.",
    "places": [
-    "CD"
+    "LB"
+   ],
+   "also": [
+    "n8895e8d3bb"
    ]
   },
   {
    "id": "n3931d30578",
    "topic": "World",
-   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate, escalating its dispute with the United States and the Iraqi government.",
-   "also": [
-    "ne7622979c9",
-    "n9fa9089195"
-   ],
+   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate, escalating its dispute with the United States and an Iraqi government that has moved to disarm militias.",
    "places": [
     "IQ"
+   ],
+   "also": [
+    "ne7622979c9",
+    "n9fa9089195",
+    "n819a3fcec3"
    ]
   },
   {
    "id": "nd8aad28a0a",
    "topic": "World",
-   "summary": "Finland reported a new suspected Russian violation of its airspace, days after shooting down a suspected missile. An investigation has been launched.",
+   "summary": "Finland accused Russia of a new airspace violation, days after shooting down a suspected missile. An investigation has been opened.",
+   "places": [
+    "FI"
+   ],
    "also": [
     "nb87fb1f275",
+    "nb9f0551b79",
     "nfb4a2dc770",
-    "n5ae874156d",
-    "nb9f0551b79"
-   ],
-   "places": [
-    "FI",
-    "PL"
+    "n5ae874156d"
    ]
   },
   {
-   "id": "nb09d9e1e31",
-   "topic": "World",
-   "summary": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
+   "id": "nb04daa3f6b",
+   "topic": "U.S.",
+   "summary": "A nor'easter threatens to disrupt travel as millions head home after Christmas, days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
    "places": [
-    "IR"
+    "US"
+   ],
+   "also": [
+    "n1a5bc3ad37",
+    "n794670c0f3",
+    "neba4daa606",
+    "nf73b8757d6"
    ]
   },
   {
    "id": "nb4aae85d55",
    "topic": "World",
-   "summary": "Missile debris killed two women in Riyadh as fighting tied to Yemen intensified, the first conflict-related deaths in the Saudi capital since October.",
+   "summary": "Debris from a missile killed two women in Riyadh, the first conflict-related deaths there since October, as renewed fighting deepens Yemen's humanitarian crisis.",
+   "places": [
+    "SA",
+    "YE"
+   ],
    "also": [
     "nf30ca5530b",
     "n04a2fc50b4",
     "nd027826dea",
     "n5ac7e236cb"
-   ],
-   "places": [
-    "SA",
-    "YE"
    ]
   },
   {
-   "id": "n1a5bc3ad37",
-   "topic": "U.S.",
-   "summary": "A powerful nor'easter threatens the East Coast and post-Christmas travel, with 62 million people facing flood alerts.",
-   "also": [
-    "nb04daa3f6b",
-    "n794670c0f3",
-    "neba4daa606",
-    "n67cf665507"
-   ],
+   "id": "nb09d9e1e31",
+   "topic": "World",
+   "summary": "Iran's navy said an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
    "places": [
-    "US"
+    "IR"
+   ]
+  },
+  {
+   "id": "n52e86bc31c",
+   "topic": "Health",
+   "summary": "Congo's fast-growing Ebola outbreak has passed 7,000 deaths. Violence in the mineral-rich east is hampering efforts to contain it.",
+   "places": [
+    "CD"
    ]
   },
   {
    "id": "nfc6dc6f169",
    "topic": "World",
-   "summary": "At least 20 people died when a crowd surged through a gate at an event in Nigeria's Bauchi state, a day after 19 were killed in a similar crush in Calabar.",
+   "summary": "At least 20 people died when a crowd surged through a gate at an event in Nigeria's Bauchi state, a day after 19 were killed in a crush in Calabar.",
+   "places": [
+    "NG"
+   ],
    "also": [
     "ncc276c3a55",
     "n34f0f01b2e",
-    "n0d00c99734",
-    "n1b39e0b40a"
-   ],
-   "places": [
-    "NG"
+    "n1b39e0b40a",
+    "n0d00c99734"
    ]
   },
   {
    "id": "n264e820c38",
    "topic": "Technology",
    "summary": "President Trump says he will sign a bill tightening export controls aimed at China's access to advanced AI chips.",
+   "places": [
+    "US"
+   ],
    "also": [
     "n2892c51d13"
-   ],
-   "places": [
-    "US",
-    "CN"
-   ]
-  },
-  {
-   "id": "n836ed3c6ec",
-   "topic": "World",
-   "summary": "Beirut suspended all flights as protesters blocked roads again, in the worst showdown between Hezbollah and the government in years.",
-   "also": [
-    "n8895e8d3bb"
-   ],
-   "places": [
-    "LB"
    ]
   },
   {
    "id": "n9f965b9a96",
    "topic": "World",
-   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
+   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record 50 percent increase in what it pays for U.S. troops over the next five years, despite its heavy debt.",
    "places": [
     "JP"
    ]
+  },
+  {
+   "id": "n5bbaf48c9a",
+   "topic": "World",
+   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations, after the government criticized the network's coverage of a deadly attack on a mining project.",
+   "places": [
+    "PK"
+   ],
+   "also": [
+    "nf56981a5a2",
+    "n0918874de8"
+   ]
+  },
+  {
+   "id": "n08b269ed20",
+   "topic": "Climate",
+   "summary": "At least 17 people have been killed in landslides caused by torrential rain in Ecuador's Esmeraldas province, and rescuers are searching for survivors.",
+   "places": [
+    "EC"
+   ]
+  },
+  {
+   "id": "n3e67f4cccf",
+   "topic": "World",
+   "summary": "Europe's security organization, the OSCE, broke a leadership stalemate that had threatened its monitoring role in Ukraine by agreeing on which countries will chair it.",
+   "places": [
+    "AT"
+   ],
+   "also": [
+    "n9bdf04de58",
+    "nf3460ab694"
+   ]
+  },
+  {
+   "id": "n2f72e3e395",
+   "topic": "Health",
+   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill flu patients.",
+   "places": []
   },
   {
    "id": "n6d3164d13a",
@@ -184,60 +221,32 @@
    ]
   },
   {
-   "id": "nd918ad07ca",
-   "topic": "Technology",
-   "summary": "Data from North Korean operatives shows them using American chatbots throughout a scheme that hit more than 1,400 victims. The FBI says $400 million was stolen.",
-   "places": [
-    "KP"
-   ]
-  },
-  {
-   "id": "n5bbaf48c9a",
-   "topic": "World",
-   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations. The move followed government criticism of the network's coverage of a deadly attack on a mining project.",
-   "also": [
-    "nf56981a5a2",
-    "n0918874de8"
-   ],
-   "places": [
-    "PK"
-   ]
-  },
-  {
-   "id": "n08b269ed20",
-   "topic": "Climate",
-   "summary": "At least 17 people have been killed in landslides caused by torrential rain in Ecuador's Esmeraldas province, the government says.",
-   "also": [
-    "nfcf12e4f55"
-   ],
-   "places": [
-    "EC"
-   ]
-  },
-  {
    "id": "neb6a971d27",
    "topic": "Business",
-   "summary": "Companies keep raising prices after finding that customers will mostly pay, creating a stubborn inflation threat for the Federal Reserve.",
+   "summary": "Companies keep raising prices and customers mostly keep paying, creating a stubborn inflation threat for the Federal Reserve.",
+   "places": [
+    "US"
+   ],
    "also": [
     "n9189011ea1"
-   ],
-   "places": [
-    "US"
    ]
   },
   {
-   "id": "n1c6db00cc4",
-   "topic": "Climate",
-   "summary": "U.S. wildlife officials were left in the dark when the administration overhauled the Endangered Species Act. The finalized change could benefit developers and oil and gas companies.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n2f72e3e395",
-   "topic": "Health",
-   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill patients.",
+   "id": "nd918ad07ca",
+   "topic": "Technology",
+   "summary": "Data from North Korean hackers shows they used American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims. The FBI says the operation stole money on a large scale.",
    "places": []
+  },
+  {
+   "id": "n09670392f8",
+   "topic": "World",
+   "summary": "A Boko Haram attack killed dozens of Chadian soldiers. Chad is among the countries facing cross-border attacks by Nigeria-based armed groups.",
+   "places": [
+    "TD"
+   ],
+   "also": [
+    "n4d4bb7c82c"
+   ]
   }
  ],
  "research": [
