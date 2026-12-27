@@ -1,229 +1,210 @@
 {
- "note": "Israel's strike targeting Hezbollah's military chief near Beirut leads, alongside rising U.S. pressure on Cuba and renewed Russian attacks on Kyiv.",
+ "note": "Russia renews strikes on Kyiv after a Christmas truce, Israel targets Hezbollah's military chief and U.S. pressure on Cuba grows.",
  "news": [
   {
-   "id": "n0836a94c0b",
+   "id": "naf27f68db4",
    "topic": "World",
-   "summary": "Israel says it struck a Hezbollah official identified as the group's military chief of staff, its first attack near Beirut in months. The strike comes amid a growing power struggle between Hezbollah and Lebanon's government.",
+   "summary": "Russia resumed missile and drone strikes on Kyiv and other areas after a two-day Christmas ceasefire ended, the first of three planned over the holidays. At least one person was killed and more than a dozen wounded in the capital.",
+   "places": [
+    "UA"
+   ],
+   "also": [
+    "n4f2f1f68c8",
+    "nb49593e2ea",
+    "n8473312d8a",
+    "n4e0aca05f8"
+   ]
+  },
+  {
+   "id": "n9f92ca6717",
+   "topic": "World",
+   "summary": "Israel says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in an air strike south of Beirut. The strike threatens Lebanon's fragile truce.",
    "places": [
     "LB",
     "IL"
    ],
    "also": [
-    "n9f92ca6717",
     "nda28116f64",
     "n8a69b314ba",
-    "n0233191550"
+    "nd02be9b988",
+    "ncbb41470b7"
    ]
   },
   {
-   "id": "ne3bdc3359e",
+   "id": "na6ff27001e",
    "topic": "World",
-   "summary": "The U.S. ambassador to the United Nations called Cuba's government shaky as military activity nearby fuels speculation that Washington is weighing action against the island.",
+   "summary": "The U.S. military is drilling near Cuba, where a Navy warship was spotted, as President Trump weighs possible military action. Lawmakers from both parties are cautioning against an operation.",
    "places": [
     "CU"
    ],
    "also": [
-    "n05e5414523",
-    "n291a473397",
-    "n8a31a8313c",
+    "n2b62dcb125",
+    "ne3bdc3359e",
+    "nd0ed668f2c",
     "na8cb8f18d8"
    ]
   },
   {
-   "id": "naf27f68db4",
+   "id": "n7945a44772",
    "topic": "World",
-   "summary": "Russia struck Kyiv with missiles after a 48-hour Christmas cease-fire ended. The truce, negotiated by the Trump administration, was the first of three planned for the holidays.",
-   "places": [
-    "UA"
-   ],
-   "also": [
-    "nb49593e2ea",
-    "n914a6acc6f",
-    "n4e0aca05f8",
-    "n126f0cb43b"
-   ]
-  },
-  {
-   "id": "n460193e836",
-   "topic": "World",
-   "summary": "Thousands rallied in Israel against the new government at Benjamin Netanyahu's call, and at least 13 police officers were injured in clashes. Some officials are alarmed by Netanyahu's refusal to accept the election results.",
+   "summary": "Right-wing protesters clashed with police at a large Tel Aviv rally against Israel's new government under Prime Minister Gadi Eisenkot. Police say 31 officers were injured and 29 people arrested.",
    "places": [
     "IL"
    ],
    "also": [
     "nf163061b81",
-    "n7945a44772",
     "n9aa8572da2",
+    "n460193e836",
     "n89ebb7ebe9"
    ]
   },
   {
    "id": "n836ed3c6ec",
    "topic": "World",
-   "summary": "Beirut suspended all flights as protests blocked roads again, forcing travellers to drag luggage on foot in the worst showdown between Hezbollah and the government in years.",
+   "summary": "All flights at Beirut airport were suspended as Hezbollah supporters blocked roads in a sit-in. It is described as the worst showdown between Hezbollah and the government in years.",
    "places": [
     "LB"
    ],
    "also": [
+    "ndac5730f04",
     "n8895e8d3bb"
    ]
   },
   {
    "id": "n3931d30578",
    "topic": "World",
-   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate, escalating its dispute with the United States and an Iraqi government that has moved to disarm militias.",
+   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad to evacuate, escalating a dispute over government moves to disarm militias. Iraq has put security forces on high alert.",
    "places": [
     "IQ"
    ],
    "also": [
+    "nd8efb1a48a",
     "ne7622979c9",
-    "n9fa9089195",
-    "n819a3fcec3"
-   ]
-  },
-  {
-   "id": "nd8aad28a0a",
-   "topic": "World",
-   "summary": "Finland accused Russia of a new airspace violation, days after shooting down a suspected missile. An investigation has been opened.",
-   "places": [
-    "FI"
-   ],
-   "also": [
-    "nb87fb1f275",
-    "nb9f0551b79",
-    "nfb4a2dc770",
-    "n5ae874156d"
-   ]
-  },
-  {
-   "id": "nb04daa3f6b",
-   "topic": "U.S.",
-   "summary": "A nor'easter threatens to disrupt travel as millions head home after Christmas, days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "n1a5bc3ad37",
-    "n794670c0f3",
-    "neba4daa606",
-    "nf73b8757d6"
-   ]
-  },
-  {
-   "id": "nb4aae85d55",
-   "topic": "World",
-   "summary": "Debris from a missile killed two women in Riyadh, the first conflict-related deaths there since October, as renewed fighting deepens Yemen's humanitarian crisis.",
-   "places": [
-    "SA",
-    "YE"
-   ],
-   "also": [
-    "nf30ca5530b",
-    "n04a2fc50b4",
-    "nd027826dea",
-    "n5ac7e236cb"
-   ]
-  },
-  {
-   "id": "nb09d9e1e31",
-   "topic": "World",
-   "summary": "Iran's navy said an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
-   "places": [
-    "IR"
+    "n9fa9089195"
    ]
   },
   {
    "id": "n52e86bc31c",
    "topic": "Health",
-   "summary": "Congo's fast-growing Ebola outbreak has passed 7,000 deaths. Violence in the mineral-rich east is hampering efforts to contain it.",
+   "summary": "Congo's Ebola outbreak, its fastest growing, has passed 7,000 deaths. Fighting in the mineral-rich east is hampering efforts to contain the virus.",
    "places": [
     "CD"
    ]
   },
   {
-   "id": "nfc6dc6f169",
+   "id": "nf30ca5530b",
    "topic": "World",
-   "summary": "At least 20 people died when a crowd surged through a gate at an event in Nigeria's Bauchi state, a day after 19 were killed in a crush in Calabar.",
+   "summary": "A Houthi attack on Riyadh killed two people, Saudi authorities say. The Iran-allied group had earlier struck the city's international airport.",
+   "places": [
+    "SA"
+   ],
+   "also": [
+    "n04a2fc50b4",
+    "n5ac7e236cb"
+   ]
+  },
+  {
+   "id": "nfb4a2dc770",
+   "topic": "World",
+   "summary": "Finland says it downed a suspected Russian cruise missile carrying explosives and has since reported a second airspace violation by Russia. Poland also says a Russian drone crashed on its territory.",
+   "places": [
+    "FI",
+    "PL"
+   ],
+   "also": [
+    "nd8aad28a0a",
+    "nb87fb1f275",
+    "nd089b6005b",
+    "nb9f0551b79"
+   ]
+  },
+  {
+   "id": "ncc276c3a55",
+   "topic": "World",
+   "summary": "A crowd crush among people waiting for Christmas food and gifts in Nigeria killed about 20, a day after a similar stampede in the southern city of Calabar.",
    "places": [
     "NG"
    ],
    "also": [
-    "ncc276c3a55",
-    "n34f0f01b2e",
-    "n1b39e0b40a",
-    "n0d00c99734"
+    "n6b21c09f7a",
+    "nd1c9e49357",
+    "n1b39e0b40a"
    ]
   },
   {
-   "id": "n264e820c38",
-   "topic": "Technology",
-   "summary": "President Trump says he will sign a bill tightening export controls aimed at China's access to advanced AI chips.",
+   "id": "n1a5bc3ad37",
+   "topic": "U.S.",
+   "summary": "A powerful nor'easter threatens post-Christmas travel on the East Coast, with 62 million people facing flood alerts. Storms are also expected on the West Coast.",
    "places": [
     "US"
    ],
    "also": [
-    "n2892c51d13"
+    "nb04daa3f6b",
+    "na2d3f143c3",
+    "n8ee27a5e8b"
+   ]
+  },
+  {
+   "id": "n5c40dffa0d",
+   "topic": "Health",
+   "summary": "Health experts warn that flu, a new COVID-19 variant and RSV are all circulating at once across the U.S.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n6d3164d13a",
+   "topic": "Politics",
+   "summary": "At least 80 subpoenas have been issued in a sweeping criminal investigation into Representative Ilhan Omar's immigration history.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n3de84b188e"
    ]
   },
   {
    "id": "n9f965b9a96",
    "topic": "World",
-   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record 50 percent increase in what it pays for U.S. troops over the next five years, despite its heavy debt.",
+   "summary": "Under heavy pressure from the Trump administration, Japan agreed to pay 50 percent more toward hosting U.S. troops over the next five years despite its heavy debt.",
    "places": [
     "JP"
    ]
   },
   {
+   "id": "nd918ad07ca",
+   "topic": "Technology",
+   "summary": "Data from North Korean hackers shows they used American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims. The FBI says it stole $400 million.",
+   "places": [
+    "KP"
+   ]
+  },
+  {
+   "id": "nfde87977c7",
+   "topic": "World",
+   "summary": "The Dominican Republic says it seized a diesel shipment bound for Cuba, with help from U.S. agencies, as Washington increases pressure on Havana.",
+   "places": [
+    "DO"
+   ],
+   "also": [
+    "naab88379ff"
+   ]
+  },
+  {
    "id": "n5bbaf48c9a",
    "topic": "World",
-   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations, after the government criticized the network's coverage of a deadly attack on a mining project.",
+   "summary": "Pakistan shut Al Jazeera's Islamabad bureau, citing regulatory violations, after government criticism of its coverage of a deadly attack on a mining project. The network says the move undermines press freedom.",
    "places": [
     "PK"
    ],
    "also": [
-    "nf56981a5a2",
-    "n0918874de8"
-   ]
-  },
-  {
-   "id": "n08b269ed20",
-   "topic": "Climate",
-   "summary": "At least 17 people have been killed in landslides caused by torrential rain in Ecuador's Esmeraldas province, and rescuers are searching for survivors.",
-   "places": [
-    "EC"
-   ]
-  },
-  {
-   "id": "n3e67f4cccf",
-   "topic": "World",
-   "summary": "Europe's security organization, the OSCE, broke a leadership stalemate that had threatened its monitoring role in Ukraine by agreeing on which countries will chair it.",
-   "places": [
-    "AT"
-   ],
-   "also": [
-    "n9bdf04de58",
-    "nf3460ab694"
-   ]
-  },
-  {
-   "id": "n2f72e3e395",
-   "topic": "Health",
-   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill flu patients.",
-   "places": []
-  },
-  {
-   "id": "n6d3164d13a",
-   "topic": "Politics",
-   "summary": "At least 80 subpoenas have been issued in a sprawling criminal investigation into Representative Ilhan Omar's immigration history.",
-   "places": [
-    "US"
+    "nf56981a5a2"
    ]
   },
   {
    "id": "neb6a971d27",
    "topic": "Business",
-   "summary": "Companies keep raising prices and customers mostly keep paying, creating a stubborn inflation threat for the Federal Reserve.",
+   "summary": "Companies have learned that customers will mostly pay higher prices, creating a stubborn inflation threat for the Federal Reserve.",
    "places": [
     "US"
    ],
@@ -232,43 +213,98 @@
    ]
   },
   {
-   "id": "nd918ad07ca",
-   "topic": "Technology",
-   "summary": "Data from North Korean hackers shows they used American AI chatbots at nearly every step of a scheme that hit more than 1,400 victims. The FBI says the operation stole money on a large scale.",
-   "places": []
+   "id": "ne31c5f65ed",
+   "topic": "Business",
+   "summary": "Average U.S. residential electricity prices rose 10.9% from 2024 to 2026, according to the Energy Information Administration.",
+   "places": [
+    "US"
+   ]
   },
   {
-   "id": "n09670392f8",
-   "topic": "World",
-   "summary": "A Boko Haram attack killed dozens of Chadian soldiers. Chad is among the countries facing cross-border attacks by Nigeria-based armed groups.",
+   "id": "n2351908371",
+   "topic": "Health",
+   "summary": "New data shows U.S. life expectancy has reached a record high.",
    "places": [
-    "TD"
-   ],
-   "also": [
-    "n4d4bb7c82c"
+    "US"
+   ]
+  },
+  {
+   "id": "n11e1f6b5ef",
+   "topic": "Business",
+   "summary": "China plans to regulate solar and lithium-battery production capacity next year to tackle disorderly competition.",
+   "places": [
+    "CN"
    ]
   }
  ],
  "research": [
   {
    "id": "r255148c2a6",
-   "summary": "The authors used wave simulation and reverse-time migration to estimate sound speed maps that reduce aberration in synthetic aperture ultrasound images. In phantoms, point target resolution improved from 1.22 to 0.32 mm and lesion contrast rose from 3.05 to 4.39 dB."
+   "summary": "Researchers used wave-equation migration velocity analysis to estimate sound speed and reduce aberration in B-mode ultrasound images. In phantoms, point target resolution improved from 1.22 to 0.32 mm and lesion contrast rose."
+  },
+  {
+   "id": "r2cc6335deb",
+   "summary": "The study tested focus steering for boiling histotripsy using a truncated 16-element annular array with rapid phase switching. Modulating power gave uniform, quasi-cylindrical lesions, and results in ex vivo tissue closely matched those in gel phantoms."
+  },
+  {
+   "id": "r62e0a5be86",
+   "summary": "Adding small amounts of dendrons to lipid-shelled perfluorocarbon nanodroplets greatly improved their stability. The droplets kept their shape and size for at least 14 months at 4°C and gave a contrast signal on ultrasound."
+  },
+  {
+   "id": "r934ee3a586",
+   "summary": "This pilot study used brain scans of 30 patients with treatment-resistant depression receiving electroconvulsive therapy, plus healthy controls. Baseline connectivity of the subcallosal cingulate differed between those who later reached remission and those who did not."
   },
   {
    "id": "r693c3b78e7",
-   "summary": "This study tested whether histotripsy, a non-thermal focused ultrasound therapy, can destroy bacterial biofilm on infected brain shunts. All tested doses significantly reduced biofilm compared with untreated controls, and a 1-log drop in bacterial viability was reported."
+   "summary": "Researchers applied histotripsy to infected brain shunt catheters to break up bacterial biofilm. All doses significantly reduced biofilm, suggesting a possible route to saving shunts rather than removing them."
+  },
+  {
+   "id": "rdb7ae4784a",
+   "summary": "This protocol describes a French multicentre randomised trial of a hybrid cochlear implant follow-up pathway with early activation and remote monitoring. It will test whether speech understanding after 12 months is no worse than with standard care."
+  },
+  {
+   "id": "r30340cd0e3",
+   "summary": "A spherical cavity transducer that creates standing-wave focusing was tested for thermal ablation and boiling histotripsy in phantoms and bovine liver. It produced near-circular lesions in gel, and the authors see clinical potential."
+  },
+  {
+   "id": "re8898c37e0",
+   "summary": ""
+  },
+  {
+   "id": "r30be2fc15f",
+   "summary": "Simulations examined whether burst wave lithotripsy, used to break up urinary stones, forms shock waves. Shock fronts of up to 40 MPa could form at the focus in water while peak negative pressure stayed below 10 MPa."
+  },
+  {
+   "id": "rcd8513a017",
+   "summary": "This review covers ways to get oxime antidotes for organophosphorus poisoning into the brain. It highlights focused ultrasound with microbubbles, which in exposed mice reactivated brain enzyme and improved survival."
+  },
+  {
+   "id": "re193510352",
+   "summary": "The team radiolabeled the cancer drug binimetinib with fluorine-18 for PET imaging using an automated synthesis. It showed specific uptake in cells and promising tumor uptake in mice."
+  },
+  {
+   "id": "raf7ae4839b",
+   "summary": "Researchers made microbubbles stabilized by a fluorinated biodegradable polymer, without lipids or organic solvents. They circulated longer than a commercial agent and opened the blood-brain barrier without detectable damage."
+  },
+  {
+   "id": "r23ded38fc0",
+   "summary": ""
   },
   {
    "id": "ra4a3164c54",
-   "summary": "Researchers used deep learning to assist full waveform inversion for mapping acoustic attenuation in ultrasound computed tomography. In simulations it cut computing cost by 28% and improved accuracy by 70% when paired with sufficiently accurate sound speed estimates."
+   "summary": "A deep-learning-assisted full waveform inversion method was tested numerically for imaging acoustic attenuation in ultrasound tomography. With accurate sound speed estimates, it cut computing cost by 28% and improved accuracy by 70%."
+  },
+  {
+   "id": "r0035b52a56",
+   "summary": ""
   },
   {
    "id": "rbddd0eaec4",
-   "summary": "The team built a U-Net network that combines several quantitative ultrasound maps to estimate liver fat fraction pixel by pixel, using data from 30 participants. Combining H-scan, attenuation and Nakagami parameters worked best, with a correlation of 0.92 and an area under the curve of 0.98."
+   "summary": "A neural network combined quantitative ultrasound maps to estimate liver fat pixel by pixel, using MRI as the reference in data from 30 participants. The best combination reached a correlation of 0.92 and an area under the curve of 0.98."
   },
   {
    "id": "rf593eed963",
-   "summary": "This mouse study combined mechanical focused ultrasound ablation with an anti-PD1 immunotherapy drug to treat osteosarcoma. Low and medium dose combinations did better than either treatment alone or no treatment."
+   "summary": "A mouse study of osteosarcoma combined mechanical focused ultrasound ablation with the anti-PD1 immunotherapy drug. Low and medium dose combinations controlled tumors better than either treatment alone or none."
   },
   {
    "id": "r83299e90c5",
@@ -276,11 +312,15 @@
   },
   {
    "id": "rac7b89f0d6",
-   "summary": "A systematic review of 141 studies examined adverse events from histotripsy ablation in living subjects. Early data suggest acceptable short-term safety in some settings, but reports of serious events such as bowel perforation, kidney injury and blood vessel injury call for caution."
+   "summary": "This systematic review gathered adverse events from preclinical and clinical histotripsy studies. Early data suggest acceptable acute safety in some settings, but reports of serious events call for care and longer follow-up."
+  },
+  {
+   "id": "rbeb21db788",
+   "summary": "The authors kept Staphylococcus aureus sealed in pure water for over a decade. They report that after all cells died, membrane microspheres containing RNA and proteins appeared, which they interpret as a simpler living form."
   },
   {
    "id": "r65d057a20f",
-   "summary": "The authors introduce Open-H-RF, a community dataset of about 40 TB of raw ultrasound channel data in 19,332 acquisitions from 39 institutions. It spans living subjects, phantoms and simulations, and supports tasks such as aberration correction and sound speed estimation."
+   "summary": "The paper introduces Open-H-RF, an open dataset initiative for raw ultrasound channel data. It holds about 40 TB across 19,332 acquisitions from 39 institutions, covering live, phantom and simulated data."
   },
   {
    "id": "r600ea885bd",
@@ -288,11 +328,15 @@
   },
   {
    "id": "r1dce487d14",
-   "summary": "The authors derived closed-form expressions for harmonic pressure amplitudes in tissue whose attenuation follows any power law. In simulations with linear frequency dependence, error fell from 35-42% with classical formulas to 0-2% with the new ones."
+   "summary": "Researchers derived formulas for harmonic pressure amplitudes in media whose attenuation follows any power law. They matched simulations far better than classical expressions and reduced errors in estimating the B/A nonlinearity parameter in phantoms."
   },
   {
    "id": "rd723eeb47e",
-   "summary": "Researchers varied histotripsy pulse length and repetition rate to see how they affect cavitation and liquefaction in a fibrous tissue-mimicking gel. Pulses of 1,000 cycles at 10 Hz liquefied volume fastest, while short, rapid pulses caused much damage but little full liquefaction."
+   "summary": "The study varied histotripsy pulse duration and repetition rate in a fibrous tissue-mimicking gel. Long 1,000-cycle pulses at 10 Hz liquefied volume fastest, while short, rapid pulses caused damage but little full liquefaction."
+  },
+  {
+   "id": "r8a9158163d",
+   "summary": ""
   },
   {
    "id": "r1e8f26faa4",
@@ -323,28 +367,56 @@
    "summary": ""
   },
   {
+   "id": "r1daf6b45cf",
+   "summary": "This protocol describes a study of concussion in elite rugby players combining MRI with physiological, biomechanical and biofluid measures. A mobile stadium scanner allows imaging within three hours of a suspected injury."
+  },
+  {
+   "id": "rf0f5e929c6",
+   "summary": ""
+  },
+  {
+   "id": "rdef92d200a",
+   "summary": "This review looks at how ultrasound imaging supports high-intensity focused ultrasound tumor treatment from diagnosis to follow-up. It finds newer imaging methods bring clear gains, especially in temperature imaging and tissue characterization."
+  },
+  {
+   "id": "r07acd0abc3",
+   "summary": ""
+  },
+  {
    "id": "r9370d6382c",
-   "summary": "The study tested single-cycle histotripsy at high pulse repetition rates for faster tissue ablation, using gel phantoms and porcine liver. Efficacy in phantoms did not differ significantly from 500 to 2500 Hz, and liver ablation was complete or nearly so after 600 to 800 pulses."
+   "summary": "Single-cycle histotripsy at high pulse repetition rates was tested in gel phantoms and porcine liver. Efficacy held steady from 500 to 2500 Hz, with near complete or complete ablation after 600 to 800 pulses."
   },
   {
    "id": "rc6a5ef515d",
-   "summary": "The authors built a miniaturized focused ultrasound device that breaks up tough tissue to release DNA for point-of-care genetic testing. It produced sustained cavitation and released DNA suitable for PCR-based detection from fish and timber tissues."
+   "summary": "The team built a miniaturized focused ultrasound device to release DNA from tissue for point-of-care testing. It extracted DNA suitable for PCR from fish and timber samples."
   },
   {
    "id": "rf5767be32e",
-   "summary": "Researchers introduced a frequency estimator that combines 2D autocorrelation with a matched filter for H-scan tissue characterization. It is designed to reduce noise in uniform regions while keeping tissue boundaries sharp."
+   "summary": "Researchers designed an adaptive frequency estimator to reduce noise in H-scan ultrasound tissue characterization. In simulations it smoothed uniform regions while keeping boundaries clear, and it was also tested in people with fatty liver."
   },
   {
    "id": "r394831bdc8",
-   "summary": "The authors propose MBFormer, a transformer model that analyzes time-series ultrasound data to tell targeted microbubbles bound to biomarkers from free-floating ones. The aim is fewer false positives in ultrasound molecular imaging for early cancer detection."
+   "summary": "A transformer model called MBFormer was developed to tell bound microbubbles from free ones in ultrasound molecular imaging. In an animal breast cancer model it reached an AUC of 0.943."
+  },
+  {
+   "id": "rc6275c8d44",
+   "summary": "The authors built a memory-saving fork of the k-Wave simulation toolbox for single-frequency focused ultrasound. An adaptive boundary condition cut simulation volume by 71% in a uterine fibroid case."
+  },
+  {
+   "id": "r349feea392",
+   "summary": "Settings for subharmonic ultrasound pressure estimation with SonoVue microbubbles were tested in a pressure chamber. Transmitting at twice the resonance frequency gave the largest change with pressure, 16 dB from 0 to 80 mmHg."
   },
   {
    "id": "r2797dd5968",
-   "summary": "Researchers proposed a pulse sequence using interleaved transmit subapertures to recover the low-pressure signal needed for nonlinearity parameter imaging. This is meant to remove the need to know an acoustic pressure scaling factor, which has limited experimental use."
+   "summary": "A pulse sequence using complementary apertures was proposed to estimate tissue nonlinearity without knowing the pressure scaling factor. In simulations, bias stayed below 1.3%."
   },
   {
    "id": "r3522dcf51a",
-   "summary": "The authors introduced a photoacoustic tomography framework that modulates the detection aperture to improve 3D vascular imaging. It is designed to work with standard linear arrays rather than complex custom transducers."
+   "summary": "A method called DAM-PACT improves 3D photoacoustic imaging using standard linear arrays. Simulations and phantoms showed up to four-fold better elevational resolution, and arm and palm scans showed sharper vessels."
+  },
+  {
+   "id": "r4a99722faa",
+   "summary": "A UK study tested whether making machine perfusion available increases use of high-risk donor livers. Utilisation rose significantly but did not exceed the preset threshold, likely partly because some centres rarely used it."
   }
  ]
 }
