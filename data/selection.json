@@ -1,24 +1,24 @@
 {
- "note": "Israel's killing of a top Hezbollah commander near Beirut leads today's news.",
+ "note": "Israel's killing of a senior Hezbollah military commander near Beirut leads today's news.",
  "news": [
   {
    "id": "n8e38cba3fd",
    "topic": "World",
-   "summary": "Israel killed a senior Hezbollah military commander in a strike in the Mount Lebanon area near Beirut on Saturday. It was Israel's closest attack to the Lebanese capital in some time, and supporters have since gathered for the funeral.",
+   "summary": "Israel struck a senior member of Hezbollah's military wing near Beirut on Saturday, its closest attack to the Lebanese capital in several months.",
    "places": [
     "LB"
    ],
    "also": [
-    "n9027f02aff",
-    "nacc2ebfb86",
+    "n52a38f56c2",
     "n0bc38a9761",
-    "n52a38f56c2"
+    "n9027f02aff",
+    "n3c48e36492"
    ]
   },
   {
    "id": "n301d555109",
    "topic": "World",
-   "summary": "Russian attacks killed 12 people in Ukraine, while European nations reported drone crashes and incursions. Both sides have leaned more on long-range strikes as the front line stagnates.",
+   "summary": "Russian attacks killed 12 people in Ukraine while European nations reported drone crashes and incursions. Both sides have leaned more on long-range strikes as the front line has stagnated.",
    "places": [
     "UA"
    ],
@@ -31,64 +31,62 @@
   },
   {
    "id": "nd0ed668f2c",
-   "topic": "World",
-   "summary": "Lawmakers from both parties are cautioning the Trump administration against a potential military operation targeting Cuba. A U.S. warship has been seen near the island amid military drills.",
+   "topic": "U.S.",
+   "summary": "Lawmakers from both parties are cautioning the Trump administration against a potential military operation targeting Cuba, arguing it could be unconstitutional without congressional approval.",
    "places": [
     "CU"
    ],
    "also": [
     "nfa0e215080",
-    "n45791cedb8",
-    "n663d7c8841",
-    "n1ce1207ee6"
+    "n2b62dcb125",
+    "n895e4dd869",
+    "ne3bdc3359e"
+   ]
+  },
+  {
+   "id": "nc82bc45e4c",
+   "topic": "World",
+   "summary": "Benjamin Netanyahu has pledged to topple Israel's new government under Gadi Eisenkot, stoking protests. Critics say the former prime minister risks pushing the country toward civil war.",
+   "places": [
+    "IL"
+   ],
+   "also": [
+    "nf5212fcafa",
+    "n7945a44772",
+    "n54e7fa4358",
+    "n9dbf3fa7f6"
    ]
   },
   {
    "id": "n8d67588ea8",
    "topic": "World",
-   "summary": "Serbia is voting for president as the student movement takes over parts of the power structure built under Vucic. Radomir Saicic, a chemistry academic running for the Students List, is seen as the front-runner.",
+   "summary": "Serbians are voting for president, with chemistry academic Radomir Saicic of the Students List seen as the front-runner.",
    "places": [
     "RS"
    ],
    "also": [
-    "nbd84b81e74",
-    "n706be9c111",
     "n220991c18b",
+    "n706be9c111",
     "nd9d419bb1a"
    ]
   },
   {
-   "id": "n54e7fa4358",
+   "id": "n0a08398beb",
    "topic": "World",
-   "summary": "Unrest led by Benjamin Netanyahu is an early test for Prime Minister Gadi Eisenkot, who took office two weeks ago. Eisenkot has vowed a crackdown after violent anti-government protests.",
-   "places": [
-    "IL"
-   ],
-   "also": [
-    "nc2c8627add",
-    "n9dbf3fa7f6",
-    "nf5212fcafa",
-    "nc82bc45e4c"
-   ]
-  },
-  {
-   "id": "n109ee98725",
-   "topic": "World",
-   "summary": "Debris from an intercepted Houthi missile killed two women in Riyadh, officials say. They are the first deaths in the Saudi capital from the fighting with the Iran-backed group since October.",
+   "summary": "A Houthi attack on Riyadh on Saturday killed two women and injured two dozen other people, as strikes between the group and Saudi Arabia continue.",
    "places": [
     "SA"
    ],
    "also": [
-    "n0a08398beb",
+    "n109ee98725",
     "nf30ca5530b",
-    "na3895efeaa",
     "n04a2fc50b4"
    ]
   },
   {
    "id": "n52e86bc31c",
    "topic": "Health",
-   "summary": "Congo's fast-growing Ebola outbreak has passed 7,000 deaths. Violence in the mineral-rich east is hampering efforts to contain the virus.",
+   "summary": "Congo's Ebola outbreak has passed 7,000 deaths. Fighting in the east and attacks on health workers are hampering the response.",
    "places": [
     "CD"
    ],
@@ -98,9 +96,50 @@
    ]
   },
   {
+   "id": "n3ddec67688",
+   "topic": "U.S.",
+   "summary": "A nor'easter is expected to hit the East Coast with rain and strong winds, putting millions at risk ahead of a busy holiday travel week before moving out by Tuesday.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nb04daa3f6b",
+    "n67cf665507",
+    "neb8aadd16a"
+   ]
+  },
+  {
+   "id": "nf4faf35548",
+   "topic": "U.S.",
+   "summary": "A study commissioned by the Air Force found failures in the first weeks of the Iran war and warned they would leave the U.S. vulnerable in a war with China if not fixed.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n89d465f948",
+   "topic": "World",
+   "summary": "Vessels are coming under attack in the Strait of Hormuz, with sailors killed and oil spills mounting.",
+   "places": [
+    "IR"
+   ]
+  },
+  {
+   "id": "nc02386f180",
+   "topic": "World",
+   "summary": "Arrests and threats from the militia Kataib Hezbollah have left Iraq's prime minister balancing between disarmament and conflict.",
+   "places": [
+    "IQ"
+   ],
+   "also": [
+    "n3931d30578",
+    "n12db3643db"
+   ]
+  },
+  {
    "id": "nd8aad28a0a",
    "topic": "World",
-   "summary": "Finland accused Russia of a new airspace violation, days after shooting down a suspected missile. An investigation has been launched.",
+   "summary": "Finland has accused Russia of a new suspected territorial violation and opened an investigation, days after shooting down a suspected missile.",
    "places": [
     "FI"
    ],
@@ -110,112 +149,28 @@
    ]
   },
   {
-   "id": "n89d465f948",
+   "id": "n77a411f002",
    "topic": "World",
-   "summary": "Vessels in the Strait of Hormuz are coming under attack as the Iran war engulfs the waterway, with sailors killed and oil spills mounting.",
-   "places": [
-    "IR",
-    "OM"
-   ]
-  },
-  {
-   "id": "nf4faf35548",
-   "topic": "U.S.",
-   "summary": "A study commissioned by the Air Force found it was unprepared for the first weeks of the Iran war. It warned of consequences if the failures are not fixed.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n3931d30578",
-   "topic": "World",
-   "summary": "The Iran-allied militia Kataib Hezbollah warned residents near the U.S. Embassy in Iraq to evacuate. The threat escalates its dispute with the United States and with Iraq's government, which has moved to disarm militias.",
-   "places": [
-    "IQ"
-   ],
-   "also": [
-    "nc02386f180",
-    "n12db3643db"
-   ]
-  },
-  {
-   "id": "n52639684c4",
-   "topic": "World",
-   "summary": "",
-   "places": [
-    "IR"
-   ]
-  },
-  {
-   "id": "n640adc38ce",
-   "topic": "World",
-   "summary": "An analysis of more than a decade of ship movements shows how China's navy is extending its reach in the Pacific.",
-   "places": [
-    "TW"
-   ],
-   "also": [
-    "n5a2e7b9893"
-   ]
-  },
-  {
-   "id": "na47c3da466",
-   "topic": "World",
-   "summary": "At least 21 people were killed in a stampede as thousands of fans headed to a military stadium in Yaoundé for a concert by French rapper Tiakola.",
+   "summary": "More than 20 people were killed in a crush at a Yaoundé stadium before a concert by the rapper Tiakola, after people pushed at the entrance.",
    "places": [
     "CM"
    ],
    "also": [
     "n6dce20bd58",
-    "n77a411f002",
     "n63b46aa478",
-    "ncdeb341aed"
+    "na47c3da466"
    ]
   },
   {
-   "id": "n3ddec67688",
-   "topic": "U.S.",
-   "summary": "A nor'easter is set to hit the East Coast, putting millions at risk and threatening travel ahead of a busy holiday week.",
+   "id": "n6b21c09f7a",
+   "topic": "World",
+   "summary": "Twenty women were killed in a stampede during a Christmas food distribution in Nigeria, the second such disaster after 19 people died in Calabar on Friday.",
    "places": [
-    "US"
+    "NG"
    ],
    "also": [
-    "nb04daa3f6b",
-    "n67cf665507",
-    "neb8aadd16a",
-    "n1a5bc3ad37"
-   ]
-  },
-  {
-   "id": "n5f7f3b4e85",
-   "topic": "Technology",
-   "summary": "Congress did not set federal safety rules for artificial intelligence this year. California representatives are positioned to lead a new effort to create the first ones.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "n33588520ed"
-   ]
-  },
-  {
-   "id": "n96e6eaaefd",
-   "topic": "U.S.",
-   "summary": "A Washington Post review identified nearly two dozen new ICE officers allegedly involved in excessive force, lying under oath or illegal arrests, linked to recruits being rushed into the job.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n44a9b94e17",
-   "topic": "Health",
-   "summary": "Drugmakers made significant strides in 2026, developing new medicines and vaccines for some of the deadliest cancers.",
-   "places": []
-  },
-  {
-   "id": "n36dde66eed",
-   "topic": "Science",
-   "summary": "A little-known federal program called X-Labs offers large awards for extremely ambitious research ideas. Some scientists welcome it as an alternative to the status quo.",
-   "places": [
-    "US"
+    "ncc276c3a55",
+    "n1b39e0b40a"
    ]
   },
   {
@@ -226,29 +181,64 @@
     "PY",
     "BR",
     "EC"
-   ],
-   "also": [
-    "n592a876d21"
    ]
   },
   {
-   "id": "ncc276c3a55",
-   "topic": "World",
-   "summary": "A crowd crush killed 21 people waiting for food and Christmas gifts in Nigeria, a day after at least 19 died in similar incidents in the country's south.",
+   "id": "n36dde66eed",
+   "topic": "Science",
+   "summary": "A little-known federal program called X-Labs offers large awards for extremely ambitious research ideas and may shape the future of U.S. science. Some scientists welcome the alternative approach.",
    "places": [
-    "NG"
+    "US"
+   ]
+  },
+  {
+   "id": "n44a9b94e17",
+   "topic": "Health",
+   "summary": "Drugmakers made significant strides in 2026 on new medicines and vaccines for some of the deadliest cancers.",
+   "places": []
+  },
+  {
+   "id": "n5f7f3b4e85",
+   "topic": "Technology",
+   "summary": "After a year without federal AI safety rules, California's representatives in Congress are positioned to lead the effort to establish the first ones.",
+   "places": [
+    "US"
    ],
    "also": [
-    "n6b21c09f7a",
-    "n1b39e0b40a"
+    "n33588520ed"
    ]
   },
   {
    "id": "n9f965b9a96",
    "topic": "World",
-   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record increase in payments for U.S. troops over five years, despite a heavy debt load.",
+   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
    "places": [
     "JP"
+   ]
+  },
+  {
+   "id": "n29485d22d1",
+   "topic": "World",
+   "summary": "Brazil sent Russian spy Sergey Cherkasov to Moscow in exchange for the return of Letícia Villar Pais, according to a Brazilian official and another source.",
+   "places": [
+    "RU",
+    "BR"
+   ]
+  },
+  {
+   "id": "n229195b050",
+   "topic": "Health",
+   "summary": "Dementia can bring psychiatric symptoms that endanger patients or others, and health care systems are not prepared to treat them.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "ne31c5f65ed",
+   "topic": "Business",
+   "summary": "Average U.S. residential electricity prices rose 10.9% from 2024 to 2026, according to the Energy Information Administration.",
+   "places": [
+    "US"
    ]
   }
  ],
