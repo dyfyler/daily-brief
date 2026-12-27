@@ -8,11 +8,12 @@ The page is published with GitHub Pages at https://dyfyler.github.io/daily-brief
 
 ## How it refreshes
 
-A cloud scheduled task, "Daily Brief refresh", runs three times a day on Anthropic's servers against this repository and pushes the result:
+Two scheduled jobs work together, three times a day (7:00, 12:00 and 17:00 New York time):
 
-1. `py pipeline.py fetch` pulls the feeds and papers into `data/candidates.json`.
-2. Claude reads `CURATION.md` and the candidates, then writes `data/selection.json` (which items, in what order, with summaries).
-3. `py pipeline.py build` merges the two into `data/articles.js`.
+1. A GitHub Action (`.github/workflows/fetch.yml`) runs `pipeline.py fetch` about 40 minutes earlier and commits `data/candidates.json`. The fetch lives here because Claude's cloud sandbox blocks outside websites.
+2. The cloud scheduled task "Daily Brief refresh" reads `CURATION.md` and the candidates, writes `data/selection.json` (which items, in what order, with summaries), runs `pipeline.py build` to produce `data/articles.js`, and pushes to `main`.
+
+To refresh on demand from your phone: in the GitHub app, run the "Fetch candidates" workflow, then start a cloud session on this repository in the Claude app and ask it to refresh the brief.
 
 ## Changing what you see
 
@@ -24,5 +25,3 @@ A cloud scheduled task, "Daily Brief refresh", runs three times a day on Anthrop
 | How far back news and papers go | `news_window_hours`, `research_window_days` in `config.json` |
 
 Papers come from OpenAlex, not Google Scholar, so a new paper can appear a few days later than a Scholar alert would.
-
-To refresh on demand or steer a single run from your phone, start a cloud session on this repository in the Claude app and ask for a refresh.

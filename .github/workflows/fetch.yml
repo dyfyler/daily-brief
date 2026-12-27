@@ -1,0 +1,38 @@
+name: Fetch candidates
+
+# Pulls the news feeds and new papers into data/candidates.json.
+# Runs shortly before each cloud "Daily Brief refresh" run (7:00, 12:00, 17:00 New York),
+# in both winter and summer time. The cloud task then selects and builds the page.
+on:
+  schedule:
+    - cron: "20 10,11,15,16,20,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch
+        run: python pipeline.py fetch
+      - name: Check that news came back
+        run: python -c "import json,sys; n=len(json.load(open('data/candidates.json',encoding='utf-8'))['news']); print(n,'news candidates'); sys.exit(0 if n>=30 else 1)"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidates.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Fetch candidates"
+          git pull --rebase origin main
+          git push origin HEAD:main
