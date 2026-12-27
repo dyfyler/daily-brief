@@ -256,6 +256,8 @@ def cmd_build():
                 item["topic"] = clean(str(e.get("topic") or ""), 30)
                 also = [by_id[i] for i in e.get("also", []) if i in by_id and by_id[i]["kind"] == "news"]
                 item["also"] = [{"source": a["source"], "url": a["url"]} for a in also[:4]]
+                places = [str(c).upper() for c in (e.get("places") or []) if re.fullmatch(r"[A-Za-z]{2}", str(c))]
+                item["places"] = list(dict.fromkeys(places))[:4]
             out.append(item)
         return out, missing
 

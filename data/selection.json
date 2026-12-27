@@ -10,6 +10,10 @@
     "n8a69b314ba",
     "ncbb41470b7",
     "n0836a94c0b"
+   ],
+   "places": [
+    "LB",
+    "IL"
    ]
   },
   {
@@ -21,6 +25,9 @@
     "na8cb8f18d8",
     "n8a31a8313c",
     "n291a473397"
+   ],
+   "places": [
+    "CU"
    ]
   },
   {
@@ -32,6 +39,9 @@
     "nb49593e2ea",
     "n914a6acc6f",
     "nc89fbb4aa1"
+   ],
+   "places": [
+    "UA"
    ]
   },
   {
@@ -43,12 +53,18 @@
     "n7945a44772",
     "n9aa8572da2",
     "n89ebb7ebe9"
+   ],
+   "places": [
+    "IL"
    ]
   },
   {
    "id": "n52e86bc31c",
    "topic": "Health",
-   "summary": "Deaths in Congo's fast-growing Ebola outbreak have topped 7,000. Violence in the mineral-rich east is hampering efforts to contain the virus."
+   "summary": "Deaths in Congo's fast-growing Ebola outbreak have topped 7,000. Violence in the mineral-rich east is hampering efforts to contain the virus.",
+   "places": [
+    "CD"
+   ]
   },
   {
    "id": "n3931d30578",
@@ -57,6 +73,9 @@
    "also": [
     "ne7622979c9",
     "n9fa9089195"
+   ],
+   "places": [
+    "IQ"
    ]
   },
   {
@@ -68,12 +87,19 @@
     "nfb4a2dc770",
     "n5ae874156d",
     "nb9f0551b79"
+   ],
+   "places": [
+    "FI",
+    "PL"
    ]
   },
   {
    "id": "nb09d9e1e31",
    "topic": "World",
-   "summary": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz."
+   "summary": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
+   "places": [
+    "IR"
+   ]
   },
   {
    "id": "nb4aae85d55",
@@ -84,6 +110,10 @@
     "n04a2fc50b4",
     "nd027826dea",
     "n5ac7e236cb"
+   ],
+   "places": [
+    "SA",
+    "YE"
    ]
   },
   {
@@ -95,6 +125,9 @@
     "n794670c0f3",
     "neba4daa606",
     "n67cf665507"
+   ],
+   "places": [
+    "US"
    ]
   },
   {
@@ -106,6 +139,9 @@
     "n34f0f01b2e",
     "n0d00c99734",
     "n1b39e0b40a"
+   ],
+   "places": [
+    "NG"
    ]
   },
   {
@@ -114,6 +150,10 @@
    "summary": "President Trump says he will sign a bill tightening export controls aimed at China's access to advanced AI chips.",
    "also": [
     "n2892c51d13"
+   ],
+   "places": [
+    "US",
+    "CN"
    ]
   },
   {
@@ -122,22 +162,34 @@
    "summary": "Beirut suspended all flights as protesters blocked roads again, in the worst showdown between Hezbollah and the government in years.",
    "also": [
     "n8895e8d3bb"
+   ],
+   "places": [
+    "LB"
    ]
   },
   {
    "id": "n9f965b9a96",
    "topic": "World",
-   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years."
+   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
+   "places": [
+    "JP"
+   ]
   },
   {
    "id": "n6d3164d13a",
    "topic": "Politics",
-   "summary": "At least 80 subpoenas have been issued in a sprawling criminal investigation into Representative Ilhan Omar's immigration history."
+   "summary": "At least 80 subpoenas have been issued in a sprawling criminal investigation into Representative Ilhan Omar's immigration history.",
+   "places": [
+    "US"
+   ]
   },
   {
    "id": "nd918ad07ca",
    "topic": "Technology",
-   "summary": "Data from North Korean operatives shows them using American chatbots throughout a scheme that hit more than 1,400 victims. The FBI says $400 million was stolen."
+   "summary": "Data from North Korean operatives shows them using American chatbots throughout a scheme that hit more than 1,400 victims. The FBI says $400 million was stolen.",
+   "places": [
+    "KP"
+   ]
   },
   {
    "id": "n5bbaf48c9a",
@@ -146,6 +198,9 @@
    "also": [
     "nf56981a5a2",
     "n0918874de8"
+   ],
+   "places": [
+    "PK"
    ]
   },
   {
@@ -154,6 +209,9 @@
    "summary": "At least 17 people have been killed in landslides caused by torrential rain in Ecuador's Esmeraldas province, the government says.",
    "also": [
     "nfcf12e4f55"
+   ],
+   "places": [
+    "EC"
    ]
   },
   {
@@ -162,17 +220,24 @@
    "summary": "Companies keep raising prices after finding that customers will mostly pay, creating a stubborn inflation threat for the Federal Reserve.",
    "also": [
     "n9189011ea1"
+   ],
+   "places": [
+    "US"
    ]
   },
   {
    "id": "n1c6db00cc4",
    "topic": "Climate",
-   "summary": "U.S. wildlife officials were left in the dark when the administration overhauled the Endangered Species Act. The finalized change could benefit developers and oil and gas companies."
+   "summary": "U.S. wildlife officials were left in the dark when the administration overhauled the Endangered Species Act. The finalized change could benefit developers and oil and gas companies.",
+   "places": [
+    "US"
+   ]
   },
   {
    "id": "n2f72e3e395",
    "topic": "Health",
-   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill patients."
+   "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill patients.",
+   "places": []
   }
  ],
  "research": [

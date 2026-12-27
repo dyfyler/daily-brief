@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-27T00:08+00:00",
+ "updated": "2026-12-27T01:17+00:00",
  "curated": true,
  "note": "Israel's strike targeting Hezbollah's military chief near Beirut leads, alongside rising U.S. pressure on Cuba and renewed Russian attacks on Kyiv.",
  "news": [
@@ -30,6 +30,10 @@ window.SITE_DATA = {
      "source": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
     }
+   ],
+   "places": [
+    "LB",
+    "IL"
    ]
   },
   {
@@ -58,6 +62,9 @@ window.SITE_DATA = {
      "source": "ABC News",
      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
     }
+   ],
+   "places": [
+    "CU"
    ]
   },
   {
@@ -86,6 +93,9 @@ window.SITE_DATA = {
      "source": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     }
+   ],
+   "places": [
+    "UA"
    ]
   },
   {
@@ -114,6 +124,9 @@ window.SITE_DATA = {
      "source": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
     }
+   ],
+   "places": [
+    "IL"
    ]
   },
   {
@@ -125,7 +138,10 @@ window.SITE_DATA = {
    "published": "2026-12-26T16:15+00:00",
    "summary": "Deaths in Congo's fast-growing Ebola outbreak have topped 7,000. Violence in the mineral-rich east is hampering efforts to contain the virus.",
    "topic": "Health",
-   "also": []
+   "also": [],
+   "places": [
+    "CD"
+   ]
   },
   {
    "id": "n3931d30578",
@@ -145,6 +161,9 @@ window.SITE_DATA = {
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
     }
+   ],
+   "places": [
+    "IQ"
    ]
   },
   {
@@ -173,6 +192,10 @@ window.SITE_DATA = {
      "source": "Wall Street Journal",
      "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews"
     }
+   ],
+   "places": [
+    "FI",
+    "PL"
    ]
   },
   {
@@ -184,7 +207,10 @@ window.SITE_DATA = {
    "published": "2026-12-26T16:55+00:00",
    "summary": "Iran's navy says an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz.",
    "topic": "World",
-   "also": []
+   "also": [],
+   "places": [
+    "IR"
+   ]
   },
   {
    "id": "nb4aae85d55",
@@ -212,6 +238,10 @@ window.SITE_DATA = {
      "source": "CNN",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5"
     }
+   ],
+   "places": [
+    "SA",
+    "YE"
    ]
   },
   {
@@ -240,6 +270,9 @@ window.SITE_DATA = {
      "source": "CBS News",
      "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
     }
+   ],
+   "places": [
+    "US"
    ]
   },
   {
@@ -268,6 +301,9 @@ window.SITE_DATA = {
      "source": "New York Times",
      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
     }
+   ],
+   "places": [
+    "NG"
    ]
   },
   {
@@ -284,6 +320,10 @@ window.SITE_DATA = {
      "source": "CBS News",
      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
     }
+   ],
+   "places": [
+    "US",
+    "CN"
    ]
   },
   {
@@ -300,6 +340,9 @@ window.SITE_DATA = {
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
     }
+   ],
+   "places": [
+    "LB"
    ]
   },
   {
@@ -311,7 +354,10 @@ window.SITE_DATA = {
    "published": "2026-12-26T15:50+00:00",
    "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
    "topic": "World",
-   "also": []
+   "also": [],
+   "places": [
+    "JP"
+   ]
   },
   {
    "id": "n6d3164d13a",
@@ -322,7 +368,10 @@ window.SITE_DATA = {
    "published": "2026-12-26T20:06+00:00",
    "summary": "At least 80 subpoenas have been issued in a sprawling criminal investigation into Representative Ilhan Omar's immigration history.",
    "topic": "Politics",
-   "also": []
+   "also": [],
+   "places": [
+    "US"
+   ]
   },
   {
    "id": "nd918ad07ca",
@@ -333,7 +382,10 @@ window.SITE_DATA = {
    "published": "2026-12-26T02:00+00:00",
    "summary": "Data from North Korean operatives shows them using American chatbots throughout a scheme that hit more than 1,400 victims. The FBI says $400 million was stolen.",
    "topic": "Technology",
-   "also": []
+   "also": [],
+   "places": [
+    "KP"
+   ]
   },
   {
    "id": "n5bbaf48c9a",
@@ -353,6 +405,9 @@ window.SITE_DATA = {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
     }
+   ],
+   "places": [
+    "PK"
    ]
   },
   {
@@ -369,6 +424,9 @@ window.SITE_DATA = {
      "source": "Bloomberg",
      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods"
     }
+   ],
+   "places": [
+    "EC"
    ]
   },
   {
@@ -385,6 +443,9 @@ window.SITE_DATA = {
      "source": "Wall Street Journal",
      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=pls_whats_news_us_business_f"
     }
+   ],
+   "places": [
+    "US"
    ]
   },
   {
@@ -396,7 +457,10 @@ window.SITE_DATA = {
    "published": "2026-12-25T22:09+00:00",
    "summary": "U.S. wildlife officials were left in the dark when the administration overhauled the Endangered Species Act. The finalized change could benefit developers and oil and gas companies.",
    "topic": "Climate",
-   "also": []
+   "also": [],
+   "places": [
+    "US"
+   ]
   },
   {
    "id": "n2f72e3e395",
@@ -407,7 +471,8 @@ window.SITE_DATA = {
    "published": "2026-12-26T20:30+00:00",
    "summary": "A trial published in The Lancet found the flu drug Tamiflu showed no survival benefit, and a possible signal of harm, in critically ill patients.",
    "topic": "Health",
-   "also": []
+   "also": [],
+   "places": []
   }
  ],
  "research": [

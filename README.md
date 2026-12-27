@@ -15,6 +15,12 @@ Two scheduled jobs work together, three times a day (7:00, 12:00 and 17:00 New Y
 
 To refresh on demand from your phone: in the GitHub app, run the "Fetch candidates" workflow, then start a cloud session on this repository in the Claude app and ask it to refresh the brief.
 
+## The map
+
+The map at the top shades each country by how many of the page's stories are happening there. Select a country, on the map or in the list under it, to see only its stories. The selecting agent tags each story with country codes (`places` in `data/selection.json`), following the Map section of `CURATION.md`. The map outline and drawing library load from the jsDelivr CDN; if that fails, the country list still works.
+
+The agent's full run instructions live in `AGENT.md`, so they can be changed without touching the scheduled task.
+
 ## Changing what you see
 
 | To change | Edit |

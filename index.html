@@ -8,11 +8,13 @@
   :root {
     --bg: #f7f5f0; --card: #ffffff; --ink: #1b1b1a; --muted: #6a6862; --rule: #dcd8ce;
     --accent: #9b2c1f; --chip: #ece8de; --chip-on: #1b1b1a; --chip-on-ink: #ffffff; --mark: #fff1b8;
+    --land: #ddd8cb; --coast: #f7f5f0; --grat: #e6e2d8; --sea: #fbfaf7;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #151514; --card: #1e1e1c; --ink: #ecebe6; --muted: #9d9a92; --rule: #34332f;
       --accent: #f0907f; --chip: #2a2926; --chip-on: #ecebe6; --chip-on-ink: #151514; --mark: #4a4016;
+      --land: #3b3a36; --coast: #151514; --grat: #262522; --sea: #1b1b19;
     }
   }
   * { box-sizing: border-box; }
@@ -51,6 +53,25 @@
   .paper .authors { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
   .paper .authors b { color: var(--ink); background: var(--mark); padding: 0 3px; border-radius: 3px; font-weight: 600; }
   .paper p.sum { font-size: 14.5px; }
+  #mapwrap { margin: 0 0 26px; }
+  .maphead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px;
+             border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin-bottom: 10px; }
+  .maphead .section-head { border: 0; padding: 0; margin: 0; }
+  .mapctl { display: flex; gap: 6px; }
+  #map { position: relative; }
+  #map svg { display: block; width: 100%; height: auto; max-height: 70vh; touch-action: pan-y; cursor: grab; }
+  #map .sphere { fill: var(--sea); stroke: var(--rule); }
+  #map .grat { fill: none; stroke: var(--grat); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+  #map .c { fill: var(--land); stroke: var(--coast); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+  #map .c.hot { fill: var(--accent); cursor: pointer; }
+  #map .c.sel { stroke: var(--ink); stroke-width: 1.8; }
+  #map .bub circle { fill: var(--card); stroke: var(--accent); vector-effect: non-scaling-stroke; stroke-width: 1.6; cursor: pointer; }
+  #map .bub.sel circle { fill: var(--ink); stroke: var(--ink); }
+  #map .bub text { fill: var(--ink); font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+  #map .bub.sel text { fill: var(--bg); }
+  .maphint { color: var(--muted); font-size: 12.5px; margin: 6px 0 0; }
+  .filterline { font-size: 14px; margin: 10px 0 0; }
+  .filterline button { margin-left: 8px; }
   .empty { color: var(--muted); padding: 30px 0; }
   footer { margin-top: 30px; color: var(--muted); font-size: 13px; }
 </style>
@@ -63,10 +84,26 @@
   </header>
   <div id="stale" class="stale" hidden></div>
   <p id="note" class="note" hidden></p>
+  <section id="mapwrap" hidden>
+    <div class="maphead">
+      <div class="section-head">Where it is happening</div>
+      <div class="mapctl" id="mapctl" hidden>
+        <button type="button" class="chip" id="mflat" aria-pressed="true">Flat</button>
+        <button type="button" class="chip" id="mglobe" aria-pressed="false">Globe</button>
+        <button type="button" class="chip" id="mzin" aria-label="Zoom in">+</button>
+        <button type="button" class="chip" id="mzout" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="chip" id="mreset">Reset</button>
+      </div>
+    </div>
+    <div id="map"></div>
+    <div id="places" class="chips"></div>
+    <p class="maphint" id="maphint" hidden>Shaded countries have stories on today's page; the number is how many. Select a country to see only its stories. Drag to move, and use two fingers or the buttons to zoom.</p>
+  </section>
   <div class="grid">
     <main>
       <div class="section-head">News</div>
       <div id="chips" class="chips"></div>
+      <div id="filterline" class="filterline" hidden></div>
       <div id="news"></div>
     </main>
     <aside>
@@ -77,6 +114,8 @@
   <footer>Headlines and links belong to their publishers. Summaries are written by an AI from the feed text and may contain mistakes, so follow the link before relying on one.</footer>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
 <script src="data/articles.js"></script>
 <script>
 (function () {
@@ -128,14 +167,49 @@
   var topics = [];
   D.news.forEach(function (n) { if (n.topic && topics.indexOf(n.topic) < 0) topics.push(n.topic); });
   var active = "All";
+  var activePlace = null, mapApi = null, byPlace = {};
+  D.news.forEach(function (n) { (n.places || []).forEach(function (c) { (byPlace[c] = byPlace[c] || []).push(n); }); });
+  var regionNames = null;
+  try { regionNames = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
+  var SHORT = { CD: "DR Congo", CG: "Congo (Brazzaville)", US: "United States", GB: "United Kingdom", PS: "Palestinian territories" };
+  function placeName(c) { if (SHORT[c]) return SHORT[c]; try { return (regionNames && regionNames.of(c)) || c; } catch (e) { return c; } }
+  function setPlace(c) {
+    activePlace = (c === activePlace) ? null : c;
+    renderPlaces(); renderNews();
+    if (mapApi) mapApi.refresh(true);
+  }
+  function renderPlaces() {
+    var box = $("places");
+    box.textContent = "";
+    Object.keys(byPlace).sort(function (a, b) { return byPlace[b].length - byPlace[a].length || placeName(a).localeCompare(placeName(b)); })
+      .forEach(function (c) {
+        var b = el("button", "chip", placeName(c) + " " + byPlace[c].length);
+        b.type = "button";
+        b.setAttribute("aria-pressed", String(c === activePlace));
+        b.onclick = function () { setPlace(c); };
+        box.appendChild(b);
+      });
+  }
 
   function renderNews() {
     var box = $("news");
     box.textContent = "";
-    var list = D.news.filter(function (n) { return active === "All" || n.topic === active; });
+    var list = D.news.filter(function (n) {
+      return (active === "All" || n.topic === active) && (!activePlace || (n.places || []).indexOf(activePlace) >= 0);
+    });
+    var fl = $("filterline");
+    fl.hidden = !activePlace;
+    fl.textContent = "";
+    if (activePlace) {
+      fl.appendChild(document.createTextNode("Showing stories in " + placeName(activePlace)));
+      var clr = el("button", "chip", "Show all");
+      clr.type = "button";
+      clr.onclick = function () { setPlace(activePlace); };
+      fl.appendChild(clr);
+    }
     if (!list.length) box.appendChild(el("p", "empty", "No stories."));
     list.forEach(function (n, i) {
-      var lead = i === 0 && active === "All";
+      var lead = i === 0 && active === "All" && !activePlace;
       var art = el("article", lead ? "lead" : "");
       var k = el("div", "kicker");
       k.appendChild(el("span", "src", n.source));
@@ -169,6 +243,143 @@
   }
   renderChips();
   renderNews();
+
+  // Map: countries shaded by how many of today's stories happen there
+  var ATLAS = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
+  // Atlas names that the browser's own country names do not match
+  var ALIAS = {
+    "United States of America": "US", "Dem. Rep. Congo": "CD", "Congo": "CG", "Central African Rep.": "CF",
+    "Dominican Rep.": "DO", "Eq. Guinea": "GQ", "S. Sudan": "SS", "W. Sahara": "EH", "Bosnia and Herz.": "BA",
+    "Czechia": "CZ", "Macedonia": "MK", "North Macedonia": "MK", "Côte d'Ivoire": "CI", "eSwatini": "SZ",
+    "Myanmar": "MM", "Palestine": "PS", "Turkey": "TR", "Solomon Is.": "SB", "Falkland Is.": "FK",
+    "Timor-Leste": "TL", "Kosovo": "XK", "Fr. S. Antarctic Lands": "TF", "Trinidad and Tobago": "TT",
+    "Hong Kong": "HK", "Bahamas": "BS", "Gambia": "GM"
+  };
+  // Withdrawn codes that browsers still resolve to a current country name
+  var RETIRED = ["AN", "BU", "CS", "DD", "DY", "FX", "HV", "NH", "NT", "QU", "RH", "SU", "TP", "UK", "VD", "YD", "YU", "ZR"];
+  function initMap() {
+    if (!Object.keys(byPlace).length) return;
+    $("mapwrap").hidden = false;
+    renderPlaces();
+    if (!window.d3 || !window.topojson) return;
+    d3.json(ATLAS).then(drawMap).catch(function () {});
+  }
+  function drawMap(world) {
+    var W = 960, H = 480;
+    var feats = topojson.feature(world, world.objects.countries).features;
+    var norm = function (s) { return s.toLowerCase().normalize("NFD").replace(/[^a-z]/g, ""); };
+    var nameToCode = {};
+    if (regionNames) {
+      var A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      for (var i = 0; i < 26; i++) for (var j = 0; j < 26; j++) {
+        var code = A[i] + A[j], nm = null;
+        try { nm = regionNames.of(code); } catch (e) {}
+        if (nm && nm !== code && !nameToCode[norm(nm)] && RETIRED.indexOf(code) < 0) nameToCode[norm(nm)] = code;
+      }
+    }
+    var max = 1;
+    feats.forEach(function (f) {
+      f.code = ALIAS[f.properties.name] || nameToCode[norm(f.properties.name)] || null;
+      f.n = (f.code && byPlace[f.code]) ? byPlace[f.code].length : 0;
+      if (f.n > max) max = f.n;
+      var g = f.geometry, main = f;
+      if (g && g.type === "MultiPolygon") {
+        var best = -1;
+        g.coordinates.forEach(function (c) {
+          var poly = { type: "Polygon", coordinates: c }, a = d3.geoArea(poly);
+          if (a > best) { best = a; main = poly; }
+        });
+      }
+      f.center = d3.geoCentroid(main);
+    });
+    var hot = feats.filter(function (f) { return f.n > 0; });
+
+    var svg = d3.select("#map").append("svg").attr("viewBox", [0, 0, W, H].join(" "))
+      .attr("role", "img").attr("aria-label", "World map of today's stories by country");
+    var root = svg.append("g");
+    var sphere = root.append("path").attr("class", "sphere");
+    var grat = root.append("path").attr("class", "grat");
+    var land = root.append("g").selectAll("path").data(feats).join("path");
+    land.append("title").text(function (f) {
+      var name = f.code ? placeName(f.code) : f.properties.name;
+      return f.n ? name + ": " + f.n + (f.n === 1 ? " story" : " stories") : name;
+    });
+    land.on("click", function (e, f) { if (f.n) setPlace(f.code); });
+    var bub = root.append("g").selectAll("g").data(hot).join("g").attr("class", "bub");
+    bub.append("circle");
+    bub.append("text").text(function (f) { return f.n; });
+    bub.on("click", function (e, f) { setPlace(f.code); });
+
+    var mode = "flat", rot = [0, -15, 0], k = 1, proj, path;
+    function setProj() {
+      proj = mode === "flat" ? d3.geoNaturalEarth1() : d3.geoOrthographic().rotate(rot);
+      proj.fitExtent([[4, 4], [W - 4, H - 4]], { type: "Sphere" });
+      path = d3.geoPath(proj);
+    }
+    function draw() {
+      if (mode === "globe") proj.rotate(rot);
+      sphere.attr("d", path({ type: "Sphere" }));
+      grat.attr("d", path(d3.geoGraticule10()));
+      land.attr("d", path)
+        .attr("class", function (f) { return "c" + (f.n ? " hot" : "") + (f.code && f.code === activePlace ? " sel" : ""); })
+        .attr("fill-opacity", function (f) { return f.n ? 0.4 + 0.6 * f.n / max : 1; });
+      bub.attr("class", function (f) { return "bub" + (f.code === activePlace ? " sel" : ""); })
+        .attr("display", function (f) {
+          return mode === "globe" && d3.geoDistance(f.center, [-rot[0], -rot[1]]) > Math.PI / 2 ? "none" : null;
+        })
+        .attr("transform", function (f) { var p = proj(f.center); return "translate(" + p[0] + "," + p[1] + ")"; });
+      // On a narrow screen the whole map shrinks, so draw the markers larger to keep them readable
+      var s = Math.max(1, Math.min(2.2, 700 / (svg.node().clientWidth || 700)));
+      bub.select("circle").attr("r", function (f) { return (8 + 2.5 * Math.sqrt(f.n)) * s / k; });
+      bub.select("text").attr("font-size", 12 * s / k);
+    }
+
+    var zoom = d3.zoom().scaleExtent([1, 8]).translateExtent([[0, 0], [W, H]])
+      .filter(function (e) {
+        if (e.type === "wheel") return e.ctrlKey || e.metaKey;
+        if (e.touches) return e.touches.length > 1 || k > 1;
+        return !e.button;
+      })
+      .on("zoom", function (e) { k = e.transform.k; root.attr("transform", e.transform); draw(); });
+    var drag = d3.drag().on("drag", function (e) {
+      rot[0] += e.dx * 0.35;
+      rot[1] = Math.max(-75, Math.min(75, rot[1] - e.dy * 0.35));
+      draw();
+    });
+    function setMode(m) {
+      mode = m; k = 1;
+      svg.on(".zoom", null).on(".drag", null);
+      root.attr("transform", null);
+      svg.property("__zoom", d3.zoomIdentity);
+      setProj();
+      if (m === "flat") svg.call(zoom).on("dblclick.zoom", null); else svg.call(drag);
+      $("mflat").setAttribute("aria-pressed", String(m === "flat"));
+      $("mglobe").setAttribute("aria-pressed", String(m === "globe"));
+      ["mzin", "mzout"].forEach(function (id) { $(id).hidden = m !== "flat"; });
+      draw();
+    }
+    $("mflat").onclick = function () { setMode("flat"); };
+    $("mglobe").onclick = function () { setMode("globe"); };
+    $("mzin").onclick = function () { svg.transition().duration(200).call(zoom.scaleBy, 1.6); };
+    $("mzout").onclick = function () { svg.transition().duration(200).call(zoom.scaleBy, 1 / 1.6); };
+    $("mreset").onclick = function () { rot = [0, -15, 0]; setMode(mode); };
+    $("mapctl").hidden = false;
+    $("maphint").hidden = false;
+    mapApi = {
+      refresh: function (focus) {
+        if (focus && activePlace && mode === "globe") {
+          var f = hot.filter(function (h) { return h.code === activePlace; })[0];
+          if (f) rot = [-f.center[0], Math.max(-75, Math.min(75, -f.center[1])), 0];
+        }
+        draw();
+      },
+      unmatched: feats.filter(function (f) { return !f.code; }).map(function (f) { return f.properties.name; }),
+      codes: feats.map(function (f) { return (f.code || "??") + " " + f.properties.name; })
+    };
+    window.__map = mapApi;
+    setMode("flat");
+  }
+  initMap();
 
   // Research
   var rbox = $("research");

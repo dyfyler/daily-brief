@@ -13,6 +13,12 @@ Edit this file to change what the page shows. The scheduled task reads it on eve
 - Give each story a topic from: World, U.S., Politics, Business, Science, Health, Technology, Climate, Culture.
 - Write a one or two sentence summary in your own words, based only on the title and description provided. Do not add facts that are not in the candidate. If the description is too thin to summarize, leave the summary empty.
 
+## Map
+
+- Tag each story with the countries where the event is physically happening, so the map shows where things are occurring. Use `places`, up to three countries.
+- Tag where it happens, not who is involved. A U.S. warship off Cuba is tagged Cuba. A strike by Israel on Beirut is tagged Lebanon first, then Israel.
+- U.S. domestic stories are tagged US. Leave `places` empty for stories with no real location, such as a medical study or a market trend.
+
 ## Research
 
 - Include every paper from the candidates that is a real research output (article, preprint, review, conference paper).
