@@ -1,10 +1,10 @@
 {
- "note": "Rising U.S.-Cuba tensions, with military exercises near the island and warnings from lawmakers, lead today's news.",
+ "note": "Rising U.S.-Cuba tensions lead the news, followed by the AI chip export bill and Israel's strike on a Hezbollah commander near Beirut.",
  "news": [
   {
    "id": "nf3660c7f3d",
    "topic": "World",
-   "summary": "The U.S. military is holding exercises near Cuba as lawmakers warn President Trump against an attack. Cuban President Miguel Díaz-Canel insists his country will not surrender.",
+   "summary": "The U.S. military is exercising near Cuba as relations deteriorate under tighter sanctions and energy restrictions. Cuba's president says the country will not surrender, and lawmakers are warning against an attack.",
    "places": [
     "CU"
    ],
@@ -16,66 +16,65 @@
    ]
   },
   {
-   "id": "n5a3b93d83b",
-   "topic": "Health",
-   "summary": "Congo's Health Ministry says 14,001 Ebola cases, including 7,066 deaths, have been recorded since the outbreak was declared in May.",
-   "places": [
-    "CD"
-   ],
-   "also": [
-    "n06e7932c5a",
-    "nb3570d5d3b",
-    "n0763980240",
-    "n2cdbb80cbe"
-   ]
-  },
-  {
    "id": "n5fb0a309ed",
-   "topic": "Technology",
-   "summary": "President Trump says he will not sign a bill placing tight limits on AI chip exports but will let it become law, saying it will damage relations with China.",
+   "topic": "Politics",
+   "summary": "President Trump says he will not sign a bill putting tight limits on AI chip exports but will let it move forward. He argues it will damage relations with China.",
    "places": [
     "US"
    ],
    "also": [
-    "n087a339d1e",
     "nc7c565a87c",
-    "n114561f9bd",
-    "n159357dd0c"
+    "n159357dd0c",
+    "n524c385a78",
+    "n71303c72bf"
    ]
   },
   {
    "id": "n8e38cba3fd",
    "topic": "World",
-   "summary": "Israel's military struck a senior member of Hezbollah's military wing near Beirut on Saturday.",
+   "summary": "Israel struck a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut, its closest attack to the capital in several months.",
    "places": [
-    "LB",
-    "IL"
+    "LB"
    ],
    "also": [
-    "n0bc38a9761",
-    "n52a38f56c2",
     "n9f92ca6717",
+    "n17f6001125",
+    "n0bc38a9761",
     "ncbb41470b7"
    ]
   },
   {
    "id": "neb1f3f2e49",
    "topic": "World",
-   "summary": "Israeli Prime Minister Gadi Eisenkot promised a firm response after a third consecutive Saturday of anti-government protests turned to vandalism and clashes with police.",
+   "summary": "A third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government turned to vandalism and clashes with police and civilians.",
    "places": [
     "IL"
    ],
    "also": [
-    "n54e7fa4358",
     "nf163061b81",
+    "n54e7fa4358",
     "n9dbf3fa7f6",
     "nc2c8627add"
    ]
   },
   {
+   "id": "n5a3b93d83b",
+   "topic": "Health",
+   "summary": "Congo's Health Ministry says confirmed Ebola cases have reached 14,001, including 7,066 deaths, since the outbreak was declared in May.",
+   "places": [
+    "CD"
+   ],
+   "also": [
+    "n2cdbb80cbe",
+    "n06e7932c5a",
+    "n0763980240",
+    "nb3570d5d3b"
+   ]
+  },
+  {
    "id": "n3fe667f46d",
    "topic": "World",
-   "summary": "Ukraine calls an attack on a Russian plant using its own ballistic missiles a milestone, as it works to narrow a gap with Russia.",
+   "summary": "Ukraine calls a strike on a Russian plant using its own ballistic missiles a milestone in its effort to narrow a gap with Russia.",
    "places": [
     "RU"
    ],
@@ -85,14 +84,15 @@
    ]
   },
   {
-   "id": "n301d555109",
+   "id": "n72e809ec7e",
    "topic": "World",
-   "summary": "Russian attacks killed 12 people in Ukraine, while European nations reported drone crashes and incursions.",
+   "summary": "Russia is continuing drone and aerial bomb attacks across Ukraine, while Ukraine says it has struck a Russian factory that makes missile components.",
    "places": [
-    "UA"
+    "UA",
+    "RU"
    ],
    "also": [
-    "n72e809ec7e",
+    "n301d555109",
     "n8b458d7486",
     "n633f6c24d1"
    ]
@@ -100,26 +100,26 @@
   {
    "id": "n1829b34c45",
    "topic": "World",
-   "summary": "The candidate of Serbia's student-led movement, Radomir Saičić, has declared victory in the presidential election with 83.7% in preliminary data from a pollster.",
+   "summary": "The candidate of Serbia's student-led movement has declared victory in the presidential election, with 83.7% of the vote in a pollster's preliminary data.",
    "places": [
     "RS"
    ],
    "also": [
-    "n8d67588ea8",
-    "n2b209582da",
     "ned2ec4222e",
+    "n2b209582da",
+    "n8d67588ea8",
     "nbd84b81e74"
    ]
   },
   {
-   "id": "n336726e0cf",
-   "topic": "Climate",
-   "summary": "A powerful storm is set to hit the Northeast with rain, high winds and flooding, and mountain areas could get a foot of snow or more.",
+   "id": "nc1affd856d",
+   "topic": "U.S.",
+   "summary": "A powerful nor'easter is forecast to sweep the U.S. Northeast, with New York, Philadelphia and Washington under flood watches.",
    "places": [
     "US"
    ],
    "also": [
-    "nc1affd856d",
+    "n336726e0cf",
     "n036f02b768",
     "n3155d91939",
     "n3f5b7e4828"
@@ -128,7 +128,7 @@
   {
    "id": "n8c0e818b9c",
    "topic": "Politics",
-   "summary": "President Trump says he will ban U.S.-based migrants from sending remittances to Somalia.",
+   "summary": "President Trump says he will ban U.S.-based migrants from sending remittances to Somalia. His administration had earlier ordered Somali refugees to leave by Feb. 15.",
    "places": [
     "US"
    ],
@@ -140,61 +140,66 @@
    ]
   },
   {
-   "id": "nf632f58e1b",
+   "id": "n109ee98725",
    "topic": "World",
-   "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest, as ousted leader Sheikh Hasina's party said she will return from exile.",
+   "summary": "Debris from an intercepted Houthi missile killed two women in Riyadh, officials say, the first such deaths in the Saudi capital since October.",
+   "places": [
+    "SA"
+   ],
+   "also": [
+    "nf30ca5530b",
+    "n0a08398beb",
+    "n04a2fc50b4"
+   ]
+  },
+  {
+   "id": "n00895a20f0",
+   "topic": "World",
+   "summary": "A police officer was killed in riots in Bangladesh ahead of former prime minister Sheikh Hasina's expected return. The government has promised to arrest her.",
    "places": [
     "BD"
    ],
    "also": [
-    "n00895a20f0",
+    "nf632f58e1b",
     "n6931c4df3f",
     "n14f772e53b"
    ]
   },
   {
-   "id": "n109ee98725",
-   "topic": "World",
-   "summary": "Officials say debris from an intercepted Houthi missile killed two women in Riyadh, the first such deaths in the Saudi capital since October.",
-   "places": [
-    "SA"
-   ],
-   "also": [
-    "n0a08398beb",
-    "nf30ca5530b",
-    "n04a2fc50b4"
-   ]
-  },
-  {
-   "id": "n43e8a47252",
-   "topic": "World",
-   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory. Ethiopia denies that paramilitary forces attacked from its soil.",
-   "places": [
-    "SD",
-    "ET"
-   ],
-   "also": [
-    "n985cafffd1",
-    "n6a4baa2055",
-    "n33c7c68157"
-   ]
-  },
-  {
    "id": "n66c972d507",
    "topic": "World",
-   "summary": "Vice President Vance and Treasury Secretary Scott Bessent sent Iran a written message earlier this month proposing direct talks to avoid escalation, Axios reports.",
-   "places": [
-    "IR",
-    "US"
-   ],
+   "summary": "Vice President Vance and Treasury Secretary Bessent sent Iran a written message earlier this month proposing direct talks to avoid escalation, Axios reports.",
+   "places": [],
    "also": [
     "nd12c2973a1"
    ]
   },
   {
+   "id": "n985cafffd1",
+   "topic": "World",
+   "summary": "Sudan says paramilitary Rapid Support Forces attacked across the border from Ethiopia, after weeks of warnings about a buildup there.",
+   "places": [
+    "SD",
+    "ET"
+   ],
+   "also": [
+    "n43e8a47252",
+    "n33c7c68157",
+    "n6a4baa2055"
+   ]
+  },
+  {
+   "id": "nf4faf35548",
+   "topic": "U.S.",
+   "summary": "A study commissioned by the Air Force found it was unprepared in the first weeks of the Iran war and warned the failures could leave the U.S. vulnerable against China.",
+   "places": [
+    "US"
+   ]
+  },
+  {
    "id": "n6dce20bd58",
    "topic": "World",
-   "summary": "At least 21 people were killed in a crush as fans lined up for a concert by French rapper Tiakola at a stadium in Yaoundé.",
+   "summary": "At least 21 people were killed in a crush as fans lined up for a concert by French rapper Tiakola at a stadium in Cameroon's capital, Yaoundé.",
    "places": [
     "CM"
    ],
@@ -205,55 +210,44 @@
    ]
   },
   {
+   "id": "nd8aad28a0a",
+   "topic": "World",
+   "summary": "Finland has accused Russia of a new airspace violation, days after shooting down a suspected missile, and has opened an investigation.",
+   "places": [
+    "FI"
+   ],
+   "also": [
+    "nd089b6005b"
+   ]
+  },
+  {
    "id": "ncf42de74dd",
    "topic": "Science",
-   "summary": "Spacewalking astronauts disconnected a jammed coolant line, clearing the way to replace a failed pump on the space station.",
+   "summary": "Spacewalking astronauts freed a jammed coolant line on the International Space Station, clearing the way to replace a failed pump.",
    "places": [],
    "also": [
     "n823179e7a7"
    ]
   },
   {
-   "id": "n091254447f",
-   "topic": "Climate",
-   "summary": "At least six people died when a boat capsized off Ecuador, where heavy rains linked to El Niño have caused floods and landslides.",
+   "id": "n36dde66eed",
+   "topic": "Science",
+   "summary": "A little-known federal program called X-Labs offers large awards for very ambitious research ideas. Some scientists welcome it as an alternative to the status quo.",
    "places": [
-    "EC"
-   ],
-   "also": [
-    "n1f792099a1",
-    "n939d441786"
+    "US"
    ]
   },
   {
    "id": "n229195b050",
    "topic": "Health",
-   "summary": "Dementia can cause psychiatric symptoms that endanger patients or others, and health care systems are not prepared to treat them.",
-   "places": [],
-   "also": []
+   "summary": "Dementia can bring psychiatric symptoms that endanger patients or others, and healthcare systems are not prepared to treat these complex cases.",
+   "places": []
   },
   {
-   "id": "n44a9b94e17",
-   "topic": "Health",
-   "summary": "Drugmakers made significant advances in 2026, developing new medicines and vaccines for some of the deadliest cancers.",
-   "places": [],
-   "also": []
-  },
-  {
-   "id": "n36dde66eed",
-   "topic": "Science",
-   "summary": "A little-known federal program called X-Labs offers large awards for very ambitious research ideas and may shape the future of U.S. science.",
-   "places": [
-    "US"
-   ],
-   "also": []
-  },
-  {
-   "id": "nc207414314",
-   "topic": "Business",
-   "summary": "U.S. stock futures opened lower after President Trump said he would allow the chip export restrictions to become law, while oil slipped.",
-   "places": [],
-   "also": []
+   "id": "nf904532cbb",
+   "topic": "Climate",
+   "summary": "Record snow and rain in the Himalayan region has raised the threat of avalanches and landslides, with at least 12 deaths in 48 hours. Experts link the heavier precipitation to El Niño.",
+   "places": []
   }
  ],
  "research": [
