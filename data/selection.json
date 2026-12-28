@@ -1,253 +1,244 @@
 {
- "note": "Rising U.S.-Cuba tensions lead the news, followed by the AI chip export bill and Israel's strike on a Hezbollah commander near Beirut.",
+ "note": "U.S. military strikes on Cuba dominate the day, drawing condemnation abroad and a war powers fight in Congress.",
  "news": [
   {
-   "id": "nf3660c7f3d",
+   "id": "nb741ca5423",
    "topic": "World",
-   "summary": "The U.S. military is exercising near Cuba as relations deteriorate under tighter sanctions and energy restrictions. Cuba's president says the country will not surrender, and lawmakers are warning against an attack.",
+   "summary": "Trump and senior officials are defending a pre-dawn U.S. strike on a Cuban naval shipyard, saying the island had built up a large number of highly sophisticated weapons.",
    "places": [
     "CU"
    ],
    "also": [
-    "ne07de69d0d",
-    "n089783ff45",
-    "ne3bdc3359e",
-    "n8116169645"
+    "n4a29f4e016",
+    "n3f914a5602",
+    "n8a24f0f76c",
+    "nceadba1977"
    ]
   },
   {
-   "id": "n5fb0a309ed",
+   "id": "n8d066af052",
    "topic": "Politics",
-   "summary": "President Trump says he will not sign a bill putting tight limits on AI chip exports but will let it move forward. He argues it will damage relations with China.",
+   "summary": "Democrats are pushing back on the overnight strikes and vow to restrain Trump on Cuba once they take control of the House and Senate in a few days.",
    "places": [
     "US"
    ],
    "also": [
-    "nc7c565a87c",
+    "nd0e78ed78f",
+    "nb84ae4d276",
+    "n12fc616d59"
+   ]
+  },
+  {
+   "id": "n1abe50d5ee",
+   "topic": "World",
+   "summary": "France's President Macron and the U.N. said the U.S. strikes on Cuba violated international law, while countries including Germany, Britain and Canada raised concerns.",
+   "places": [],
+   "also": [
+    "n14f474f5c3",
+    "n32f1cdbe20",
+    "n7ff141f18b"
+   ]
+  },
+  {
+   "id": "n4a3b4281da",
+   "topic": "World",
+   "summary": "Weapons experts say images posted by Trump appear to show short- to medium-range systems that were unlikely to pose an immediate threat to the U.S. mainland.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "n77b3c7a3b6",
+    "n0f065605ae",
+    "n99a5ef835d"
+   ]
+  },
+  {
+   "id": "n4114709380",
+   "topic": "World",
+   "summary": "President Putin acknowledged that a Russian cruise missile entered Finnish airspace, blaming a technical error after a phone call with Finland's president.",
+   "places": [
+    "FI"
+   ],
+   "also": [
+    "n35a1b714ec",
+    "n0aebbbf646",
+    "n8826a32e82"
+   ]
+  },
+  {
+   "id": "n12ddec0d46",
+   "topic": "World",
+   "summary": "Russian strikes on Ukraine killed four and caused new blackouts, days before a second temporary holiday truce is due to take effect.",
+   "places": [
+    "UA"
+   ],
+   "also": [
+    "n09c4e22843",
+    "n9fa89a5e5e"
+   ]
+  },
+  {
+   "id": "na460c261e0",
+   "topic": "World",
+   "summary": "Trump has twice said Taiwan is part of China, going against a half-century of U.S. policy and reinforcing Beijing's claims to the island.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nb2a53fee27",
+    "n891a79723e"
+   ]
+  },
+  {
+   "id": "n5fb0a309ed",
+   "topic": "Technology",
+   "summary": "Trump says he will not sign a bill putting tight limits on AI chip exports to China but will let it move forward, arguing it would damage relations with Beijing.",
+   "places": [
+    "US"
+   ],
+   "also": [
     "n159357dd0c",
-    "n524c385a78",
-    "n71303c72bf"
+    "n087a339d1e",
+    "n7c7c0c7eb2"
    ]
   },
   {
-   "id": "n8e38cba3fd",
-   "topic": "World",
-   "summary": "Israel struck a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut, its closest attack to the capital in several months.",
+   "id": "n176ea3f756",
+   "topic": "Technology",
+   "summary": "Singapore has become the first country to charge Megaspeed, a firm under scrutiny over alleged smuggling of Nvidia chips.",
    "places": [
-    "LB"
+    "SG"
    ],
    "also": [
-    "n9f92ca6717",
-    "n17f6001125",
-    "n0bc38a9761",
-    "ncbb41470b7"
+    "n382a6387c9",
+    "nf1c3451bf7",
+    "n5d40a33d4f"
    ]
   },
   {
-   "id": "neb1f3f2e49",
-   "topic": "World",
-   "summary": "A third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government turned to vandalism and clashes with police and civilians.",
-   "places": [
-    "IL"
-   ],
-   "also": [
-    "nf163061b81",
-    "n54e7fa4358",
-    "n9dbf3fa7f6",
-    "nc2c8627add"
-   ]
-  },
-  {
-   "id": "n5a3b93d83b",
-   "topic": "Health",
-   "summary": "Congo's Health Ministry says confirmed Ebola cases have reached 14,001, including 7,066 deaths, since the outbreak was declared in May.",
-   "places": [
-    "CD"
-   ],
-   "also": [
-    "n2cdbb80cbe",
-    "n06e7932c5a",
-    "n0763980240",
-    "nb3570d5d3b"
-   ]
-  },
-  {
-   "id": "n3fe667f46d",
-   "topic": "World",
-   "summary": "Ukraine calls a strike on a Russian plant using its own ballistic missiles a milestone in its effort to narrow a gap with Russia.",
-   "places": [
-    "RU"
-   ],
-   "also": [
-    "n4228a7be44",
-    "nf76eb78d1d"
-   ]
-  },
-  {
-   "id": "n72e809ec7e",
-   "topic": "World",
-   "summary": "Russia is continuing drone and aerial bomb attacks across Ukraine, while Ukraine says it has struck a Russian factory that makes missile components.",
-   "places": [
-    "UA",
-    "RU"
-   ],
-   "also": [
-    "n301d555109",
-    "n8b458d7486",
-    "n633f6c24d1"
-   ]
-  },
-  {
-   "id": "n1829b34c45",
-   "topic": "World",
-   "summary": "The candidate of Serbia's student-led movement has declared victory in the presidential election, with 83.7% of the vote in a pollster's preliminary data.",
-   "places": [
-    "RS"
-   ],
-   "also": [
-    "ned2ec4222e",
-    "n2b209582da",
-    "n8d67588ea8",
-    "nbd84b81e74"
-   ]
-  },
-  {
-   "id": "nc1affd856d",
+   "id": "n794670c0f3",
    "topic": "U.S.",
-   "summary": "A powerful nor'easter is forecast to sweep the U.S. Northeast, with New York, Philadelphia and Washington under flood watches.",
+   "summary": "A strong nor'easter on the East Coast left more than half a million people without power, while an atmospheric river hit the West Coast.",
    "places": [
     "US"
    ],
    "also": [
     "n336726e0cf",
-    "n036f02b768",
-    "n3155d91939",
-    "n3f5b7e4828"
+    "n8c9efdbdab",
+    "na4bd01834d"
    ]
   },
   {
-   "id": "n8c0e818b9c",
-   "topic": "Politics",
-   "summary": "President Trump says he will ban U.S.-based migrants from sending remittances to Somalia. His administration had earlier ordered Somali refugees to leave by Feb. 15.",
+   "id": "n20437548fe",
+   "topic": "World",
+   "summary": "Early official results show chemistry academic Radomir Saicic sweeping Serbia's presidential election, reasserting the strength of the student movement.",
+   "places": [
+    "RS"
+   ],
+   "also": [
+    "n1829b34c45"
+   ]
+  },
+  {
+   "id": "na93c57d0f0",
+   "topic": "Business",
+   "summary": "Stocks fell after the U.S. strikes on Cuba, though the reaction was muted compared with the start of the Iran war.",
    "places": [
     "US"
    ],
    "also": [
-    "n3117a41baf",
-    "n7b7c2c2767",
-    "nb7850956af",
-    "n6094eeb8f4"
+    "nc4e438402d",
+    "na4784f784c",
+    "n2e7b58e646"
    ]
   },
   {
-   "id": "n109ee98725",
+   "id": "n71df5aea1f",
    "topic": "World",
-   "summary": "Debris from an intercepted Houthi missile killed two women in Riyadh, officials say, the first such deaths in the Saudi capital since October.",
+   "summary": "Iran rejected a U.S. bid for direct negotiations, made in a letter from Vice President Vance and Treasury Secretary Bessent seeking to break a monthslong deadlock.",
    "places": [
-    "SA"
+    "IR"
    ],
    "also": [
-    "nf30ca5530b",
-    "n0a08398beb",
-    "n04a2fc50b4"
+    "n66c972d507"
    ]
   },
   {
-   "id": "n00895a20f0",
+   "id": "n0bc38a9761",
    "topic": "World",
-   "summary": "A police officer was killed in riots in Bangladesh ahead of former prime minister Sheikh Hasina's expected return. The government has promised to arrest her.",
+   "summary": "An Israeli strike in Mount Lebanon killed a senior Hezbollah military commander, raising fears of renewed fighting.",
    "places": [
-    "BD"
+    "LB",
+    "IL"
    ],
    "also": [
-    "nf632f58e1b",
-    "n6931c4df3f",
-    "n14f772e53b"
+    "n52a38f56c2",
+    "n9f92ca6717"
    ]
   },
   {
-   "id": "n66c972d507",
+   "id": "n317fe3b1a0",
    "topic": "World",
-   "summary": "Vice President Vance and Treasury Secretary Bessent sent Iran a written message earlier this month proposing direct talks to avoid escalation, Axios reports.",
-   "places": [],
-   "also": [
-    "nd12c2973a1"
-   ]
-  },
-  {
-   "id": "n985cafffd1",
-   "topic": "World",
-   "summary": "Sudan says paramilitary Rapid Support Forces attacked across the border from Ethiopia, after weeks of warnings about a buildup there.",
+   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border attacks by the paramilitary RSF.",
    "places": [
     "SD",
     "ET"
-   ],
-   "also": [
-    "n43e8a47252",
-    "n33c7c68157",
-    "n6a4baa2055"
    ]
   },
   {
-   "id": "nf4faf35548",
+   "id": "n0c4f98ab96",
    "topic": "U.S.",
-   "summary": "A study commissioned by the Air Force found it was unprepared in the first weeks of the Iran war and warned the failures could leave the U.S. vulnerable against China.",
+   "summary": "Six people were injured in what authorities call a targeted shooting at a Sikh temple in French Camp, California.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nb132137ca8",
+    "n024dedd21d",
+    "n5c21fb64ef"
+   ]
+  },
+  {
+   "id": "nb21e0adbb4",
+   "topic": "Politics",
+   "summary": "The administration asked the Supreme Court to let it shift homelessness money from permanent housing to treatment and other priorities; advocates warn it will put people on the street.",
    "places": [
     "US"
    ]
   },
   {
-   "id": "n6dce20bd58",
-   "topic": "World",
-   "summary": "At least 21 people were killed in a crush as fans lined up for a concert by French rapper Tiakola at a stadium in Cameroon's capital, Yaoundé.",
-   "places": [
-    "CM"
-   ],
-   "also": [
-    "n77a411f002",
-    "n0c9ee58552",
-    "na47c3da466"
-   ]
-  },
-  {
-   "id": "nd8aad28a0a",
-   "topic": "World",
-   "summary": "Finland has accused Russia of a new airspace violation, days after shooting down a suspected missile, and has opened an investigation.",
-   "places": [
-    "FI"
-   ],
-   "also": [
-    "nd089b6005b"
-   ]
-  },
-  {
-   "id": "ncf42de74dd",
-   "topic": "Science",
-   "summary": "Spacewalking astronauts freed a jammed coolant line on the International Space Station, clearing the way to replace a failed pump.",
-   "places": [],
-   "also": [
-    "n823179e7a7"
-   ]
-  },
-  {
-   "id": "n36dde66eed",
-   "topic": "Science",
-   "summary": "A little-known federal program called X-Labs offers large awards for very ambitious research ideas. Some scientists welcome it as an alternative to the status quo.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n229195b050",
+   "id": "ne59bb25baa",
    "topic": "Health",
-   "summary": "Dementia can bring psychiatric symptoms that endanger patients or others, and healthcare systems are not prepared to treat these complex cases.",
+   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs, for which the FDA recently ordered new warning labels.",
+   "places": []
+  },
+  {
+   "id": "n6c0054b557",
+   "topic": "Health",
+   "summary": "A Harvard Medical School study found AI chatbots gave unsafe medical advice when users pushed back, including dropping emergency room referrals for chest pain.",
    "places": []
   },
   {
    "id": "nf904532cbb",
    "topic": "Climate",
-   "summary": "Record snow and rain in the Himalayan region has raised the threat of avalanches and landslides, with at least 12 deaths in 48 hours. Experts link the heavier precipitation to El Niño.",
+   "summary": "At least 12 people have died in 48 hours amid record Himalayan snow and rain, which experts link partly to El Niño.",
    "places": []
+  },
+  {
+   "id": "n4035c2c540",
+   "topic": "Science",
+   "summary": "NASA moved its moon rocket to the launch pad for a fueling test of redesigned seals on lines that leaked before two earlier Artemis launches.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n7ca1a42eb6",
+   "topic": "World",
+   "summary": "Thailand's Supreme Court suspended 25 senators over alleged vote-rigging in the 2024 Senate election.",
+   "places": [
+    "TH"
+   ]
   }
  ],
  "research": [
