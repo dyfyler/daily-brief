@@ -1,9 +1,102 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-27T22:03+00:00",
+ "updated": "2026-12-28T12:04+00:00",
  "curated": true,
- "note": "Israel's killing of a senior Hezbollah military commander near Beirut leads today's news.",
+ "note": "Rising U.S.-Cuba tensions, with military exercises near the island and warnings from lawmakers, lead today's news.",
  "news": [
+  {
+   "id": "nf3660c7f3d",
+   "kind": "news",
+   "source": "NPR",
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "published": "2026-12-27T21:12+00:00",
+   "summary": "The U.S. military is holding exercises near Cuba as lawmakers warn President Trump against an attack. Cuban President Miguel Díaz-Canel insists his country will not surrender.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/"
+    },
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+    }
+   ],
+   "places": [
+    "CU"
+   ]
+  },
+  {
+   "id": "n5a3b93d83b",
+   "kind": "news",
+   "source": "NPR",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "published": "2026-12-27T19:07+00:00",
+   "summary": "Congo's Health Ministry says 14,001 Ebola cases, including 7,066 deaths, have been recorded since the outbreak was declared in May.",
+   "topic": "Health",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5"
+    }
+   ],
+   "places": [
+    "CD"
+   ]
+  },
+  {
+   "id": "n5fb0a309ed",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T22:57+00:00",
+   "summary": "President Trump says he will not sign a bill placing tight limits on AI chip exports but will let it become law, saying it will damage relations with China.",
+   "topic": "Technology",
+   "also": [
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
   {
    "id": "n8e38cba3fd",
    "kind": "news",
@@ -11,28 +104,83 @@ window.SITE_DATA = {
    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
    "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
    "published": "2026-12-27T14:56+00:00",
-   "summary": "Israel struck a senior member of Hezbollah's military wing near Beirut on Saturday, its closest attack to the Lebanese capital in several months.",
+   "summary": "Israel's military struck a senior member of Hezbollah's military wing near Beirut on Saturday.",
    "topic": "World",
    "also": [
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
-    },
     {
      "source": "Washington Post",
      "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
     },
     {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
     }
    ],
    "places": [
-    "LB"
+    "LB",
+    "IL"
+   ]
+  },
+  {
+   "id": "neb1f3f2e49",
+   "kind": "news",
+   "source": "Washington Post",
+   "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+   "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+   "published": "2026-12-27T19:00+00:00",
+   "summary": "Israeli Prime Minister Gadi Eisenkot promised a firm response after a third consecutive Saturday of anti-government protests turned to vandalism and clashes with police.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+    },
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured"
+    }
+   ],
+   "places": [
+    "IL"
+   ]
+  },
+  {
+   "id": "n3fe667f46d",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "published": "2026-12-27T18:07+00:00",
+   "summary": "Ukraine calls an attack on a Russian plant using its own ballistic missiles a milestone, as it works to narrow a gap with Russia.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5"
+    }
+   ],
+   "places": [
+    "RU"
    ]
   },
   {
@@ -42,7 +190,7 @@ window.SITE_DATA = {
    "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
    "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
    "published": "2026-12-27T16:42+00:00",
-   "summary": "Russian attacks killed 12 people in Ukraine while European nations reported drone crashes and incursions. Both sides have leaned more on long-range strikes as the front line has stagnated.",
+   "summary": "Russian attacks killed 12 people in Ukraine, while European nations reported drone crashes and incursions.",
    "topic": "World",
    "also": [
     {
@@ -55,11 +203,7 @@ window.SITE_DATA = {
     },
     {
      "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
     }
    ],
    "places": [
@@ -67,88 +211,30 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nd0ed668f2c",
+   "id": "n1829b34c45",
    "kind": "news",
-   "source": "CBS News",
-   "title": "U.S. lawmakers warn Trump against military action in Cuba",
-   "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-   "published": "2026-12-27T16:17+00:00",
-   "summary": "Lawmakers from both parties are cautioning the Trump administration against a potential military operation targeting Cuba, arguing it could be unconstitutional without congressional approval.",
-   "topic": "U.S.",
+   "source": "BBC",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T21:08+00:00",
+   "summary": "The candidate of Serbia's student-led movement, Radomir Saičić, has declared victory in the presidential election with 83.7% in preliminary data from a pollster.",
+   "topic": "World",
    "also": [
     {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/"
-    },
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
     },
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "places": [
-    "CU"
-   ]
-  },
-  {
-   "id": "nc82bc45e4c",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
-   "url": "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
-   "published": "2026-12-27T09:00+00:00",
-   "summary": "Benjamin Netanyahu has pledged to topple Israel's new government under Gadi Eisenkot, stoking protests. Critics say the former prime minister risks pushing the country toward civil war.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-    }
-   ],
-   "places": [
-    "IL"
-   ]
-  },
-  {
-   "id": "n8d67588ea8",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
-   "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
-   "published": "2026-12-27T16:10+00:00",
-   "summary": "Serbians are voting for president, with chemistry academic Radomir Saicic of the Students List seen as the front-runner.",
-   "topic": "World",
-   "also": [
     {
      "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power"
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5"
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
     }
    ],
    "places": [
@@ -156,18 +242,107 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n0a08398beb",
+   "id": "n336726e0cf",
    "kind": "news",
-   "source": "Bloomberg",
-   "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
-   "published": "2026-12-27T07:09+00:00",
-   "summary": "A Houthi attack on Riyadh on Saturday killed two women and injured two dozen other people, as strikes between the group and Saudi Arabia continue.",
-   "topic": "World",
+   "source": "New York Times",
+   "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+   "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "published": "2026-12-27T21:57+00:00",
+   "summary": "A powerful storm is set to hit the Northeast with rain, high winds and flooding, and mountain areas could get a foot of snow or more.",
+   "topic": "Climate",
    "also": [
     {
      "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n8c0e818b9c",
+   "kind": "news",
+   "source": "Washington Post",
+   "title": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-says-he-will-ban-remittances-somalia-us-based-migrants/",
+   "published": "2026-12-27T22:18+00:00",
+   "summary": "President Trump says he will ban U.S.-based migrants from sending remittances to Somalia.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nf632f58e1b",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+   "published": "2026-12-27T22:59+00:00",
+   "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest, as ousted leader Sheikh Hasina's party said she will return from exile.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
+    }
+   ],
+   "places": [
+    "BD"
+   ]
+  },
+  {
+   "id": "n109ee98725",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T12:01+00:00",
+   "summary": "Officials say debris from an intercepted Houthi missile killed two women in Riyadh, the first such deaths in the Saudi capital since October.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh"
     },
     {
      "source": "New York Times",
@@ -183,146 +358,70 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n52e86bc31c",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-   "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-   "published": "2026-12-26T16:15+00:00",
-   "summary": "Congo's Ebola outbreak has passed 7,000 deaths. Fighting in the east and attacks on health workers are hampering the response.",
-   "topic": "Health",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
-    }
-   ],
-   "places": [
-    "CD"
-   ]
-  },
-  {
-   "id": "n3ddec67688",
-   "kind": "news",
-   "source": "NBC News",
-   "title": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
-   "url": "https://www.today.com/video/nor-easter-to-bring-heavy-rains-winds-to-millions-of-travelers-275920965807",
-   "published": "2026-12-27T14:24+00:00",
-   "summary": "A nor'easter is expected to hit the East Coast with rain and strong winds, putting millions at risk ahead of a busy holiday travel week before moving out by Tuesday.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
-    },
-    {
-     "source": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUFHUWtkRjUwWHh6Mlc1MXBJdUI2WEduWlJpUWo3MG9NZThDejJJdlcwQmE2Q1hVd3lNajhKNHpZLVVDSnVaQ3M3dU1mSU5uRGdkd3g3QUMwVUNtMmZta3NZMXI1ZmotTlBCLWRlck8ydWh6RkdlNmRNVDFqNExYRnlpSGsxWVg0aDhLVTFyTU55R0hRVTNZVmxjMllIZno5ZEk0LQ?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "nf4faf35548",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-   "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-   "published": "2026-12-27T15:53+00:00",
-   "summary": "A study commissioned by the Air Force found failures in the first weeks of the Iran war and warned they would leave the U.S. vulnerable in a war with China if not fixed.",
-   "topic": "U.S.",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n89d465f948",
+   "id": "n43e8a47252",
    "kind": "news",
    "source": "Al Jazeera",
-   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-   "published": "2026-12-27T15:06+00:00",
-   "summary": "Vessels are coming under attack in the Strait of Hormuz, with sailors killed and oil spills mounting.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "IR"
-   ]
-  },
-  {
-   "id": "nc02386f180",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-   "published": "2026-12-27T13:07+00:00",
-   "summary": "Arrests and threats from the militia Kataib Hezbollah have left Iraq's prime minister balancing between disarmament and conflict.",
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "published": "2026-12-27T19:27+00:00",
+   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory. Ethiopia denies that paramilitary forces attacked from its soil.",
    "topic": "World",
    "also": [
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
     },
     {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5"
-    }
-   ],
-   "places": [
-    "IQ"
-   ]
-  },
-  {
-   "id": "nd8aad28a0a",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T16:48+00:00",
-   "summary": "Finland has accused Russia of a new suspected territorial violation and opened an investigation, days after shooting down a suspected missile.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
-    },
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
-    }
-   ],
-   "places": [
-    "FI"
-   ]
-  },
-  {
-   "id": "n77a411f002",
-   "kind": "news",
-   "source": "BBC",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T15:37+00:00",
-   "summary": "More than 20 people were killed in a crush at a Yaoundé stadium before a concert by the rapper Tiakola, after people pushed at the entrance.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+    }
+   ],
+   "places": [
+    "SD",
+    "ET"
+   ]
+  },
+  {
+   "id": "n66c972d507",
+   "kind": "news",
+   "source": "Axios",
+   "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+   "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+   "published": "2026-12-27T19:37+00:00",
+   "summary": "Vice President Vance and Treasury Secretary Scott Bessent sent Iran a written message earlier this month proposing direct talks to avoid escalation, Axios reports.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
+    }
+   ],
+   "places": [
+    "IR",
+    "US"
+   ]
+  },
+  {
+   "id": "n6dce20bd58",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+   "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+   "published": "2026-12-27T21:06+00:00",
+   "summary": "At least 21 people were killed in a crush as fans lined up for a concert by French rapper Tiakola at a stadium in Yaoundé.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
     },
     {
      "source": "PBS NewsHour",
@@ -334,116 +433,43 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n6b21c09f7a",
+   "id": "ncf42de74dd",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-   "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-   "published": "2026-12-26T17:49+00:00",
-   "summary": "Twenty women were killed in a stampede during a Christmas food distribution in Nigeria, the second such disaster after 19 people died in Calabar on Friday.",
-   "topic": "World",
+   "source": "CBS News",
+   "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+   "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+   "published": "2026-12-27T23:25+00:00",
+   "summary": "Spacewalking astronauts disconnected a jammed coolant line, clearing the way to replace a failed pump on the space station.",
+   "topic": "Science",
    "also": [
     {
      "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+     "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "places": [
-    "NG"
-   ]
-  },
-  {
-   "id": "n73c54e41b6",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-   "published": "2026-12-27T15:23+00:00",
-   "summary": "Severe floods linked to El Niño are forcing families in Paraguay, Brazil and Ecuador to evacuate their towns.",
-   "topic": "Climate",
-   "also": [],
-   "places": [
-    "PY",
-    "BR",
-    "EC"
-   ]
-  },
-  {
-   "id": "n36dde66eed",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-   "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-   "published": "2026-12-27T13:25+00:00",
-   "summary": "A little-known federal program called X-Labs offers large awards for extremely ambitious research ideas and may shape the future of U.S. science. Some scientists welcome the alternative approach.",
-   "topic": "Science",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n44a9b94e17",
-   "kind": "news",
-   "source": "Axios",
-   "title": "Cancer treatments leapt forward in 2026",
-   "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
-   "published": "2026-12-27T14:05+00:00",
-   "summary": "Drugmakers made significant strides in 2026 on new medicines and vaccines for some of the deadliest cancers.",
-   "topic": "Health",
-   "also": [],
    "places": []
   },
   {
-   "id": "n5f7f3b4e85",
+   "id": "n091254447f",
    "kind": "news",
-   "source": "Los Angeles Times",
-   "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
-   "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
-   "published": "2026-12-27T11:00+00:00",
-   "summary": "After a year without federal AI safety rules, California's representatives in Congress are positioned to lead the effort to establish the first ones.",
-   "topic": "Technology",
+   "source": "PBS NewsHour",
+   "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+   "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+   "published": "2026-12-27T21:07+00:00",
+   "summary": "At least six people died when a boat capsized off Ecuador, where heavy rains linked to El Niño have caused floods and landslides.",
+   "topic": "Climate",
    "also": [
     {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5"
     }
    ],
    "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n9f965b9a96",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-   "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-   "published": "2026-12-26T15:50+00:00",
-   "summary": "Under heavy pressure from the Trump administration, Japan agreed to a record increase in what it pays for U.S. troops over the next five years.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "JP"
-   ]
-  },
-  {
-   "id": "n29485d22d1",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "Russia returns jailed beach soccer player to Brazil in exchange for Russian agent",
-   "url": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/",
-   "published": "2026-12-27T16:47+00:00",
-   "summary": "Brazil sent Russian spy Sergey Cherkasov to Moscow in exchange for the return of Letícia Villar Pais, according to a Brazilian official and another source.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "RU",
-    "BR"
+    "EC"
    ]
   },
   {
@@ -453,26 +479,48 @@ window.SITE_DATA = {
    "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
    "published": "2026-12-27T12:00+00:00",
-   "summary": "Dementia can bring psychiatric symptoms that endanger patients or others, and health care systems are not prepared to treat them.",
+   "summary": "Dementia can cause psychiatric symptoms that endanger patients or others, and health care systems are not prepared to treat them.",
    "topic": "Health",
+   "also": [],
+   "places": []
+  },
+  {
+   "id": "n44a9b94e17",
+   "kind": "news",
+   "source": "Axios",
+   "title": "Cancer treatments leapt forward in 2026",
+   "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+   "published": "2026-12-27T14:05+00:00",
+   "summary": "Drugmakers made significant advances in 2026, developing new medicines and vaccines for some of the deadliest cancers.",
+   "topic": "Health",
+   "also": [],
+   "places": []
+  },
+  {
+   "id": "n36dde66eed",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "published": "2026-12-27T13:25+00:00",
+   "summary": "A little-known federal program called X-Labs offers large awards for very ambitious research ideas and may shape the future of U.S. science.",
+   "topic": "Science",
    "also": [],
    "places": [
     "US"
    ]
   },
   {
-   "id": "ne31c5f65ed",
+   "id": "nc207414314",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Why your electric bills have gone up so much in recent years",
-   "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-   "published": "2026-12-26T18:22+00:00",
-   "summary": "Average U.S. residential electricity prices rose 10.9% from 2024 to 2026, according to the Energy Information Administration.",
+   "source": "Bloomberg",
+   "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+   "published": "2026-12-27T22:04+00:00",
+   "summary": "U.S. stock futures opened lower after President Trump said he would allow the chip export restrictions to become law, while oil slipped.",
    "topic": "Business",
    "also": [],
-   "places": [
-    "US"
-   ]
+   "places": []
   }
  ],
  "research": [
@@ -1419,6 +1467,22 @@ window.SITE_DATA = {
     "Michael Oelze"
    ],
    "summary": "A pulse sequence using complementary apertures was proposed to estimate tissue nonlinearity without knowing the pressure scaling factor. In simulations, bias stayed below 1.3%."
+  },
+  {
+   "id": "r73fe8aee4f",
+   "kind": "research",
+   "title": "Pilot study of noninvasive canine lipoma ablation by histotripsy focused ultrasound therapy",
+   "url": "https://doi.org/10.48321/d1b81ef386",
+   "published": "2026-09-12",
+   "venue": "California Digital Library",
+   "type": "other",
+   "authors": [
+    "Adam D. Maxwell"
+   ],
+   "followed_authors": [
+    "Adam Maxwell"
+   ],
+   "summary": "This pilot trial project will treat canine lipomas, which are benign skin tumors, with noninvasive histotripsy focused ultrasound. It will study whether the treatment is feasible."
   },
   {
    "id": "r3522dcf51a",
