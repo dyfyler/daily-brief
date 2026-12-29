@@ -1,137 +1,169 @@
 {
- "note": "U.S. military strikes on Cuba dominate the day, drawing condemnation abroad and a war powers fight in Congress.",
+ "note": "U.S. airstrikes on Cuba lead the day, with Cuba warning it will respond to further attacks and Congress disputing the president's war powers.",
  "news": [
   {
-   "id": "nb741ca5423",
+   "id": "na68c06ec78",
    "topic": "World",
-   "summary": "Trump and senior officials are defending a pre-dawn U.S. strike on a Cuban naval shipyard, saying the island had built up a large number of highly sophisticated weapons.",
+   "summary": "President Trump ordered airstrikes on military facilities in Cuba, saying they removed a direct threat to U.S. national security. Critics are questioning the evidence of a weapons threat.",
    "places": [
     "CU"
    ],
    "also": [
     "n4a29f4e016",
-    "n3f914a5602",
+    "n30b34f6c46",
     "n8a24f0f76c",
-    "nceadba1977"
+    "nec304b4d68"
    ]
   },
   {
-   "id": "n8d066af052",
+   "id": "n7ea1b04663",
+   "topic": "World",
+   "summary": "Cuba's prime minister said the country will respond forcefully to any further U.S. strikes.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "na4c70d135b",
+    "n224d4cf8e9",
+    "n80ba422caf"
+   ]
+  },
+  {
+   "id": "n14f474f5c3",
+   "topic": "World",
+   "summary": "International condemnation of the U.S. strike on Cuba came quickly, including from France, Mexico and Brazil.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "n96855d94f1",
+    "na53a8f53d8",
+    "n7ff141f18b"
+   ]
+  },
+  {
+   "id": "nfad602cd7a",
    "topic": "Politics",
-   "summary": "Democrats are pushing back on the overnight strikes and vow to restrain Trump on Cuba once they take control of the House and Senate in a few days.",
+   "summary": "The strikes are deepening a fight in Congress over the president's war powers, with some Republicans also critical.",
    "places": [
     "US"
    ],
    "also": [
     "nd0e78ed78f",
-    "nb84ae4d276",
-    "n12fc616d59"
-   ]
-  },
-  {
-   "id": "n1abe50d5ee",
-   "topic": "World",
-   "summary": "France's President Macron and the U.N. said the U.S. strikes on Cuba violated international law, while countries including Germany, Britain and Canada raised concerns.",
-   "places": [],
-   "also": [
-    "n14f474f5c3",
-    "n32f1cdbe20",
-    "n7ff141f18b"
+    "n6cff2201df",
+    "n8d066af052",
+    "nb84ae4d276"
    ]
   },
   {
    "id": "n4a3b4281da",
    "topic": "World",
-   "summary": "Weapons experts say images posted by Trump appear to show short- to medium-range systems that were unlikely to pose an immediate threat to the U.S. mainland.",
+   "summary": "Weapons experts say images posted by President Trump appear to show short- to medium-range systems that were unlikely to pose an immediate security risk.",
    "places": [
     "CU"
    ],
    "also": [
-    "n77b3c7a3b6",
-    "n0f065605ae",
-    "n99a5ef835d"
-   ]
-  },
-  {
-   "id": "n4114709380",
-   "topic": "World",
-   "summary": "President Putin acknowledged that a Russian cruise missile entered Finnish airspace, blaming a technical error after a phone call with Finland's president.",
-   "places": [
-    "FI"
-   ],
-   "also": [
-    "n35a1b714ec",
-    "n0aebbbf646",
-    "n8826a32e82"
-   ]
-  },
-  {
-   "id": "n12ddec0d46",
-   "topic": "World",
-   "summary": "Russian strikes on Ukraine killed four and caused new blackouts, days before a second temporary holiday truce is due to take effect.",
-   "places": [
-    "UA"
-   ],
-   "also": [
-    "n09c4e22843",
-    "n9fa89a5e5e"
-   ]
-  },
-  {
-   "id": "na460c261e0",
-   "topic": "World",
-   "summary": "Trump has twice said Taiwan is part of China, going against a half-century of U.S. policy and reinforcing Beijing's claims to the island.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "nb2a53fee27",
-    "n891a79723e"
+    "n7817a30430",
+    "n99a5ef835d",
+    "ncefbaeecda"
    ]
   },
   {
    "id": "n5fb0a309ed",
    "topic": "Technology",
-   "summary": "Trump says he will not sign a bill putting tight limits on AI chip exports to China but will let it move forward, arguing it would damage relations with Beijing.",
+   "summary": "Trump said he will not sign a bill placing tight limits on AI chip exports, citing harm to relations with China, but will let it move forward.",
    "places": [
     "US"
    ],
    "also": [
-    "n159357dd0c",
-    "n087a339d1e",
-    "n7c7c0c7eb2"
+    "n71303c72bf",
+    "n7c7c0c7eb2",
+    "n08c62de9eb",
+    "n02e9d6c904"
    ]
   },
   {
-   "id": "n176ea3f756",
-   "topic": "Technology",
-   "summary": "Singapore has become the first country to charge Megaspeed, a firm under scrutiny over alleged smuggling of Nvidia chips.",
+   "id": "n9259aeb522",
+   "topic": "World",
+   "summary": "Taiwan rejected President Trump's claim that the island is part of China, a remark he made while warning about the chip export bill.",
    "places": [
-    "SG"
+    "TW"
    ],
    "also": [
-    "n382a6387c9",
-    "nf1c3451bf7",
-    "n5d40a33d4f"
+    "nb2a53fee27",
+    "na460c261e0",
+    "n891a79723e"
    ]
   },
   {
-   "id": "n794670c0f3",
+   "id": "nd2a72d665c",
    "topic": "U.S.",
-   "summary": "A strong nor'easter on the East Coast left more than half a million people without power, while an atmospheric river hit the West Coast.",
+   "summary": "A powerful nor'easter put millions under flood alerts from Virginia to Maine and disrupted holiday travel.",
    "places": [
     "US"
    ],
    "also": [
     "n336726e0cf",
-    "n8c9efdbdab",
-    "na4bd01834d"
+    "n67cf665507",
+    "na4bd01834d",
+    "ne9a0611896"
+   ]
+  },
+  {
+   "id": "n12ddec0d46",
+   "topic": "World",
+   "summary": "Russian strikes on Ukraine killed four people and caused new blackouts, days before a second temporary holiday truce is due to start.",
+   "places": [
+    "UA"
+   ]
+  },
+  {
+   "id": "n4114709380",
+   "topic": "World",
+   "summary": "Putin acknowledged that a Russian cruise missile entered Finnish airspace and blamed a technical error after speaking with Finland's president.",
+   "places": [
+    "FI"
+   ],
+   "also": [
+    "nd0d7dd1486",
+    "ndc7605f59d"
+   ]
+  },
+  {
+   "id": "n71df5aea1f",
+   "topic": "World",
+   "summary": "Iran rejected a U.S. attempt to open direct talks aimed at breaking a monthslong deadlock over the war.",
+   "places": [
+    "IR"
+   ],
+   "also": [
+    "n429fa7e5b9"
+   ]
+  },
+  {
+   "id": "nf24e82a4ed",
+   "topic": "World",
+   "summary": "Gaza's Health Ministry says the Palestinian death toll from the Israel-Hamas war has reached 75,000.",
+   "places": [
+    "PS"
+   ],
+   "also": [
+    "nf887103539"
+   ]
+  },
+  {
+   "id": "ne59c5846d1",
+   "topic": "World",
+   "summary": "Thousands are fleeing fighting on Sudan's border as tensions with Ethiopia rise. The UN chief warned of devastating consequences if hostilities do not end.",
+   "places": [
+    "SD",
+    "ET"
    ]
   },
   {
    "id": "n20437548fe",
    "topic": "World",
-   "summary": "Early official results show chemistry academic Radomir Saicic sweeping Serbia's presidential election, reasserting the strength of the student movement.",
+   "summary": "Early official results confirm that chemistry academic Radomir Saicic won Serbia's presidential election by a wide margin.",
    "places": [
     "RS"
    ],
@@ -140,105 +172,71 @@
    ]
   },
   {
-   "id": "na93c57d0f0",
+   "id": "n249392dfe4",
+   "topic": "World",
+   "summary": "At least two people are dead and several missing after a building collapsed in Leverkusen, western Germany.",
+   "places": [
+    "DE"
+   ]
+  },
+  {
+   "id": "n5d40a33d4f",
    "topic": "Business",
-   "summary": "Stocks fell after the U.S. strikes on Cuba, though the reaction was muted compared with the start of the Iran war.",
+   "summary": "Singapore charged Megaspeed, alleging it conspired to illegally transfer nearly $162 million worth of servers containing Nvidia AI chips.",
    "places": [
-    "US"
+    "SG"
    ],
    "also": [
-    "nc4e438402d",
-    "na4784f784c",
-    "n2e7b58e646"
+    "n176ea3f756",
+    "n382a6387c9",
+    "nf1c3451bf7"
    ]
   },
   {
-   "id": "n71df5aea1f",
-   "topic": "World",
-   "summary": "Iran rejected a U.S. bid for direct negotiations, made in a letter from Vice President Vance and Treasury Secretary Bessent seeking to break a monthslong deadlock.",
+   "id": "n52e5775be2",
+   "topic": "Climate",
+   "summary": "Heat and strong winds have raised the bushfire risk to catastrophic levels in parts of southern Australia, with total fire bans in Victoria and South Australia.",
    "places": [
-    "IR"
-   ],
-   "also": [
-    "n66c972d507"
-   ]
-  },
-  {
-   "id": "n0bc38a9761",
-   "topic": "World",
-   "summary": "An Israeli strike in Mount Lebanon killed a senior Hezbollah military commander, raising fears of renewed fighting.",
-   "places": [
-    "LB",
-    "IL"
-   ],
-   "also": [
-    "n52a38f56c2",
-    "n9f92ca6717"
-   ]
-  },
-  {
-   "id": "n317fe3b1a0",
-   "topic": "World",
-   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border attacks by the paramilitary RSF.",
-   "places": [
-    "SD",
-    "ET"
-   ]
-  },
-  {
-   "id": "n0c4f98ab96",
-   "topic": "U.S.",
-   "summary": "Six people were injured in what authorities call a targeted shooting at a Sikh temple in French Camp, California.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "nb132137ca8",
-    "n024dedd21d",
-    "n5c21fb64ef"
-   ]
-  },
-  {
-   "id": "nb21e0adbb4",
-   "topic": "Politics",
-   "summary": "The administration asked the Supreme Court to let it shift homelessness money from permanent housing to treatment and other priorities; advocates warn it will put people on the street.",
-   "places": [
-    "US"
+    "AU"
    ]
   },
   {
    "id": "ne59bb25baa",
    "topic": "Health",
-   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs, for which the FDA recently ordered new warning labels.",
+   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs. The FDA recently ordered warning labels about the potential risk.",
    "places": []
   },
   {
-   "id": "n6c0054b557",
+   "id": "n6620453c2c",
    "topic": "Health",
-   "summary": "A Harvard Medical School study found AI chatbots gave unsafe medical advice when users pushed back, including dropping emergency room referrals for chest pain.",
-   "places": []
+   "summary": "The NHS warns that the festive period appears to raise the risk of heart attacks and is urging people to watch for symptoms.",
+   "places": [
+    "GB"
+   ]
   },
   {
-   "id": "nf904532cbb",
-   "topic": "Climate",
-   "summary": "At least 12 people have died in 48 hours amid record Himalayan snow and rain, which experts link partly to El Niño.",
-   "places": []
-  },
-  {
-   "id": "n4035c2c540",
-   "topic": "Science",
-   "summary": "NASA moved its moon rocket to the launch pad for a fueling test of redesigned seals on lines that leaked before two earlier Artemis launches.",
+   "id": "nb21e0adbb4",
+   "topic": "U.S.",
+   "summary": "The Trump administration asked the Supreme Court to let it shift homelessness funding away from permanent housing toward treatment and other priorities.",
    "places": [
     "US"
    ]
   },
   {
-   "id": "n7ca1a42eb6",
-   "topic": "World",
-   "summary": "Thailand's Supreme Court suspended 25 senators over alleged vote-rigging in the 2024 Senate election.",
-   "places": [
-    "TH"
+   "id": "n71c09a7bdd",
+   "topic": "Business",
+   "summary": "Stocks rose in Japan, South Korea, Taiwan and Hong Kong as investors shrugged off the U.S. strikes on Cuba.",
+   "places": [],
+   "also": [
+    "n0d60d18baa",
+    "n2e7b58e646"
    ]
+  },
+  {
+   "id": "n933b316663",
+   "topic": "Science",
+   "summary": "Two astronauts spent more than six hours outside the International Space Station replacing a critical cooling pump.",
+   "places": []
   }
  ],
  "research": [

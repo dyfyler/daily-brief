@@ -1,17 +1,17 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-28T22:04+00:00",
+ "updated": "2026-12-29T12:03+00:00",
  "curated": true,
- "note": "U.S. military strikes on Cuba dominate the day, drawing condemnation abroad and a war powers fight in Congress.",
+ "note": "U.S. airstrikes on Cuba lead the day, with Cuba warning it will respond to further attacks and Congress disputing the president's war powers.",
  "news": [
   {
-   "id": "nb741ca5423",
+   "id": "na68c06ec78",
    "kind": "news",
    "source": "PBS NewsHour",
-   "title": "What we know about the U.S. military strike on Cuba",
-   "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-   "published": "2026-12-28T18:36+00:00",
-   "summary": "Trump and senior officials are defending a pre-dawn U.S. strike on a Cuban naval shipyard, saying the island had built up a large number of highly sophisticated weapons.",
+   "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+   "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+   "published": "2026-12-28T23:55+00:00",
+   "summary": "President Trump ordered airstrikes on military facilities in Cuba, saying they removed a direct threat to U.S. national security. Critics are questioning the evidence of a weapons threat.",
    "topic": "World",
    "also": [
     {
@@ -19,8 +19,8 @@ window.SITE_DATA = {
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5"
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
     },
     {
      "source": "New York Times",
@@ -28,7 +28,7 @@ window.SITE_DATA = {
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
     }
    ],
    "places": [
@@ -36,13 +36,67 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n8d066af052",
+   "id": "n7ea1b04663",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
-   "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
-   "published": "2026-12-28T19:47+00:00",
-   "summary": "Democrats are pushing back on the overnight strikes and vow to restrain Trump on Cuba once they take control of the House and Senate in a few days.",
+   "source": "CBS News",
+   "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+   "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+   "published": "2026-12-29T00:25+00:00",
+   "summary": "Cuba's prime minister said the country will respond forcefully to any further U.S. strikes.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuban-president-denies-us-talks-warns-of-being-dragged-into-war"
+    }
+   ],
+   "places": [
+    "CU"
+   ]
+  },
+  {
+   "id": "n14f474f5c3",
+   "kind": "news",
+   "source": "NPR",
+   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+   "published": "2026-12-28T15:00+00:00",
+   "summary": "International condemnation of the U.S. strike on Cuba came quickly, including from France, Mexico and Brazil.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-leaders-join-condemnation-of-us-strikes-on-cuba-video"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
+    }
+   ],
+   "places": [
+    "CU"
+   ]
+  },
+  {
+   "id": "nfad602cd7a",
+   "kind": "news",
+   "source": "Los Angeles Times",
+   "title": "Cuba attack deepens congressional clash over Trump's war powers",
+   "url": "https://www.latimes.com/politics/story/2026-12-28/trumps-military-action-cuba-congress",
+   "published": "2026-12-28T22:48+00:00",
+   "summary": "The strikes are deepening a fight in Congress over the president's war powers, with some Republicans also critical.",
    "topic": "Politics",
    "also": [
     {
@@ -50,42 +104,21 @@ window.SITE_DATA = {
      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+     "source": "ABC News",
+     "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370"
     },
     {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
     }
    ],
    "places": [
     "US"
    ]
-  },
-  {
-   "id": "n1abe50d5ee",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Macron and UN say US strikes on Cuba violated international law",
-   "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T19:39+00:00",
-   "summary": "France's President Macron and the U.N. said the U.S. strikes on Cuba violated international law, while countries including Germany, Britain and Canada raised concerns.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
-    }
-   ],
-   "places": []
   },
   {
    "id": "n4a3b4281da",
@@ -93,98 +126,25 @@ window.SITE_DATA = {
    "source": "New York Times",
    "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "published": "2026-12-28T19:55+00:00",
-   "summary": "Weapons experts say images posted by Trump appear to show short- to medium-range systems that were unlikely to pose an immediate threat to the U.S. mainland.",
+   "published": "2026-12-28T22:30+00:00",
+   "summary": "Weapons experts say images posted by President Trump appear to show short- to medium-range systems that were unlikely to pose an immediate security risk.",
    "topic": "World",
    "also": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "BBC",
      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes"
     }
    ],
    "places": [
     "CU"
-   ]
-  },
-  {
-   "id": "n4114709380",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T20:03+00:00",
-   "summary": "President Putin acknowledged that a Russian cruise missile entered Finnish airspace, blaming a technical error after a phone call with Finland's president.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident"
-    }
-   ],
-   "places": [
-    "FI"
-   ]
-  },
-  {
-   "id": "n12ddec0d46",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
-   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
-   "published": "2026-12-28T18:30+00:00",
-   "summary": "Russian strikes on Ukraine killed four and caused new blackouts, days before a second temporary holiday truce is due to take effect.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-    }
-   ],
-   "places": [
-    "UA"
-   ]
-  },
-  {
-   "id": "na460c261e0",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-   "published": "2026-12-28T19:57+00:00",
-   "summary": "Trump has twice said Taiwan is part of China, going against a half-century of U.S. policy and reinforcing Beijing's claims to the island.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
-    },
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
-    }
-   ],
-   "places": [
-    "US"
    ]
   },
   {
@@ -194,20 +154,24 @@ window.SITE_DATA = {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-28T08:29+00:00",
-   "summary": "Trump says he will not sign a bill putting tight limits on AI chip exports to China but will let it move forward, arguing it would damage relations with Beijing.",
+   "summary": "Trump said he will not sign a bill placing tight limits on AI chip exports, citing harm to relations with China, but will let it move forward.",
    "topic": "Technology",
    "also": [
     {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
     },
     {
      "source": "Bloomberg",
      "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews"
     }
    ],
    "places": [
@@ -215,40 +179,40 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n176ea3f756",
+   "id": "n9259aeb522",
    "kind": "news",
-   "source": "BBC",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T03:37+00:00",
-   "summary": "Singapore has become the first country to charge Megaspeed, a firm under scrutiny over alleged smuggling of Nvidia chips.",
-   "topic": "Technology",
+   "source": "New York Times",
+   "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+   "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+   "published": "2026-12-28T22:09+00:00",
+   "summary": "Taiwan rejected President Trump's claim that the island is part of China, a remark he made while warning about the chip export bill.",
+   "topic": "World",
    "also": [
     {
      "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/"
+     "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
     },
     {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
     }
    ],
    "places": [
-    "SG"
+    "TW"
    ]
   },
   {
-   "id": "n794670c0f3",
+   "id": "nd2a72d665c",
    "kind": "news",
-   "source": "ABC News",
-   "title": "More than half a million people lose power as powerful storms slam East Coast",
-   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-   "published": "2026-12-28T19:27+00:00",
-   "summary": "A strong nor'easter on the East Coast left more than half a million people without power, while an atmospheric river hit the West Coast.",
+   "source": "NBC News",
+   "title": "Millions face flood alerts from Virginia to Maine",
+   "url": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572",
+   "published": "2026-12-29T00:03+00:00",
+   "summary": "A powerful nor'easter put millions under flood alerts from Virginia to Maine and disrupted holiday travel.",
    "topic": "U.S.",
    "also": [
     {
@@ -256,16 +220,110 @@ window.SITE_DATA = {
      "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
     },
     {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts"
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
     },
     {
      "source": "NBC News",
      "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/video/powerful-bomb-cyclone-causes-chaos-east-more-rain/"
     }
    ],
    "places": [
     "US"
+   ]
+  },
+  {
+   "id": "n12ddec0d46",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+   "published": "2026-12-28T18:30+00:00",
+   "summary": "Russian strikes on Ukraine killed four people and caused new blackouts, days before a second temporary holiday truce is due to start.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "UA"
+   ]
+  },
+  {
+   "id": "n4114709380",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T20:03+00:00",
+   "summary": "Putin acknowledged that a Russian cruise missile entered Finnish airspace and blamed a technical error after speaking with Finland's president.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+    }
+   ],
+   "places": [
+    "FI"
+   ]
+  },
+  {
+   "id": "n71df5aea1f",
+   "kind": "news",
+   "source": "Wall Street Journal",
+   "title": "Iran Rejects U.S. Move for Direct Negotiations Over War",
+   "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews",
+   "published": "2026-12-28T17:03+00:00",
+   "summary": "Iran rejected a U.S. attempt to open direct talks aimed at breaking a monthslong deadlock over the war.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29"
+    }
+   ],
+   "places": [
+    "IR"
+   ]
+  },
+  {
+   "id": "nf24e82a4ed",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+   "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+   "published": "2026-12-28T22:04+00:00",
+   "summary": "Gaza's Health Ministry says the Palestinian death toll from the Israel-Hamas war has reached 75,000.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+    }
+   ],
+   "places": [
+    "PS"
+   ]
+  },
+  {
+   "id": "ne59c5846d1",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+   "published": "2026-12-29T02:11+00:00",
+   "summary": "Thousands are fleeing fighting on Sudan's border as tensions with Ethiopia rise. The UN chief warned of devastating consequences if hostilities do not end.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "SD",
+    "ET"
    ]
   },
   {
@@ -275,7 +333,7 @@ window.SITE_DATA = {
    "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
    "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
    "published": "2026-12-28T20:36+00:00",
-   "summary": "Early official results show chemistry academic Radomir Saicic sweeping Serbia's presidential election, reasserting the strength of the student movement.",
+   "summary": "Early official results confirm that chemistry academic Radomir Saicic won Serbia's presidential election by a wide margin.",
    "topic": "World",
    "also": [
     {
@@ -288,129 +346,58 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "na93c57d0f0",
+   "id": "n249392dfe4",
    "kind": "news",
-   "source": "CBS News",
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-   "published": "2026-12-28T19:31+00:00",
-   "summary": "Stocks fell after the U.S. strikes on Cuba, though the reaction was muted compared with the start of the Iran war.",
+   "source": "Al Jazeera",
+   "title": "At least two dead, several missing in western Germany building collapse",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+   "published": "2026-12-29T03:20+00:00",
+   "summary": "At least two people are dead and several missing after a building collapsed in Leverkusen, western Germany.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "DE"
+   ]
+  },
+  {
+   "id": "n5d40a33d4f",
+   "kind": "news",
+   "source": "Wall Street Journal",
+   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+   "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+   "published": "2026-12-28T06:07+00:00",
+   "summary": "Singapore charged Megaspeed, alleging it conspired to illegally transfer nearly $162 million worth of servers containing Nvidia AI chips.",
    "topic": "Business",
    "also": [
     {
-     "source": "ABC News",
-     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
-    },
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n71df5aea1f",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "Iran Rejects U.S. Move for Direct Negotiations Over War",
-   "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews",
-   "published": "2026-12-28T17:03+00:00",
-   "summary": "Iran rejected a U.S. bid for direct negotiations, made in a letter from Vice President Vance and Treasury Secretary Bessent seeking to break a monthslong deadlock.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
-    }
-   ],
-   "places": [
-    "IR"
-   ]
-  },
-  {
-   "id": "n0bc38a9761",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
-   "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
-   "published": "2026-12-27T16:00+00:00",
-   "summary": "An Israeli strike in Mount Lebanon killed a senior Hezbollah military commander, raising fears of renewed fighting.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
-    },
-    {
      "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "places": [
-    "LB",
-    "IL"
-   ]
-  },
-  {
-   "id": "n317fe3b1a0",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-   "published": "2026-12-28T19:57+00:00",
-   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border attacks by the paramilitary RSF.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "SD",
-    "ET"
-   ]
-  },
-  {
-   "id": "n0c4f98ab96",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-   "published": "2026-12-28T20:28+00:00",
-   "summary": "Six people were injured in what authorities call a targeted shooting at a Sikh temple in French Camp, California.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/"
+     "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
     }
    ],
    "places": [
-    "US"
+    "SG"
    ]
   },
   {
-   "id": "nb21e0adbb4",
+   "id": "n52e5775be2",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
-   "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/",
-   "published": "2026-12-28T19:53+00:00",
-   "summary": "The administration asked the Supreme Court to let it shift homelessness money from permanent housing to treatment and other priorities; advocates warn it will put people on the street.",
-   "topic": "Politics",
+   "source": "Al Jazeera",
+   "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+   "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+   "published": "2026-12-29T00:56+00:00",
+   "summary": "Heat and strong winds have raised the bushfire risk to catastrophic levels in parts of southern Australia, with total fire bans in Victoria and South Australia.",
+   "topic": "Climate",
    "also": [],
    "places": [
-    "US"
+    "AU"
    ]
   },
   {
@@ -420,62 +407,71 @@ window.SITE_DATA = {
    "title": "A clue to rare GLP-1-linked vision loss may be visible during an eye exam",
    "url": "https://www.washingtonpost.com/health/2026/12/28/clue-rare-glp-1-linked-vision-loss-may-be-visible-during-an-eye-exam/",
    "published": "2026-12-28T10:00+00:00",
-   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs, for which the FDA recently ordered new warning labels.",
+   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs. The FDA recently ordered warning labels about the potential risk.",
    "topic": "Health",
    "also": [],
    "places": []
   },
   {
-   "id": "n6c0054b557",
-   "kind": "news",
-   "source": "Fox News",
-   "title": "Dangerous medical advice given by digital health tools in Harvard study",
-   "url": "https://www.foxnews.com/health/dangerous-medical-advice-given-digital-health-tools-harvard-study",
-   "published": "2026-12-28T19:05+00:00",
-   "summary": "A Harvard Medical School study found AI chatbots gave unsafe medical advice when users pushed back, including dropping emergency room referrals for chest pain.",
-   "topic": "Health",
-   "also": [],
-   "places": []
-  },
-  {
-   "id": "nf904532cbb",
+   "id": "n6620453c2c",
    "kind": "news",
    "source": "BBC",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T22:37+00:00",
-   "summary": "At least 12 people have died in 48 hours amid record Himalayan snow and rain, which experts link partly to El Niño.",
-   "topic": "Climate",
+   "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T03:21+00:00",
+   "summary": "The NHS warns that the festive period appears to raise the risk of heart attacks and is urging people to watch for symptoms.",
+   "topic": "Health",
    "also": [],
-   "places": []
+   "places": [
+    "GB"
+   ]
   },
   {
-   "id": "n4035c2c540",
+   "id": "nb21e0adbb4",
    "kind": "news",
-   "source": "CBS News",
-   "title": "Moon rocket moved to launch pad for fueling test",
-   "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
-   "published": "2026-12-28T18:43+00:00",
-   "summary": "NASA moved its moon rocket to the launch pad for a fueling test of redesigned seals on lines that leaked before two earlier Artemis launches.",
-   "topic": "Science",
+   "source": "Washington Post",
+   "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
+   "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/",
+   "published": "2026-12-28T19:53+00:00",
+   "summary": "The Trump administration asked the Supreme Court to let it shift homelessness funding away from permanent housing toward treatment and other priorities.",
+   "topic": "U.S.",
    "also": [],
    "places": [
     "US"
    ]
   },
   {
-   "id": "n7ca1a42eb6",
+   "id": "n71c09a7bdd",
    "kind": "news",
    "source": "Al Jazeera",
-   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-   "published": "2026-12-28T18:41+00:00",
-   "summary": "Thailand's Supreme Court suspended 25 senators over alleged vote-rigging in the 2024 Senate election.",
-   "topic": "World",
+   "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+   "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+   "published": "2026-12-29T02:30+00:00",
+   "summary": "Stocks rose in Japan, South Korea, Taiwan and Hong Kong as investors shrugged off the U.S. strikes on Cuba.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "n933b316663",
+   "kind": "news",
+   "source": "ABC News",
+   "title": "WATCH: Astronauts perform emergency spacewalk",
+   "url": "https://abcnews.com/video/139200860/",
+   "published": "2026-12-28T05:14+00:00",
+   "summary": "Two astronauts spent more than six hours outside the International Space Station replacing a critical cooling pump.",
+   "topic": "Science",
    "also": [],
-   "places": [
-    "TH"
-   ]
+   "places": []
   }
  ],
  "research": [
