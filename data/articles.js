@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-29T12:03+00:00",
+ "updated": "2026-12-29T17:03+00:00",
  "curated": true,
  "note": "U.S. airstrikes on Cuba lead the day, with Cuba warning it will respond to further attacks and Congress disputing the president's war powers.",
  "news": [
