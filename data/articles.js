@@ -1,34 +1,34 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-29T22:03+00:00",
+ "updated": "2026-12-30T12:03+00:00",
  "curated": true,
- "note": "The U.S. strikes on Cuba still lead the day, with an emergency U.N. Security Council meeting and lawmakers of both parties questioning the justification.",
+ "note": "The US defends its strike on Cuba against broad criticism at the UN as Congress prepares to vote on halting military action.",
  "news": [
   {
-   "id": "nd98852b381",
+   "id": "n7928b30093",
    "kind": "news",
-   "source": "CBS News",
-   "title": "U.N. Security Council holds emergency meeting today after Cuba strikes",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "published": "2026-12-29T16:56+00:00",
-   "summary": "The U.N. Security Council is holding an emergency meeting on the U.S. strikes on Cuba. Trump said Cuban weapons posed a new threat, though he later said intelligence did not point to an imminent attack.",
+   "source": "BBC",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T01:21+00:00",
+   "summary": "The US defended its strike on Cuba at an emergency UN meeting amid sharp criticism from China and Russia. UN Secretary General António Guterres accused Washington of breaching international law.",
    "topic": "World",
    "also": [
     {
-     "source": "Fox News",
-     "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-faces-broad-criticism-over-cuba-at-un-video"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations"
     },
     {
      "source": "Associated Press",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
     }
    ],
    "places": [
@@ -36,30 +36,18 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "ne31f7fe958",
+   "id": "n2ae44ccb47",
    "kind": "news",
-   "source": "NBC News",
-   "title": "Bipartisan lawmakers question justification for strike on Cuba",
-   "url": "https://www.today.com/video/bipartisan-lawmakers-question-justification-for-strike-on-cuba-276019269998",
-   "published": "2026-12-29T13:12+00:00",
-   "summary": "Democrats and some Republicans criticized the strike on Cuba and called for evidence to justify it.",
+   "source": "New York Times",
+   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "published": "2026-12-29T22:32+00:00",
+   "summary": "Congress plans to vote next week on halting military action in Cuba. Democrats said they would pair it with their planned measure to end the war with Iran.",
    "topic": "Politics",
    "also": [
     {
      "source": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/video/ro-khanna-calls-for-democrats-to-impeach-trump-over-u-s-strikes-on-cuba/"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/video/lawmakers-pressure-trump-to-prove-claim-that-cuba-posed-direct-threat-to-us/"
     }
    ],
    "places": [
@@ -67,30 +55,41 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n1ec3a67651",
+   "id": "ne5540ec8b0",
    "kind": "news",
    "source": "PBS NewsHour",
-   "title": "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
-   "url": "https://www.pbs.org/newshour/world/lethal-drones-or-a-garage-experiment-experts-question-u-s-claims-about-cuban-weapons",
-   "published": "2026-12-29T17:37+00:00",
-   "summary": "Experts are questioning U.S. claims about Cuban weapons, noting that much of Cuba's air force and navy is grounded for lack of fuel, spare parts and maintenance.",
+   "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+   "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+   "published": "2026-12-29T23:50+00:00",
+   "summary": "North Korean leader Kim Jong Un condemned the US strike on Cuba and vowed to further expand his country's nuclear forces.",
    "topic": "World",
    "also": [
     {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5"
     },
     {
-     "source": "NBC News",
-     "url": "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504"
-    },
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5"
+    }
+   ],
+   "places": [
+    "KP"
+   ]
+  },
+  {
+   "id": "n413f669c39",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "published": "2026-12-29T19:54+00:00",
+   "summary": "Human rights monitors said five people were arrested in Cuba and more had their homes surrounded, continuing a monthslong wave of repression after the US strike.",
+   "topic": "World",
+   "also": [
     {
-     "source": "ABC News",
-     "url": "https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5"
     }
    ],
    "places": [
@@ -98,64 +97,45 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nc1eced19df",
+   "id": "nbf9daa73e8",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-   "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
-   "published": "2026-12-29T18:00+00:00",
-   "summary": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus, which Trump hailed along with a holiday ceasefire.",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "published": "2026-12-29T23:24+00:00",
+   "summary": "Ukraine says Russia has about 70 missiles ready for a possible major New Year's Eve attack before a holiday truce, and Kyiv is urging residents to stock up on water.",
    "topic": "World",
    "also": [
     {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5"
     }
    ],
    "places": [
-    "BY",
-    "UA",
-    "RU"
+    "UA"
    ]
   },
   {
-   "id": "n81173a1229",
+   "id": "nca58517852",
    "kind": "news",
-   "source": "NBC News",
-   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-   "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
-   "published": "2026-12-29T12:43+00:00",
-   "summary": "China's top diplomat hailed a landmark year in relations with the U.S. despite tensions over Cuba, as Trump's comments on Taiwan signal a possible shift.",
-   "topic": "World",
+   "source": "Washington Post",
+   "title": "We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.",
+   "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/",
+   "published": "2026-12-29T10:00+00:00",
+   "summary": "In a Washington Post text poll about the strikes on Cuba, most respondents said Congress should limit the president's ability to launch military strikes.",
+   "topic": "Politics",
    "also": [
     {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba"
-    },
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
+     "source": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDdXdGdMaXNHTVRBbFdUcUJxbEFWZkJTZDBhWEFoRGxPa0l3aHM1SkVFNVR5SEZYOG55SDZvV3ZsRmVPR1p5Rjh4dlRKSkZnTDFSMGhuaVpEUm40NDRCdlZuSm5mekdvdE9UT0Q1dVo2MlJQbFQxMnRxbkhLeDdaNkJ2VG9PbjkwM2dmNWtocW5VOEROS25IRGR5WHNqYjJXOF94MExzbFRMTHZyVTNSVk5iMA?oc=5"
     }
    ],
    "places": [
-    "CN",
-    "TW"
+    "US"
    ]
   },
   {
@@ -165,7 +145,7 @@ window.SITE_DATA = {
    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
    "published": "2026-12-29T16:47+00:00",
-   "summary": "The Houthis say Saudi strikes on the Red Sea port city of Mokha killed dozens. Saudi Arabia has not commented on the claims.",
+   "summary": "The Houthis say Saudi strikes on the Red Sea port city of Mokha in Yemen killed dozens. Saudi Arabia has not commented on the claim.",
    "topic": "World",
    "also": [
     {
@@ -186,32 +166,133 @@ window.SITE_DATA = {
    "published": "2026-12-29T15:21+00:00",
    "summary": "Seafarers have had their deadliest month since March as Iran intensifies attacks aimed at restricting oil flows through the Strait of Hormuz.",
    "topic": "World",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews"
+    }
+   ],
+   "places": [
+    "IR",
+    "OM"
+   ]
+  },
+  {
+   "id": "n2857ca5e4c",
+   "kind": "news",
+   "source": "Fox News",
+   "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+   "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+   "published": "2026-12-30T01:15+00:00",
+   "summary": "Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded after a jihadist raid.",
+   "topic": "World",
    "also": [],
    "places": [
-    "IR"
+    "MZ"
+   ]
+  },
+  {
+   "id": "n4681055aa3",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
+   "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+   "published": "2026-12-29T19:46+00:00",
+   "summary": "Taiwan pushed back against President Trump's repeated suggestions that the self-ruled island is part of China.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-video"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+    }
+   ],
+   "places": [
+    "TW"
+   ]
+  },
+  {
+   "id": "n48a52cc355",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+   "published": "2026-12-30T01:01+00:00",
+   "summary": "A federal judge said President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month for early access to market-moving posts.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n6f68cda16a",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "published": "2026-12-29T21:31+00:00",
+   "summary": "Leaders of major AI companies, including Elon Musk, Sam Altman and Mark Zuckerberg, will testify before the new Democratic-led House in February as concern grows over the technology.",
+   "topic": "Technology",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-29/musk-altman-amodei-to-face-house-in-ai-hearing-video"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow"
+    }
+   ],
+   "places": [
+    "US"
    ]
   },
   {
    "id": "n4bd7ddb820",
    "kind": "news",
    "source": "BBC",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T17:09+00:00",
-   "summary": "Storms in the northeastern U.S. have left three dead, with power outages and flooded roads. The West Coast is bracing for more severe weather.",
-   "topic": "U.S.",
+   "published": "2026-12-29T23:46+00:00",
+   "summary": "Storms in the US Northeast left four dead, with power outages and flooded roads, while the West Coast braces for more severe weather.",
+   "topic": "Climate",
    "also": [
     {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-29/nor-easter-delays-flights-video"
-    },
-    {
-     "source": "ABC News",
-     "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
-    },
-    {
      "source": "CBS News",
-     "url": "https://www.cbsnews.com/video/noreaster-causes-flooding-power-outages-and-major-damage/"
+     "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5"
     },
     {
      "source": "Bloomberg",
@@ -223,45 +304,22 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nf24e82a4ed",
+   "id": "n36c59d882c",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
-   "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
-   "published": "2026-12-28T22:04+00:00",
-   "summary": "Gaza's Health Ministry says the Palestinian death toll from the Israel-Hamas war has reached 75,000.",
-   "topic": "World",
+   "source": "Bloomberg",
+   "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "published": "2026-12-29T13:41+00:00",
+   "summary": "US stocks closed lower as investors worried about the impact of the strikes on Cuba and other risks to the market.",
+   "topic": "Business",
    "also": [
     {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
-    }
-   ],
-   "places": [
-    "PS"
-   ]
-  },
-  {
-   "id": "nd9cebe1d8a",
-   "kind": "news",
-   "source": "Axios",
-   "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-   "published": "2026-12-29T15:57+00:00",
-   "summary": "Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify on AI before the House Energy and Commerce Committee on February 9.",
-   "topic": "Technology",
-   "also": [
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
     },
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk"
     }
    ],
    "places": [
@@ -269,21 +327,46 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n213f92e85d",
+   "id": "n197d9d0490",
    "kind": "news",
-   "source": "CBS News",
-   "title": "Hacker stole code from two of Google's Gemini AI models",
-   "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
-   "published": "2026-12-29T16:15+00:00",
-   "summary": "A hacker used a Google employee's credentials to breach a platform used to test the company's latest AI tools and took code from two Gemini models, Alphabet said.",
-   "topic": "Technology",
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
-    }
-   ],
-   "places": []
+   "source": "Washington Post",
+   "title": "Trump signs law requiring more transparency in health care prices",
+   "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/",
+   "published": "2026-12-29T23:01+00:00",
+   "summary": "President Trump signed a law requiring more transparency in health care prices that also funds Medicare, Medicaid and public health programs through 2027.",
+   "topic": "Health",
+   "also": [],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nc69911fc19",
+   "kind": "news",
+   "source": "Associated Press",
+   "title": "Measles surges toward 10,000 US cases",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+   "published": "2026-12-29T22:16+00:00",
+   "summary": "",
+   "topic": "Health",
+   "also": [],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n2ed07183df",
+   "kind": "news",
+   "source": "BBC",
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T11:22+00:00",
+   "summary": "The UN humanitarian chief raised alarm over casualties and thousands of people fleeing fighting in Sudan near the Ethiopian border, amid fears of cross-border conflict.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "SD"
+   ]
   },
   {
    "id": "n576d5bed47",
@@ -292,8 +375,8 @@ window.SITE_DATA = {
    "title": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
    "url": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/",
    "published": "2026-12-29T14:00+00:00",
-   "summary": "Wyoming declared a state of emergency and deployed the National Guard over cyberattacks. The governor said some personal information was taken, and officials described the breaches as sophisticated.",
-   "topic": "U.S.",
+   "summary": "Wyoming declared a state of emergency and deployed the National Guard over sophisticated cyberattacks in which some personal information was taken.",
+   "topic": "Technology",
    "also": [
     {
      "source": "USA Today",
@@ -305,139 +388,52 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n36c59d882c",
+   "id": "nd04a35ac33",
    "kind": "news",
-   "source": "Bloomberg",
-   "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "published": "2026-12-29T13:41+00:00",
-   "summary": "U.S. stocks drifted lower as investors weighed the strikes on Cuba and the risk of Chinese retaliation.",
-   "topic": "Business",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n382a6387c9",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
-   "url": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/",
-   "published": "2026-12-28T20:00+00:00",
-   "summary": "Singapore charged Megaspeed in a case linked to Nvidia chip smuggling, the first formal accusation of wrongdoing against the company.",
+   "source": "Axios",
+   "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+   "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+   "published": "2026-12-29T10:10+00:00",
+   "summary": "Anthropic faces privacy complaints and cancellations over a hidden tracking tool in its Claude software. A staffer said the test was meant to catch account farms and resellers and did not read users' chats.",
    "topic": "Technology",
    "also": [
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+     "source": "Los Angeles Times",
+     "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy"
     }
    ],
-   "places": [
-    "SG"
-   ]
+   "places": []
   },
   {
-   "id": "n2a081269ba",
+   "id": "n3ad0e3679b",
    "kind": "news",
-   "source": "BBC",
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T16:44+00:00",
-   "summary": "Finland's president told the BBC that Vladimir Putin apologised over a Russian missile that was downed, something he called quite rare.",
-   "topic": "World",
+   "source": "Al Jazeera",
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "published": "2026-12-29T23:58+00:00",
+   "summary": "Astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump on the International Space Station.",
+   "topic": "Science",
    "also": [
     {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
-    },
-    {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVX3BQLVdzU05UT2pCUnNiaVZpQ3F4VjkyXzhUOUowM2dXRW1VbXpvejBUUlNhaWE4c1FqOUVmd0hnRW1PMGRlNnVwbERhMS1IbFlEamxQbVd5elgwY2hnRVY0cXNJdmRDNTdDX2FDYjRFS1paeFVudlJfaFRLUQ?oc=5"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
     }
    ],
-   "places": [
-    "FI"
-   ]
+   "places": []
   },
   {
-   "id": "n2ed07183df",
-   "kind": "news",
-   "source": "BBC",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T11:22+00:00",
-   "summary": "The U.N. humanitarian chief raised alarm over casualties and thousands of people fleeing fighting near Sudan's border with Ethiopia.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "SD",
-    "ET"
-   ]
-  },
-  {
-   "id": "nf91a7a6ff6",
+   "id": "n9f48bbe4fa",
    "kind": "news",
    "source": "CBS News",
-   "title": "34 men beheaded after attack on church, aid group says",
-   "url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
-   "published": "2026-12-29T16:34+00:00",
-   "summary": "An aid group says 34 men were beheaded after an attack on a church in Mozambique. Fifty men were kidnapped there on Dec. 20, and 16 remain unaccounted for.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "MZ"
-   ]
-  },
-  {
-   "id": "n58ce2f03f9",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "Cuba Targets Dissent With Arrests, Surveillance and Snitching",
-   "url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a?mod=rss_worldnews",
-   "published": "2026-12-28T21:11+00:00",
-   "summary": "Activists say a wave of arrests and surveillance targeting dissent in Cuba began within hours of the U.S. attack.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/rights-groups-warn-of-more-repression-in-cuba-after-us-strike"
-    }
-   ],
-   "places": [
-    "CU"
-   ]
-  },
-  {
-   "id": "nfce1c5bbdb",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "NHTSA Expands Tesla Door-Handle Probe",
-   "url": "https://www.wsj.com/business/autos/nhtsa-expands-tesla-door-handle-probe-eafab289?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-29T12:01+00:00",
-   "summary": "U.S. safety regulators expanded their investigation of Tesla's electronic door handles to more models after receiving more complaints.",
+   "title": "J&J moves forward with $5.5 billion talc settlement",
+   "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
+   "published": "2026-12-29T21:23+00:00",
+   "summary": "Johnson & Johnson is moving ahead with a $5.5 billion settlement of claims that its talc products can cause cancer, with an initial $3 billion payment due early next year.",
    "topic": "Business",
    "also": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/health/pharma/j-j-moves-forward-with-5-5-billion-settlement-over-talc-lawsuits-3e665662?mod=pls_whats_news_us_business_f"
     }
    ],
    "places": [
@@ -445,47 +441,18 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nb21e0adbb4",
+   "id": "nf02bbaf44f",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
-   "url": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/",
-   "published": "2026-12-28T19:53+00:00",
-   "summary": "The administration asked the Supreme Court to let it shift homelessness funding from permanent housing to treatment and other priorities. Advocates argue the change will put people on the street.",
-   "topic": "U.S.",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "ne59bb25baa",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "A clue to rare GLP-1-linked vision loss may be visible during an eye exam",
-   "url": "https://www.washingtonpost.com/health/2026/12/28/clue-rare-glp-1-linked-vision-loss-may-be-visible-during-an-eye-exam/",
-   "published": "2026-12-28T10:00+00:00",
-   "summary": "An eye exam may reveal a clue to a rare vision loss linked to GLP-1 drugs. The FDA recently ordered warning labels about a potentially increased risk.",
+   "source": "NPR",
+   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "published": "2026-12-29T22:08+00:00",
+   "summary": "A congressional report says a New Jersey organ procurement organization and a New York hospital engaged in unethical practices that put patients at risk.",
    "topic": "Health",
    "also": [],
-   "places": []
-  },
-  {
-   "id": "n90a33eb38d",
-   "kind": "news",
-   "source": "NBC News",
-   "title": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
-   "url": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
-   "published": "2026-12-29T11:03+00:00",
-   "summary": "Climate change combined with El Niño made 2026 another year of extremes, with record high temperatures and potent storms.",
-   "topic": "Climate",
-   "also": [
-    {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lak14ZGozU3B3emJtLUtoVnM1d2puSzhMOGxDOUg4NHUtdks4ZXF0UHBzN2RYSVFURTMwYkhNYzZuVWxKYWl4eDhzMEFvY2xmS3lHMEc3aDR1SVJIWmNQemQyck9JWFFOMElWRnlIc21MUQ?oc=5"
-    }
-   ],
-   "places": []
+   "places": [
+    "US"
+   ]
   }
  ],
  "research": [
