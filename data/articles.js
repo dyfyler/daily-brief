@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-30T12:03+00:00",
+ "updated": "2026-12-30T17:03+00:00",
  "curated": true,
  "note": "The US defends its strike on Cuba against broad criticism at the UN as Congress prepares to vote on halting military action.",
  "news": [
