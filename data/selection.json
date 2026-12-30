@@ -1,430 +1,449 @@
 {
-  "note": "The US defends its strike on Cuba against broad criticism at the UN as Congress prepares to vote on halting military action.",
-  "news": [
-    {
-      "id": "n7928b30093",
-      "topic": "World",
-      "summary": "The US defended its strike on Cuba at an emergency UN meeting amid sharp criticism from China and Russia. UN Secretary General António Guterres accused Washington of breaching international law.",
-      "places": [
-        "CU"
-      ],
-      "also": [
-        "nd98852b381",
-        "nfd2b6d367e",
-        "n87ce05aac3",
-        "nb73b8759a1"
-      ]
-    },
-    {
-      "id": "n2ae44ccb47",
-      "topic": "Politics",
-      "summary": "Congress plans to vote next week on halting military action in Cuba. Democrats said they would pair it with their planned measure to end the war with Iran.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "nc4793b052b"
-      ]
-    },
-    {
-      "id": "ne5540ec8b0",
-      "topic": "World",
-      "summary": "North Korean leader Kim Jong Un condemned the US strike on Cuba and vowed to further expand his country's nuclear forces.",
-      "places": [
-        "KP"
-      ],
-      "also": [
-        "nc3d2380fb3",
-        "neeee1629a1"
-      ]
-    },
-    {
-      "id": "n413f669c39",
-      "topic": "World",
-      "summary": "Human rights monitors said five people were arrested in Cuba and more had their homes surrounded, continuing a monthslong wave of repression after the US strike.",
-      "places": [
-        "CU"
-      ],
-      "also": [
-        "nb6e1ddd94d"
-      ]
-    },
-    {
-      "id": "nbf9daa73e8",
-      "topic": "World",
-      "summary": "Ukraine says Russia has about 70 missiles ready for a possible major New Year's Eve attack before a holiday truce, and Kyiv is urging residents to stock up on water.",
-      "places": [
-        "UA"
-      ],
-      "also": [
-        "n4669013f06",
-        "n724991d627"
-      ]
-    },
-    {
-      "id": "nca58517852",
-      "topic": "Politics",
-      "summary": "In a Washington Post text poll about the strikes on Cuba, most respondents said Congress should limit the president's ability to launch military strikes.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n185125ff7b"
-      ]
-    },
-    {
-      "id": "nb2f386e079",
-      "topic": "World",
-      "summary": "The Houthis say Saudi strikes on the Red Sea port city of Mokha in Yemen killed dozens. Saudi Arabia has not commented on the claim.",
-      "places": [
-        "YE"
-      ],
-      "also": [
-        "n8141eb90f0"
-      ]
-    },
-    {
-      "id": "n545b17e971",
-      "topic": "World",
-      "summary": "Seafarers have had their deadliest month since March as Iran intensifies attacks aimed at restricting oil flows through the Strait of Hormuz.",
-      "places": [
-        "IR",
-        "OM"
-      ],
-      "also": [
-        "n11f1f5022f",
-        "n90bb04e388"
-      ]
-    },
-    {
-      "id": "n2857ca5e4c",
-      "topic": "World",
-      "summary": "Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded after a jihadist raid.",
-      "places": [
-        "MZ"
-      ]
-    },
-    {
-      "id": "n4681055aa3",
-      "topic": "World",
-      "summary": "Taiwan pushed back against President Trump's repeated suggestions that the self-ruled island is part of China.",
-      "places": [
-        "TW"
-      ],
-      "also": [
-        "n39cf4b35f4",
-        "nb2a53fee27",
-        "n5c90c7a520"
-      ]
-    },
-    {
-      "id": "n48a52cc355",
-      "topic": "Politics",
-      "summary": "A federal judge said President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month for early access to market-moving posts.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n06ea72d816",
-        "n09c79c61a0",
-        "nc7cc85fd38"
-      ]
-    },
-    {
-      "id": "n6f68cda16a",
-      "topic": "Technology",
-      "summary": "Leaders of major AI companies, including Elon Musk, Sam Altman and Mark Zuckerberg, will testify before the new Democratic-led House in February as concern grows over the technology.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n5e3f71ca64",
-        "nb7fb8b382c",
-        "n6deb52b65b"
-      ]
-    },
-    {
-      "id": "n4bd7ddb820",
-      "topic": "Climate",
-      "summary": "Storms in the US Northeast left four dead, with power outages and flooded roads, while the West Coast braces for more severe weather.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n615b114209",
-        "n4d29ad34bb",
-        "n0e20ac7572"
-      ]
-    },
-    {
-      "id": "n36c59d882c",
-      "topic": "Business",
-      "summary": "US stocks closed lower as investors worried about the impact of the strikes on Cuba and other risks to the market.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n7ab001776a",
-        "n4e17db8634"
-      ]
-    },
-    {
-      "id": "n197d9d0490",
-      "topic": "Health",
-      "summary": "President Trump signed a law requiring more transparency in health care prices that also funds Medicare, Medicaid and public health programs through 2027.",
-      "places": [
-        "US"
-      ]
-    },
-    {
-      "id": "nc69911fc19",
-      "topic": "Health",
-      "summary": "",
-      "places": [
-        "US"
-      ]
-    },
-    {
-      "id": "n2ed07183df",
-      "topic": "World",
-      "summary": "The UN humanitarian chief raised alarm over casualties and thousands of people fleeing fighting in Sudan near the Ethiopian border, amid fears of cross-border conflict.",
-      "places": [
-        "SD"
-      ]
-    },
-    {
-      "id": "n576d5bed47",
-      "topic": "Technology",
-      "summary": "Wyoming declared a state of emergency and deployed the National Guard over sophisticated cyberattacks in which some personal information was taken.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "ncb19d18fa9"
-      ]
-    },
-    {
-      "id": "nd04a35ac33",
-      "topic": "Technology",
-      "summary": "Anthropic faces privacy complaints and cancellations over a hidden tracking tool in its Claude software. A staffer said the test was meant to catch account farms and resellers and did not read users' chats.",
-      "places": [],
-      "also": [
-        "n6a02913cfb"
-      ]
-    },
-    {
-      "id": "n3ad0e3679b",
-      "topic": "Science",
-      "summary": "Astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump on the International Space Station.",
-      "places": [],
-      "also": [
-        "n1f41cef60b"
-      ]
-    },
-    {
-      "id": "n9f48bbe4fa",
-      "topic": "Business",
-      "summary": "Johnson & Johnson is moving ahead with a $5.5 billion settlement of claims that its talc products can cause cancer, with an initial $3 billion payment due early next year.",
-      "places": [
-        "US"
-      ],
-      "also": [
-        "n4872abe7df"
-      ]
-    },
-    {
-      "id": "nf02bbaf44f",
-      "topic": "Health",
-      "summary": "A congressional report says a New Jersey organ procurement organization and a New York hospital engaged in unethical practices that put patients at risk.",
-      "places": [
-        "US"
-      ]
-    }
-  ],
-  "research": [
-    {
-      "id": "r255148c2a6",
-      "summary": "Researchers used wave-equation migration velocity analysis to estimate sound speed and reduce aberration in B-mode ultrasound images. In phantoms, point target resolution improved from 1.22 to 0.32 mm and lesion contrast rose."
-    },
-    {
-      "id": "r2cc6335deb",
-      "summary": "The study tested focus steering for boiling histotripsy using a truncated 16-element annular array with rapid phase switching. Modulating power gave uniform, quasi-cylindrical lesions, and results in ex vivo tissue closely matched those in gel phantoms."
-    },
-    {
-      "id": "r62e0a5be86",
-      "summary": "Adding small amounts of dendrons to lipid-shelled perfluorocarbon nanodroplets greatly improved their stability. The droplets kept their shape and size for at least 14 months at 4°C and gave a contrast signal on ultrasound."
-    },
-    {
-      "id": "r934ee3a586",
-      "summary": "This pilot study used brain scans of 30 patients with treatment-resistant depression receiving electroconvulsive therapy, plus healthy controls. Baseline connectivity of the subcallosal cingulate differed between those who later reached remission and those who did not."
-    },
-    {
-      "id": "r693c3b78e7",
-      "summary": "Researchers applied histotripsy to infected brain shunt catheters to break up bacterial biofilm. All doses significantly reduced biofilm, suggesting a possible route to saving shunts rather than removing them."
-    },
-    {
-      "id": "rdb7ae4784a",
-      "summary": "This protocol describes a French multicentre randomised trial of a hybrid cochlear implant follow-up pathway with early activation and remote monitoring. It will test whether speech understanding after 12 months is no worse than with standard care."
-    },
-    {
-      "id": "r30340cd0e3",
-      "summary": "A spherical cavity transducer that creates standing-wave focusing was tested for thermal ablation and boiling histotripsy in phantoms and bovine liver. It produced near-circular lesions in gel, and the authors see clinical potential."
-    },
-    {
-      "id": "re8898c37e0",
-      "summary": ""
-    },
-    {
-      "id": "r30be2fc15f",
-      "summary": "Simulations examined whether burst wave lithotripsy, used to break up urinary stones, forms shock waves. Shock fronts of up to 40 MPa could form at the focus in water while peak negative pressure stayed below 10 MPa."
-    },
-    {
-      "id": "rcd8513a017",
-      "summary": "This review covers ways to get oxime antidotes for organophosphorus poisoning into the brain. It highlights focused ultrasound with microbubbles, which in exposed mice reactivated brain enzyme and improved survival."
-    },
-    {
-      "id": "re193510352",
-      "summary": "The team radiolabeled the cancer drug binimetinib with fluorine-18 for PET imaging using an automated synthesis. It showed specific uptake in cells and promising tumor uptake in mice."
-    },
-    {
-      "id": "raf7ae4839b",
-      "summary": "Researchers made microbubbles stabilized by a fluorinated biodegradable polymer, without lipids or organic solvents. They circulated longer than a commercial agent and opened the blood-brain barrier without detectable damage."
-    },
-    {
-      "id": "r23ded38fc0",
-      "summary": ""
-    },
-    {
-      "id": "ra4a3164c54",
-      "summary": "A deep-learning-assisted full waveform inversion method was tested numerically for imaging acoustic attenuation in ultrasound tomography. With accurate sound speed estimates, it cut computing cost by 28% and improved accuracy by 70%."
-    },
-    {
-      "id": "r0035b52a56",
-      "summary": ""
-    },
-    {
-      "id": "rbddd0eaec4",
-      "summary": "A neural network combined quantitative ultrasound maps to estimate liver fat pixel by pixel, using MRI as the reference in data from 30 participants. The best combination reached a correlation of 0.92 and an area under the curve of 0.98."
-    },
-    {
-      "id": "rf593eed963",
-      "summary": "A mouse study of osteosarcoma combined mechanical focused ultrasound ablation with the anti-PD1 immunotherapy drug. Low and medium dose combinations controlled tumors better than either treatment alone or none."
-    },
-    {
-      "id": "r83299e90c5",
-      "summary": ""
-    },
-    {
-      "id": "rac7b89f0d6",
-      "summary": "This systematic review gathered adverse events from preclinical and clinical histotripsy studies. Early data suggest acceptable acute safety in some settings, but reports of serious events call for care and longer follow-up."
-    },
-    {
-      "id": "rbeb21db788",
-      "summary": "The authors kept Staphylococcus aureus sealed in pure water for over a decade. They report that after all cells died, membrane microspheres containing RNA and proteins appeared, which they interpret as a simpler living form."
-    },
-    {
-      "id": "r65d057a20f",
-      "summary": "The paper introduces Open-H-RF, an open dataset initiative for raw ultrasound channel data. It holds about 40 TB across 19,332 acquisitions from 39 institutions, covering live, phantom and simulated data."
-    },
-    {
-      "id": "r600ea885bd",
-      "summary": ""
-    },
-    {
-      "id": "r1dce487d14",
-      "summary": "Researchers derived formulas for harmonic pressure amplitudes in media whose attenuation follows any power law. They matched simulations far better than classical expressions and reduced errors in estimating the B/A nonlinearity parameter in phantoms."
-    },
-    {
-      "id": "rd723eeb47e",
-      "summary": "The study varied histotripsy pulse duration and repetition rate in a fibrous tissue-mimicking gel. Long 1,000-cycle pulses at 10 Hz liquefied volume fastest, while short, rapid pulses caused damage but little full liquefaction."
-    },
-    {
-      "id": "r8a9158163d",
-      "summary": ""
-    },
-    {
-      "id": "r1e8f26faa4",
-      "summary": ""
-    },
-    {
-      "id": "r2cde51d717",
-      "summary": ""
-    },
-    {
-      "id": "rd1de3e319f",
-      "summary": ""
-    },
-    {
-      "id": "r9a5c9051a7",
-      "summary": ""
-    },
-    {
-      "id": "r3672b84116",
-      "summary": ""
-    },
-    {
-      "id": "rb2b55f36e8",
-      "summary": ""
-    },
-    {
-      "id": "r833d2f7487",
-      "summary": ""
-    },
-    {
-      "id": "r1daf6b45cf",
-      "summary": "This protocol describes a study of concussion in elite rugby players combining MRI with physiological, biomechanical and biofluid measures. A mobile stadium scanner allows imaging within three hours of a suspected injury."
-    },
-    {
-      "id": "rf0f5e929c6",
-      "summary": ""
-    },
-    {
-      "id": "rdef92d200a",
-      "summary": "This review looks at how ultrasound imaging supports high-intensity focused ultrasound tumor treatment from diagnosis to follow-up. It finds newer imaging methods bring clear gains, especially in temperature imaging and tissue characterization."
-    },
-    {
-      "id": "r07acd0abc3",
-      "summary": ""
-    },
-    {
-      "id": "r9370d6382c",
-      "summary": "Single-cycle histotripsy at high pulse repetition rates was tested in gel phantoms and porcine liver. Efficacy held steady from 500 to 2500 Hz, with near complete or complete ablation after 600 to 800 pulses."
-    },
-    {
-      "id": "rc6a5ef515d",
-      "summary": "The team built a miniaturized focused ultrasound device to release DNA from tissue for point-of-care testing. It extracted DNA suitable for PCR from fish and timber samples."
-    },
-    {
-      "id": "rf5767be32e",
-      "summary": "Researchers designed an adaptive frequency estimator to reduce noise in H-scan ultrasound tissue characterization. In simulations it smoothed uniform regions while keeping boundaries clear, and it was also tested in people with fatty liver."
-    },
-    {
-      "id": "r394831bdc8",
-      "summary": "A transformer model called MBFormer was developed to tell bound microbubbles from free ones in ultrasound molecular imaging. In an animal breast cancer model it reached an AUC of 0.943."
-    },
-    {
-      "id": "rc6275c8d44",
-      "summary": "The authors built a memory-saving fork of the k-Wave simulation toolbox for single-frequency focused ultrasound. An adaptive boundary condition cut simulation volume by 71% in a uterine fibroid case."
-    },
-    {
-      "id": "r349feea392",
-      "summary": "Settings for subharmonic ultrasound pressure estimation with SonoVue microbubbles were tested in a pressure chamber. Transmitting at twice the resonance frequency gave the largest change with pressure, 16 dB from 0 to 80 mmHg."
-    },
-    {
-      "id": "r2797dd5968",
-      "summary": "A pulse sequence using complementary apertures was proposed to estimate tissue nonlinearity without knowing the pressure scaling factor. In simulations, bias stayed below 1.3%."
-    },
-    {
-      "id": "r73fe8aee4f",
-      "summary": "This pilot trial project will treat canine lipomas, which are benign skin tumors, with noninvasive histotripsy focused ultrasound. It will study whether the treatment is feasible."
-    },
-    {
-      "id": "r3522dcf51a",
-      "summary": "A method called DAM-PACT improves 3D photoacoustic imaging using standard linear arrays. Simulations and phantoms showed up to four-fold better elevational resolution, and arm and palm scans showed sharper vessels."
-    },
-    {
-      "id": "r4a99722faa",
-      "summary": "A UK study tested whether making machine perfusion available increases use of high-risk donor livers. Utilisation rose significantly but did not exceed the preset threshold, likely partly because some centres rarely used it."
-    }
-  ]
+ "note": "Fallout from the US strikes on Cuba leads, with Russian strikes on Ukraine ahead of a New Year truce close behind.",
+ "news": [
+  {
+   "id": "n0bba7fba6c",
+   "topic": "World",
+   "summary": "President Trump defended the US strikes on Cuba and said Secretary of State Marco Rubio was having extremely good talks with the government there. Cuba's president has struck a defiant note.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "n29f7d0f631",
+    "nbeb192c277",
+    "nd98852b381",
+    "nc44bea5ce0"
+   ]
+  },
+  {
+   "id": "n7e54d1f938",
+   "topic": "World",
+   "summary": "Russian missile strikes caused major power cuts in at least nine Ukrainian regions hours before a New Year truce, as the two sides carried out a large prisoner exchange.",
+   "places": [
+    "UA",
+    "BY"
+   ],
+   "also": [
+    "nafc08a7ef3",
+    "n52a18bd7a5",
+    "n4304f3aa42",
+    "n4d22aa4621"
+   ]
+  },
+  {
+   "id": "nbf12c15f75",
+   "topic": "World",
+   "summary": "Much of the world criticized the US strike on Cuba but showed little will to stop it. Washington says Havana was amassing offensive weapons, while Cuba says it posed no threat.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "n6398e1d109",
+    "n4555d0a406",
+    "na94b4c9b6b",
+    "n5e2acd5ca5"
+   ]
+  },
+  {
+   "id": "n2ae44ccb47",
+   "topic": "Politics",
+   "summary": "Democrats plan a congressional vote next week on a resolution to halt US military action in Cuba, alongside a measure to end the war with Iran.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n33974083ee",
+   "topic": "Climate",
+   "summary": "A California storm threatens heavy rain and significant flooding through New Year's Day, and some cities are calling off New Year's Eve celebrations.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nf85195df22",
+    "nab25d93141",
+    "n3ffc5fdc36",
+    "n4bd7ddb820"
+   ]
+  },
+  {
+   "id": "nbfe6364796",
+   "topic": "Technology",
+   "summary": "Google says an attacker used a vulnerability involving an employee credential to take copies of Gemini 4 AI code in a Christmas intrusion.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n7b91e58084",
+    "n7734c5bb84",
+    "nb796b82e28"
+   ]
+  },
+  {
+   "id": "n6ab29b8ffe",
+   "topic": "Technology",
+   "summary": "Snapchat's owner agreed to pay up to $500 million to settle US child safety claims and will add features such as daily screen-time limits for teens in some states.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n015ff869ad",
+    "n7637db57bb",
+    "nf5337aad20",
+    "n49fd5d8ddd"
+   ]
+  },
+  {
+   "id": "nd66526ec27",
+   "topic": "World",
+   "summary": "Kim Jong Un said the US attack on Cuba gives North Korea fresh reason to defend itself with a nuclear arsenal and vowed to deploy more long-range missiles.",
+   "places": [
+    "KP"
+   ],
+   "also": [
+    "nb8d3234cbd",
+    "ne5540ec8b0",
+    "nc5f112a983"
+   ]
+  },
+  {
+   "id": "n545b17e971",
+   "topic": "World",
+   "summary": "Seafarers have had their deadliest month since March as Iran steps up attacks in its campaign to restrict oil shipments through the Strait of Hormuz.",
+   "places": [
+    "IR",
+    "AE"
+   ],
+   "also": [
+    "n94fca295cb",
+    "nd931650689"
+   ]
+  },
+  {
+   "id": "n55fcf97920",
+   "topic": "Business",
+   "summary": "US stocks fell in light holiday trading as large technology companies such as Nvidia and Meta declined amid mounting worry about AI.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n6cdd303f6e",
+    "n1e90c8eb08",
+    "nf4f36ccff2"
+   ]
+  },
+  {
+   "id": "n18877b4eeb",
+   "topic": "World",
+   "summary": "A bishop says more than 30 Christians were beheaded in the latest attacks in Mozambique, which have drawn international condemnation.",
+   "places": [
+    "MZ"
+   ],
+   "also": [
+    "n7ee1dd7527"
+   ]
+  },
+  {
+   "id": "n6a5df9158e",
+   "topic": "Politics",
+   "summary": "A federal judge said selling quick access to the president's Truth Social posts probably violates the First Amendment, but held off on an injunction.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n06ea72d816"
+   ]
+  },
+  {
+   "id": "n35a09c6d6a",
+   "topic": "U.S.",
+   "summary": "Millions fewer people receive federal food benefits or Medicaid than a year ago, and Democrats would need Republican and presidential support to reverse that.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n58040c4176",
+   "topic": "Health",
+   "summary": "A retired nurse and local health workers are using personal relationships and a coloring book to fight measles among the Amish, where it is spreading faster than they can contain it.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n9cf65a9b5d",
+   "topic": "World",
+   "summary": "An annual Pentagon assessment says China increased its military operations around Taiwan and improved its combat ability in 2025.",
+   "places": [
+    "TW",
+    "CN"
+   ]
+  },
+  {
+   "id": "nd9cebe1d8a",
+   "topic": "Technology",
+   "summary": "Chief executives including Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai are to testify to the House Energy and Commerce Committee about AI in February.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n0e0a5bde39"
+   ]
+  },
+  {
+   "id": "ne8489d1ec8",
+   "topic": "Technology",
+   "summary": "Engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to train the Grok chatbot until Anthropic found out and cut off access.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "naa817420af",
+   "topic": "Health",
+   "summary": "Reckitt Benckiser will pay up to $425 million to settle US lawsuits alleging its formulas for premature babies raised the risk of a dangerous intestinal disease.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n197d9d0490",
+   "topic": "Health",
+   "summary": "President Trump signed a law requiring more transparency in health care prices, which also continues funding for Medicare, Medicaid and public health programs through 2027.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nd269b609a3",
+   "topic": "World",
+   "summary": "A building collapse in Germany killed eight people, including a seven-year-old girl. Police are investigating a resident and footage that appears to show a glow before the incident.",
+   "places": [
+    "DE"
+   ],
+   "also": [
+    "n85603b1457"
+   ]
+  },
+  {
+   "id": "n0776528c15",
+   "topic": "World",
+   "summary": "Talks on disarming Kataib Hezbollah are advancing, signalling progress in Baghdad's effort to bring the Iran-aligned militia under state control.",
+   "places": [
+    "IQ"
+   ],
+   "also": [
+    "nc10798eeb8"
+   ]
+  },
+  {
+   "id": "n44c3aa17b8",
+   "topic": "World",
+   "summary": "A Flydubai co-pilot will stand trial in the UAE on hijacking and terrorism charges, accused of planning to crash a flight to Israel with more than 170 people aboard.",
+   "places": [
+    "AE"
+   ],
+   "also": [
+    "n721941ed31",
+    "nb11bd587cf"
+   ]
+  },
+  {
+   "id": "nd345896b31",
+   "topic": "World",
+   "summary": "Turkey has shipped out its Russian S-400 missile system, whose presence had blocked it from buying F-35 jets after years of tension with Washington.",
+   "places": [
+    "TR"
+   ],
+   "also": [
+    "n25581ccada"
+   ]
+  }
+ ],
+ "research": [
+  {
+   "id": "r255148c2a6",
+   "summary": "Researchers used wave-equation migration velocity analysis to estimate sound speed and reduce aberration in B-mode ultrasound images. In phantoms, point target resolution improved from 1.22 to 0.32 mm and lesion contrast rose."
+  },
+  {
+   "id": "r2cc6335deb",
+   "summary": "The study tested focus steering for boiling histotripsy using a truncated 16-element annular array with rapid phase switching. Modulating power gave uniform, quasi-cylindrical lesions, and results in ex vivo tissue closely matched those in gel phantoms."
+  },
+  {
+   "id": "r62e0a5be86",
+   "summary": "Adding small amounts of dendrons to lipid-shelled perfluorocarbon nanodroplets greatly improved their stability. The droplets kept their shape and size for at least 14 months at 4°C and gave a contrast signal on ultrasound."
+  },
+  {
+   "id": "r934ee3a586",
+   "summary": "This pilot study used brain scans of 30 patients with treatment-resistant depression receiving electroconvulsive therapy, plus healthy controls. Baseline connectivity of the subcallosal cingulate differed between those who later reached remission and those who did not."
+  },
+  {
+   "id": "r693c3b78e7",
+   "summary": "Researchers applied histotripsy to infected brain shunt catheters to break up bacterial biofilm. All doses significantly reduced biofilm, suggesting a possible route to saving shunts rather than removing them."
+  },
+  {
+   "id": "rdb7ae4784a",
+   "summary": "This protocol describes a French multicentre randomised trial of a hybrid cochlear implant follow-up pathway with early activation and remote monitoring. It will test whether speech understanding after 12 months is no worse than with standard care."
+  },
+  {
+   "id": "r30340cd0e3",
+   "summary": "A spherical cavity transducer that creates standing-wave focusing was tested for thermal ablation and boiling histotripsy in phantoms and bovine liver. It produced near-circular lesions in gel, and the authors see clinical potential."
+  },
+  {
+   "id": "re8898c37e0",
+   "summary": ""
+  },
+  {
+   "id": "r30be2fc15f",
+   "summary": "Simulations examined whether burst wave lithotripsy, used to break up urinary stones, forms shock waves. Shock fronts of up to 40 MPa could form at the focus in water while peak negative pressure stayed below 10 MPa."
+  },
+  {
+   "id": "rcd8513a017",
+   "summary": "This review covers ways to get oxime antidotes for organophosphorus poisoning into the brain. It highlights focused ultrasound with microbubbles, which in exposed mice reactivated brain enzyme and improved survival."
+  },
+  {
+   "id": "re193510352",
+   "summary": "The team radiolabeled the cancer drug binimetinib with fluorine-18 for PET imaging using an automated synthesis. It showed specific uptake in cells and promising tumor uptake in mice."
+  },
+  {
+   "id": "raf7ae4839b",
+   "summary": "Researchers made microbubbles stabilized by a fluorinated biodegradable polymer, without lipids or organic solvents. They circulated longer than a commercial agent and opened the blood-brain barrier without detectable damage."
+  },
+  {
+   "id": "r23ded38fc0",
+   "summary": ""
+  },
+  {
+   "id": "ra4a3164c54",
+   "summary": "A deep-learning-assisted full waveform inversion method was tested numerically for imaging acoustic attenuation in ultrasound tomography. With accurate sound speed estimates, it cut computing cost by 28% and improved accuracy by 70%."
+  },
+  {
+   "id": "r0035b52a56",
+   "summary": ""
+  },
+  {
+   "id": "rbddd0eaec4",
+   "summary": "A neural network combined quantitative ultrasound maps to estimate liver fat pixel by pixel, using MRI as the reference in data from 30 participants. The best combination reached a correlation of 0.92 and an area under the curve of 0.98."
+  },
+  {
+   "id": "rf593eed963",
+   "summary": "A mouse study of osteosarcoma combined mechanical focused ultrasound ablation with the anti-PD1 immunotherapy drug. Low and medium dose combinations controlled tumors better than either treatment alone or none."
+  },
+  {
+   "id": "r83299e90c5",
+   "summary": ""
+  },
+  {
+   "id": "rac7b89f0d6",
+   "summary": "This systematic review gathered adverse events from preclinical and clinical histotripsy studies. Early data suggest acceptable acute safety in some settings, but reports of serious events call for care and longer follow-up."
+  },
+  {
+   "id": "rbeb21db788",
+   "summary": "The authors kept Staphylococcus aureus sealed in pure water for over a decade. They report that after all cells died, membrane microspheres containing RNA and proteins appeared, which they interpret as a simpler living form."
+  },
+  {
+   "id": "r65d057a20f",
+   "summary": "The paper introduces Open-H-RF, an open dataset initiative for raw ultrasound channel data. It holds about 40 TB across 19,332 acquisitions from 39 institutions, covering live, phantom and simulated data."
+  },
+  {
+   "id": "r600ea885bd",
+   "summary": ""
+  },
+  {
+   "id": "r1dce487d14",
+   "summary": "Researchers derived formulas for harmonic pressure amplitudes in media whose attenuation follows any power law. They matched simulations far better than classical expressions and reduced errors in estimating the B/A nonlinearity parameter in phantoms."
+  },
+  {
+   "id": "rd723eeb47e",
+   "summary": "The study varied histotripsy pulse duration and repetition rate in a fibrous tissue-mimicking gel. Long 1,000-cycle pulses at 10 Hz liquefied volume fastest, while short, rapid pulses caused damage but little full liquefaction."
+  },
+  {
+   "id": "r8a9158163d",
+   "summary": ""
+  },
+  {
+   "id": "r1e8f26faa4",
+   "summary": ""
+  },
+  {
+   "id": "r2cde51d717",
+   "summary": ""
+  },
+  {
+   "id": "rd1de3e319f",
+   "summary": ""
+  },
+  {
+   "id": "r9a5c9051a7",
+   "summary": ""
+  },
+  {
+   "id": "r3672b84116",
+   "summary": ""
+  },
+  {
+   "id": "rb2b55f36e8",
+   "summary": ""
+  },
+  {
+   "id": "r833d2f7487",
+   "summary": ""
+  },
+  {
+   "id": "r1daf6b45cf",
+   "summary": "This protocol describes a study of concussion in elite rugby players combining MRI with physiological, biomechanical and biofluid measures. A mobile stadium scanner allows imaging within three hours of a suspected injury."
+  },
+  {
+   "id": "rf0f5e929c6",
+   "summary": ""
+  },
+  {
+   "id": "rdef92d200a",
+   "summary": "This review looks at how ultrasound imaging supports high-intensity focused ultrasound tumor treatment from diagnosis to follow-up. It finds newer imaging methods bring clear gains, especially in temperature imaging and tissue characterization."
+  },
+  {
+   "id": "r07acd0abc3",
+   "summary": ""
+  },
+  {
+   "id": "r9370d6382c",
+   "summary": "Single-cycle histotripsy at high pulse repetition rates was tested in gel phantoms and porcine liver. Efficacy held steady from 500 to 2500 Hz, with near complete or complete ablation after 600 to 800 pulses."
+  },
+  {
+   "id": "rc6a5ef515d",
+   "summary": "The team built a miniaturized focused ultrasound device to release DNA from tissue for point-of-care testing. It extracted DNA suitable for PCR from fish and timber samples."
+  },
+  {
+   "id": "rf5767be32e",
+   "summary": "Researchers designed an adaptive frequency estimator to reduce noise in H-scan ultrasound tissue characterization. In simulations it smoothed uniform regions while keeping boundaries clear, and it was also tested in people with fatty liver."
+  },
+  {
+   "id": "r394831bdc8",
+   "summary": "A transformer model called MBFormer was developed to tell bound microbubbles from free ones in ultrasound molecular imaging. In an animal breast cancer model it reached an AUC of 0.943."
+  },
+  {
+   "id": "rc6275c8d44",
+   "summary": "The authors built a memory-saving fork of the k-Wave simulation toolbox for single-frequency focused ultrasound. An adaptive boundary condition cut simulation volume by 71% in a uterine fibroid case."
+  },
+  {
+   "id": "r349feea392",
+   "summary": "Settings for subharmonic ultrasound pressure estimation with SonoVue microbubbles were tested in a pressure chamber. Transmitting at twice the resonance frequency gave the largest change with pressure, 16 dB from 0 to 80 mmHg."
+  },
+  {
+   "id": "r2797dd5968",
+   "summary": "A pulse sequence using complementary apertures was proposed to estimate tissue nonlinearity without knowing the pressure scaling factor. In simulations, bias stayed below 1.3%."
+  },
+  {
+   "id": "r73fe8aee4f",
+   "summary": "This pilot trial project will treat canine lipomas, which are benign skin tumors, with noninvasive histotripsy focused ultrasound. It will study whether the treatment is feasible."
+  },
+  {
+   "id": "r3522dcf51a",
+   "summary": "A method called DAM-PACT improves 3D photoacoustic imaging using standard linear arrays. Simulations and phantoms showed up to four-fold better elevational resolution, and arm and palm scans showed sharper vessels."
+  },
+  {
+   "id": "r4a99722faa",
+   "summary": "A UK study tested whether making machine perfusion available increases use of high-risk donor livers. Utilisation rose significantly but did not exceed the preset threshold, likely partly because some centres rarely used it."
+  }
+ ]
 }
