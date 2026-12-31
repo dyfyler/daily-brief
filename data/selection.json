@@ -1,207 +1,164 @@
 {
- "note": "Fallout from the US strikes on Cuba leads, with Russian strikes on Ukraine ahead of a New Year truce close behind.",
+ "note": "Fallout from the U.S. strikes on Cuba leads, as Washington weighs new strikes on Iran and a Russia-Ukraine holiday ceasefire takes effect.",
  "news": [
   {
-   "id": "n0bba7fba6c",
+   "id": "n2b6e3abb13",
    "topic": "World",
-   "summary": "President Trump defended the US strikes on Cuba and said Secretary of State Marco Rubio was having extremely good talks with the government there. Cuba's president has struck a defiant note.",
+   "summary": "Global criticism of the U.S. airstrikes on Cuba is growing, including from Pope Leo, while President Trump has further defended the decision. Havana was tense but calm on Wednesday.",
    "places": [
     "CU"
    ],
    "also": [
-    "n29f7d0f631",
-    "nbeb192c277",
-    "nd98852b381",
-    "nc44bea5ce0"
+    "nd9cff7636e",
+    "n332fa915e4",
+    "na185b468a6",
+    "nbf12c15f75"
    ]
   },
   {
-   "id": "n7e54d1f938",
+   "id": "nb7397cf6ea",
    "topic": "World",
-   "summary": "Russian missile strikes caused major power cuts in at least nine Ukrainian regions hours before a New Year truce, as the two sides carried out a large prisoner exchange.",
+   "summary": "Administration officials met to discuss options for new major strikes on Iran, and the Israeli military was on high alert. President Trump has not made a final decision.",
+   "places": [
+    "IR",
+    "US"
+   ],
+   "also": [
+    "n967acdc347",
+    "n2ca3fb4ee6",
+    "n6508de0a96"
+   ]
+  },
+  {
+   "id": "na7944a571d",
+   "topic": "World",
+   "summary": "A New Year ceasefire between Russia and Ukraine took effect hours after they exchanged 1,400 prisoners of war. Russian strikes had earlier disrupted water and power in parts of Ukraine.",
    "places": [
     "UA",
-    "BY"
+    "RU"
    ],
    "also": [
-    "nafc08a7ef3",
-    "n52a18bd7a5",
-    "n4304f3aa42",
-    "n4d22aa4621"
+    "n201de138a4",
+    "nb4dadb258e",
+    "nafe62c93ab",
+    "n7e54d1f938"
    ]
   },
   {
-   "id": "nbf12c15f75",
+   "id": "nbdfc6f5e80",
    "topic": "World",
-   "summary": "Much of the world criticized the US strike on Cuba but showed little will to stop it. Washington says Havana was amassing offensive weapons, while Cuba says it posed no threat.",
+   "summary": "More tankers caught fire after hitting mines in the Strait of Hormuz, as President Trump prepared to meet his team on Iran.",
    "places": [
-    "CU"
-   ],
-   "also": [
-    "n6398e1d109",
-    "n4555d0a406",
-    "na94b4c9b6b",
-    "n5e2acd5ca5"
+    "IR"
    ]
   },
   {
-   "id": "n2ae44ccb47",
-   "topic": "Politics",
-   "summary": "Democrats plan a congressional vote next week on a resolution to halt US military action in Cuba, alongside a measure to end the war with Iran.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n33974083ee",
+   "id": "nb37a47fd8e",
    "topic": "Climate",
-   "summary": "A California storm threatens heavy rain and significant flooding through New Year's Day, and some cities are calling off New Year's Eve celebrations.",
+   "summary": "A powerful California storm has forced the Rose Parade to be postponed from New Year's Day. Organizers hope to hold it on Jan. 2 but have not confirmed the date.",
    "places": [
     "US"
    ],
    "also": [
-    "nf85195df22",
-    "nab25d93141",
-    "n3ffc5fdc36",
-    "n4bd7ddb820"
+    "n8794a44963",
+    "n64abe42cc1",
+    "nf9a66d6ef8",
+    "n33974083ee"
    ]
   },
   {
-   "id": "nbfe6364796",
+   "id": "nffe8a7607a",
    "topic": "Technology",
-   "summary": "Google says an attacker used a vulnerability involving an employee credential to take copies of Gemini 4 AI code in a Christmas intrusion.",
+   "summary": "The NSA warns that without security upgrades, hackers could soon use AI to crack weaker encryption and steal secrets or money.",
    "places": [
     "US"
    ],
    "also": [
-    "n7b91e58084",
-    "n7734c5bb84",
-    "nb796b82e28"
+    "nd5d7b043ac",
+    "nf9af76133a",
+    "n41ee2e02fb"
    ]
   },
   {
-   "id": "n6ab29b8ffe",
-   "topic": "Technology",
-   "summary": "Snapchat's owner agreed to pay up to $500 million to settle US child safety claims and will add features such as daily screen-time limits for teens in some states.",
+   "id": "n24827e5351",
+   "topic": "Business",
+   "summary": "All Federal Reserve officials supported December's rate increase, and almost all expected that further increases would be needed.",
    "places": [
     "US"
    ],
    "also": [
-    "n015ff869ad",
-    "n7637db57bb",
-    "nf5337aad20",
-    "n49fd5d8ddd"
+    "n57911f0aff",
+    "n0b17234d1c"
+   ]
+  },
+  {
+   "id": "n03e74b2ca6",
+   "topic": "Business",
+   "summary": "The benchmark U.S. Treasury yield is set to end the year above 5% for the first time since 2001, driven by inflation worries and higher interest rates.",
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n9864f02f6e",
+   "topic": "World",
+   "summary": "Ukrainian special forces took part in the siege of El Fasher in Sudan alongside rebels accused of massacre. The aftermath left thousands dead.",
+   "places": [
+    "SD"
+   ]
+  },
+  {
+   "id": "ndffe61157d",
+   "topic": "World",
+   "summary": "An Israeli drone hit a Syrian passenger bus in northern Lebanon that was allegedly carrying weapons for Hezbollah.",
+   "places": [
+    "LB",
+    "IL"
+   ],
+   "also": [
+    "n482d4e76ce"
    ]
   },
   {
    "id": "nd66526ec27",
    "topic": "World",
-   "summary": "Kim Jong Un said the US attack on Cuba gives North Korea fresh reason to defend itself with a nuclear arsenal and vowed to deploy more long-range missiles.",
+   "summary": "Kim Jong-un said the U.S. attack on Cuba gives North Korea a fresh incentive to defend itself with a nuclear arsenal, and vowed to deploy more long-range missiles.",
    "places": [
     "KP"
    ],
    "also": [
-    "nb8d3234cbd",
-    "ne5540ec8b0",
-    "nc5f112a983"
+    "nc5f112a983",
+    "nb8d3234cbd"
    ]
   },
   {
-   "id": "n545b17e971",
-   "topic": "World",
-   "summary": "Seafarers have had their deadliest month since March as Iran steps up attacks in its campaign to restrict oil shipments through the Strait of Hormuz.",
-   "places": [
-    "IR",
-    "AE"
-   ],
-   "also": [
-    "n94fca295cb",
-    "nd931650689"
-   ]
-  },
-  {
-   "id": "n55fcf97920",
-   "topic": "Business",
-   "summary": "US stocks fell in light holiday trading as large technology companies such as Nvidia and Meta declined amid mounting worry about AI.",
+   "id": "n7b91e58084",
+   "topic": "Technology",
+   "summary": "Google says advanced AI code was stolen in a hack over Christmas, adding to a wave of cyberattacks linked to the rise of powerful new AI systems.",
    "places": [
     "US"
    ],
    "also": [
-    "n6cdd303f6e",
-    "n1e90c8eb08",
-    "nf4f36ccff2"
+    "n7734c5bb84"
    ]
   },
   {
-   "id": "n18877b4eeb",
-   "topic": "World",
-   "summary": "A bishop says more than 30 Christians were beheaded in the latest attacks in Mozambique, which have drawn international condemnation.",
-   "places": [
-    "MZ"
-   ],
-   "also": [
-    "n7ee1dd7527"
-   ]
-  },
-  {
-   "id": "n6a5df9158e",
-   "topic": "Politics",
-   "summary": "A federal judge said selling quick access to the president's Truth Social posts probably violates the First Amendment, but held off on an injunction.",
+   "id": "n6ab29b8ffe",
+   "topic": "Technology",
+   "summary": "Snapchat's owner agreed to pay up to $500 million to settle U.S. child safety claims and will add features such as daily screen-time limits for teens in some states.",
    "places": [
     "US"
    ],
    "also": [
-    "n06ea72d816"
-   ]
-  },
-  {
-   "id": "n35a09c6d6a",
-   "topic": "U.S.",
-   "summary": "Millions fewer people receive federal food benefits or Medicaid than a year ago, and Democrats would need Republican and presidential support to reverse that.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n58040c4176",
-   "topic": "Health",
-   "summary": "A retired nurse and local health workers are using personal relationships and a coloring book to fight measles among the Amish, where it is spreading faster than they can contain it.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n9cf65a9b5d",
-   "topic": "World",
-   "summary": "An annual Pentagon assessment says China increased its military operations around Taiwan and improved its combat ability in 2025.",
-   "places": [
-    "TW",
-    "CN"
+    "ne03152c661",
+    "n231b2bc53f",
+    "nf5337aad20"
    ]
   },
   {
    "id": "nd9cebe1d8a",
-   "topic": "Technology",
-   "summary": "Chief executives including Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai are to testify to the House Energy and Commerce Committee about AI in February.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "n0e0a5bde39"
-   ]
-  },
-  {
-   "id": "ne8489d1ec8",
-   "topic": "Technology",
-   "summary": "Engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to train the Grok chatbot until Anthropic found out and cut off access.",
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "naa817420af",
-   "topic": "Health",
-   "summary": "Reckitt Benckiser will pay up to $425 million to settle US lawsuits alleging its formulas for premature babies raised the risk of a dangerous intestinal disease.",
+   "topic": "Politics",
+   "summary": "The chief executives of major AI and tech companies, including Amodei, Altman, Musk, Zuckerberg and Pichai, will testify to a House committee about AI on Feb. 9.",
    "places": [
     "US"
    ]
@@ -209,54 +166,78 @@
   {
    "id": "n197d9d0490",
    "topic": "Health",
-   "summary": "President Trump signed a law requiring more transparency in health care prices, which also continues funding for Medicare, Medicaid and public health programs through 2027.",
+   "summary": "President Trump signed a law requiring more transparency in health care prices. It also funds Medicare, Medicaid and public health programs through 2027.",
    "places": [
     "US"
    ]
   },
   {
-   "id": "nd269b609a3",
-   "topic": "World",
-   "summary": "A building collapse in Germany killed eight people, including a seven-year-old girl. Police are investigating a resident and footage that appears to show a glow before the incident.",
+   "id": "n58040c4176",
+   "topic": "Health",
+   "summary": "A retired nurse and local health workers are using a coloring book and personal ties to fight measles among the Amish, where it is spreading faster than they can contain it.",
    "places": [
-    "DE"
-   ],
-   "also": [
-    "n85603b1457"
+    "US"
    ]
   },
   {
-   "id": "n0776528c15",
+   "id": "n7542197981",
    "topic": "World",
-   "summary": "Talks on disarming Kataib Hezbollah are advancing, signalling progress in Baghdad's effort to bring the Iran-aligned militia under state control.",
+   "summary": "President Trump's proposed ban on money transfers to Somalia threatens a lifeline for families there, who received $3.13 billion in remittances in 2025.",
    "places": [
-    "IQ"
+    "SO",
+    "US"
    ],
    "also": [
-    "nc10798eeb8"
+    "n865428c171"
    ]
   },
   {
-   "id": "n44c3aa17b8",
+   "id": "n18877b4eeb",
    "topic": "World",
-   "summary": "A Flydubai co-pilot will stand trial in the UAE on hijacking and terrorism charges, accused of planning to crash a flight to Israel with more than 170 people aboard.",
+   "summary": "A bishop says more than 30 Christians were beheaded in Mozambique, in attacks that have drawn international condemnation.",
    "places": [
-    "AE"
-   ],
-   "also": [
-    "n721941ed31",
-    "nb11bd587cf"
+    "MZ"
    ]
   },
   {
-   "id": "nd345896b31",
-   "topic": "World",
-   "summary": "Turkey has shipped out its Russian S-400 missile system, whose presence had blocked it from buying F-35 jets after years of tension with Washington.",
+   "id": "n87d9c6503f",
+   "topic": "Technology",
+   "summary": "Greece will enforce a social media ban for children under 15 from Jan. 1.",
    "places": [
-    "TR"
+    "GR"
    ],
    "also": [
-    "n25581ccada"
+    "n2ecb725308"
+   ]
+  },
+  {
+   "id": "n3d6b5fd662",
+   "topic": "World",
+   "summary": "The United Nations enters 2027 under a caretaker secretary-general for the first time in 65 years, as deadlock among divided major powers raises questions about its future.",
+   "places": [],
+   "also": [
+    "n4936b156e9"
+   ]
+  },
+  {
+   "id": "n2bc0c5a45c",
+   "topic": "U.S.",
+   "summary": "A New Mexico state commission found that institutional failure allowed Jeffrey Epstein's abuse at his ranch, which did not face the same legal scrutiny as his other homes.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n01964b4c85",
+    "n10eee96dfd",
+    "nc7f4aab3ec"
+   ]
+  },
+  {
+   "id": "n2b8ff4dc00",
+   "topic": "Climate",
+   "summary": "After a flood that killed thousands, Nepal has begun a risky project to lower four glacial lakes.",
+   "places": [
+    "NP"
    ]
   }
  ],
