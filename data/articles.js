@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-31T12:03+00:00",
+ "updated": "2026-12-31T17:03+00:00",
  "curated": true,
  "note": "Fallout from the U.S. strikes on Cuba leads, as Washington weighs new strikes on Iran and a Russia-Ukraine holiday ceasefire takes effect.",
  "news": [
