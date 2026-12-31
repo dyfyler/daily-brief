@@ -1,34 +1,88 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-31T17:03+00:00",
+ "updated": "2026-12-31T22:04+00:00",
  "curated": true,
- "note": "Fallout from the U.S. strikes on Cuba leads, as Washington weighs new strikes on Iran and a Russia-Ukraine holiday ceasefire takes effect.",
+ "note": "Iran says it is ready for war as President Trump is reported to be weighing new strikes.",
  "news": [
   {
-   "id": "n2b6e3abb13",
+   "id": "ne6628fd06b",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-   "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
-   "published": "2026-12-30T23:50+00:00",
-   "summary": "Global criticism of the U.S. airstrikes on Cuba is growing, including from Pope Leo, while President Trump has further defended the decision. Havana was tense but calm on Wednesday.",
+   "source": "New York Times",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "published": "2026-12-31T15:08+00:00",
+   "summary": "Iran's foreign minister, Abbas Araghchi, said the country is ready for war after reports that President Trump is considering new strikes.",
    "topic": "World",
    "also": [
     {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
     },
     {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
+    },
+    {
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+    }
+   ],
+   "places": [
+    "IR"
+   ]
+  },
+  {
+   "id": "n3107503c56",
+   "kind": "news",
+   "source": "BBC",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T17:53+00:00",
+   "summary": "At least 31 people are dead and dozens missing after a massive avalanche buried a village in a remote Kashmir valley. Some outlets report a death toll of 65 or more, and search and rescue work is continuing.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
     },
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaG91OFhUVlNPWU01bXR6OVBFYXVoNkxOUnA2MThTQVdjeEpMZTJEOWFNWG11ZEVRZGkya2N4bGlxejNTNnZCMzBMc3JXS2VTLURYRDY1eWpJUmh3MDQ3bm9yT2lMX1pCYmtQbTRYTWFaLWJMcG9mSDRwMXM2dEFIRUpPWG02R0YzczBFSDV6MUQ?oc=5"
+    }
+   ],
+   "places": [
+    "IN"
+   ]
+  },
+  {
+   "id": "n465c3bcf0c",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "published": "2026-12-31T16:19+00:00",
+   "summary": "The CIA assessed that Cuban-made drones could not reach the United States, two U.S. officials told CBS News.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
     }
    ],
    "places": [
@@ -36,41 +90,13 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nb7397cf6ea",
+   "id": "nfd6efd7998",
    "kind": "news",
-   "source": "New York Times",
-   "title": "Trump Weighing New Round of Major Strikes Against Iran",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-   "published": "2026-12-31T00:28+00:00",
-   "summary": "Administration officials met to discuss options for new major strikes on Iran, and the Israeli military was on high alert. President Trump has not made a final decision.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
-    },
-    {
-     "source": "Fox News",
-     "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5"
-    }
-   ],
-   "places": [
-    "IR",
-    "US"
-   ]
-  },
-  {
-   "id": "na7944a571d",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-   "published": "2026-12-31T00:56+00:00",
-   "summary": "A New Year ceasefire between Russia and Ukraine took effect hours after they exchanged 1,400 prisoners of war. Russian strikes had earlier disrupted water and power in parts of Ukraine.",
+   "source": "Al Jazeera",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "published": "2026-12-31T16:05+00:00",
+   "summary": "Russia and Ukraine swapped 700 prisoners as a New Year's truce took hold, while accusing each other of breaches. Efforts to end the war remain stalled.",
    "topic": "World",
    "also": [
     {
@@ -79,15 +105,15 @@ window.SITE_DATA = {
     },
     {
      "source": "CBS News",
-     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
     },
     {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
     }
    ],
    "places": [
@@ -96,44 +122,117 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nbdfc6f5e80",
+   "id": "n03a5f6effd",
    "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "published": "2026-12-31T00:00+00:00",
-   "summary": "More tankers caught fire after hitting mines in the Strait of Hormuz, as President Trump prepared to meet his team on Iran.",
-   "topic": "World",
-   "also": [],
+   "source": "New York Times",
+   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "published": "2026-12-31T17:04+00:00",
+   "summary": "Oil prices jumped on reports that President Trump is considering resuming attacks on Iran, a reminder of the war's economic toll.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5"
+    }
+   ],
+   "places": []
+  },
+  {
+   "id": "n9ca0ccbddc",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Trump Announces 15% Tariff on Refined Copper",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
+   "published": "2026-12-31T16:43+00:00",
+   "summary": "The Trump administration will impose a 15% tariff on refined copper imports from Jan. 1, ending more than a year of uncertainty in global metal markets.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
+    }
+   ],
    "places": [
-    "IR"
+    "US"
    ]
   },
   {
-   "id": "nb37a47fd8e",
+   "id": "n61d96335c9",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-   "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
-   "published": "2026-12-31T00:31+00:00",
-   "summary": "A powerful California storm has forced the Rose Parade to be postponed from New Year's Day. Organizers hope to hold it on Jan. 2 but have not confirmed the date.",
-   "topic": "Climate",
+   "source": "Washington Post",
+   "title": "Trump signs bill banning Chinese car sales until at least 2042",
+   "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+   "published": "2026-12-31T15:00+00:00",
+   "summary": "President Trump signed a law banning Chinese car sales in the U.S. until at least 2042. It is more expansive than earlier tariffs and regulations and can be extended.",
+   "topic": "Politics",
    "also": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "naa520129f7",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+   "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+   "published": "2026-12-31T17:31+00:00",
+   "summary": "A powerful storm is battering California, bringing evacuation orders in Los Angeles County and New Year's cancellations, with the heaviest rain expected in the south.",
+   "topic": "Climate",
+   "also": [
     {
      "source": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
     },
     {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.today.com/video/wild-weather-forces-rose-parade-to-postpone-for-first-time-ever-276136517988"
     }
    ],
    "places": [
@@ -141,141 +240,88 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nffe8a7607a",
+   "id": "nb82d26b77c",
+   "kind": "news",
+   "source": "Washington Post",
+   "title": "Trump’s allies hold New Year’s Eve session to rush president’s projects",
+   "url": "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/",
+   "published": "2026-12-31T16:16+00:00",
+   "summary": "Trump allies scheduled a New Year's Eve planning session to advance several of the president's Washington construction projects before Democrats take control of Congress.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n62383a96e7",
+   "kind": "news",
+   "source": "Washington Post",
+   "title": "Trump signs landmark aviation safety bill into law",
+   "url": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/",
+   "published": "2026-12-31T17:30+00:00",
+   "summary": "President Trump signed an aviation safety law prompted by the deadly 2025 midair collision near Reagan National Airport.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzRyOXpCUWJROFpRMzNHUV9iQ1JkdUZpa2hXajJHT1Fqc0RoajczX0s1M0RqaElfRjlyVGZFNnMydHRRTjJMbW91TktXUmZoM2o5ZjVOdnowQ1Q5SzRIeXVkVnJNTk04VEJxVHFRRF9VbWxtYTY5LVhNZkxrX3RmTXB5VjU1bmxWM2VZazhhVEVQT0E?oc=5"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/trump-signs-aviation-safety-bill-based-lessons-2025-139281984"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "neb4b58e489",
    "kind": "news",
    "source": "New York Times",
-   "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-   "published": "2026-12-30T23:00+00:00",
-   "summary": "The NSA warns that without security upgrades, hackers could soon use AI to crack weaker encryption and steal secrets or money.",
-   "topic": "Technology",
-   "also": [
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
-    },
-    {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n24827e5351",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-   "published": "2026-12-30T20:42+00:00",
-   "summary": "All Federal Reserve officials supported December's rate increase, and almost all expected that further increases would be needed.",
-   "topic": "Business",
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n03e74b2ca6",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-   "published": "2026-12-31T00:23+00:00",
-   "summary": "The benchmark U.S. Treasury yield is set to end the year above 5% for the first time since 2001, driven by inflation worries and higher interest rates.",
-   "topic": "Business",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n9864f02f6e",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre",
-   "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?mod=rss_worldnews",
-   "published": "2026-12-31T01:00+00:00",
-   "summary": "Ukrainian special forces took part in the siege of El Fasher in Sudan alongside rebels accused of massacre. The aftermath left thousands dead.",
+   "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+   "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+   "published": "2026-12-31T12:21+00:00",
+   "summary": "Al Jazeera cameraman Eltayib Hassan was among three civilians killed in drone strikes on a hotel in Sudan, as clashes with Ethiopia risk a wider conflict.",
    "topic": "World",
-   "also": [],
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+    }
+   ],
    "places": [
     "SD"
    ]
   },
   {
-   "id": "ndffe61157d",
+   "id": "n2f4c2607ee",
    "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "published": "2026-12-31T00:45+00:00",
-   "summary": "An Israeli drone hit a Syrian passenger bus in northern Lebanon that was allegedly carrying weapons for Hezbollah.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
-    }
-   ],
-   "places": [
-    "LB",
-    "IL"
-   ]
-  },
-  {
-   "id": "nd66526ec27",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "published": "2026-12-30T21:25+00:00",
-   "summary": "Kim Jong-un said the U.S. attack on Cuba gives North Korea a fresh incentive to defend itself with a nuclear arsenal, and vowed to deploy more long-range missiles.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/"
-    },
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
-    }
-   ],
-   "places": [
-    "KP"
-   ]
-  },
-  {
-   "id": "n7b91e58084",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T10:47+00:00",
-   "summary": "Google says advanced AI code was stolen in a hack over Christmas, adding to a wave of cyberattacks linked to the rise of powerful new AI systems.",
+   "source": "Wall Street Journal",
+   "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+   "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews",
+   "published": "2026-12-31T17:37+00:00",
+   "summary": "A federal judge refused requests from Meta, Google and TikTok to block parts of a California law restricting addictive social-media features for children.",
    "topic": "Technology",
-   "also": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-    }
-   ],
+   "also": [],
    "places": [
     "US"
    ]
@@ -287,20 +333,20 @@ window.SITE_DATA = {
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-30T18:02+00:00",
-   "summary": "Snapchat's owner agreed to pay up to $500 million to settle U.S. child safety claims and will add features such as daily screen-time limits for teens in some states.",
+   "summary": "Snapchat's owner agreed to pay up to $500 million in a U.S. child safety settlement and to add features such as daily screen-time limits for teens in some states.",
    "topic": "Technology",
    "also": [
     {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16?mod=pls_whats_news_us_business_f"
     },
     {
      "source": "Axios",
      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+    },
+    {
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
     }
    ],
    "places": [
@@ -308,56 +354,52 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nd9cebe1d8a",
-   "kind": "news",
-   "source": "Axios",
-   "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-   "published": "2026-12-29T15:57+00:00",
-   "summary": "The chief executives of major AI and tech companies, including Amodei, Altman, Musk, Zuckerberg and Pichai, will testify to a House committee about AI on Feb. 9.",
-   "topic": "Politics",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n197d9d0490",
+   "id": "n83dc651a73",
    "kind": "news",
    "source": "Washington Post",
-   "title": "Trump signs law requiring more transparency in health care prices",
-   "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/",
-   "published": "2026-12-29T23:01+00:00",
-   "summary": "President Trump signed a law requiring more transparency in health care prices. It also funds Medicare, Medicaid and public health programs through 2027.",
-   "topic": "Health",
-   "also": [],
+   "title": "A historic decline in crime continued in 2026. Trump wants credit.",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/",
+   "published": "2026-12-31T11:00+00:00",
+   "summary": "A historic decline in crime continued in 2026. Criminologists cite several reasons for five years of falling homicides and give the president's policies little mention.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026"
+    }
+   ],
    "places": [
     "US"
    ]
   },
   {
-   "id": "n58040c4176",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "One woman’s unlikely tool to fight measles among the Amish: A coloring book",
-   "url": "https://www.washingtonpost.com/health/2026/12/30/one-womans-unlikely-tool-fight-measles-among-amish-coloring-book/",
-   "published": "2026-12-30T10:00+00:00",
-   "summary": "A retired nurse and local health workers are using a coloring book and personal ties to fight measles among the Amish, where it is spreading faster than they can contain it.",
-   "topic": "Health",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n7542197981",
+   "id": "n754d3ce542",
    "kind": "news",
    "source": "Al Jazeera",
-   "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-   "published": "2026-12-30T19:21+00:00",
-   "summary": "President Trump's proposed ban on money transfers to Somalia threatens a lifeline for families there, who received $3.13 billion in remittances in 2025.",
-   "topic": "World",
+   "title": "US unemployment claims rise slightly as states recover from system breaches",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+   "published": "2026-12-31T15:36+00:00",
+   "summary": "U.S. jobless claims rose by 6,000 to 188,000, while continuing claims held at 1.6 million.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWhzUG5wemtuaHpQRlpvSGZQVm9pQkhaY2VMZFVmb0xhVGxGdHhMb2RtM2N2b1VRX193Y2hFMTRlcTNSa3FuUHVMdzlTYURmZWNoMWlsWG1sR3MwTGtNd1lUdzVYWlBHVkF5WkJjR1FyUG5mUElNcVVQY0lYc3BiVmtzR3JsYVc0UnIydUkxdWFBNkRkNEhITw?oc=5"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nc7c4d7576c",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-order-to-prohibit-money-transfers-to-somalia",
+   "published": "2026-12-31T03:54+00:00",
+   "summary": "President Trump signed an executive order prohibiting money transfers to Somalia, the latest step by the administration singling out migrants.",
+   "topic": "Politics",
    "also": [
     {
      "source": "New York Times",
@@ -365,7 +407,25 @@ window.SITE_DATA = {
     }
    ],
    "places": [
-    "SO",
+    "US"
+   ]
+  },
+  {
+   "id": "nc8cd7796a6",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact",
+   "published": "2026-12-31T04:32+00:00",
+   "summary": "President Trump is removing Rwanda and South Africa from the duty-free trade benefits of the African Growth and Opportunity Act.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5"
+    }
+   ],
+   "places": [
     "US"
    ]
   },
@@ -375,8 +435,8 @@ window.SITE_DATA = {
    "source": "BBC",
    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T15:35+00:00",
-   "summary": "A bishop says more than 30 Christians were beheaded in Mozambique, in attacks that have drawn international condemnation.",
+   "published": "2026-12-31T01:16+00:00",
+   "summary": "A bishop says more than 30 Christians were beheaded in Mozambique, in attacks that have drawn condemnation from countries around the world.",
    "topic": "World",
    "also": [],
    "places": [
@@ -384,90 +444,88 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n87d9c6503f",
+   "id": "n4f88a98238",
    "kind": "news",
    "source": "Al Jazeera",
-   "title": "Greece to enforce social media ban for under-15s from January 1",
-   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-   "published": "2026-12-30T20:35+00:00",
-   "summary": "Greece will enforce a social media ban for children under 15 from Jan. 1.",
+   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+   "published": "2026-12-31T16:58+00:00",
+   "summary": "Former Panama President Martinelli was sentenced to 10 years for money laundering over bribes from Brazilian construction firm Odebrecht.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "PA"
+   ]
+  },
+  {
+   "id": "n7ceea23252",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+   "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+   "published": "2026-12-31T10:01+00:00",
+   "summary": "A year ago AI seemed able only to remix its training data, but even some skeptics now say it may be generating new ideas.",
+   "topic": "Science",
+   "also": [],
+   "places": []
+  },
+  {
+   "id": "n2ecb725308",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+   "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+   "published": "2026-12-30T20:48+00:00",
+   "summary": "From Jan. 1, children under 15 in Greece will be barred from holding social media accounts.",
    "topic": "Technology",
-   "also": [
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
-    }
-   ],
+   "also": [],
    "places": [
     "GR"
    ]
   },
   {
-   "id": "n3d6b5fd662",
+   "id": "n118bb11811",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
-   "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
-   "published": "2026-12-30T19:40+00:00",
-   "summary": "The United Nations enters 2027 under a caretaker secretary-general for the first time in 65 years, as deadlock among divided major powers raises questions about its future.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDVlR2JtTFdqSERpMlVLbkUwVjI2bDIyWEk0aWxlWGt6Mzd3T1h5QWFfLVVnQTdTaEtsUVV3N1A0bWpMV3ZYMW9KdjlCdl9Lam9HSzlrUndrSFM5YjFIX18xTTY1clI5QkNHSThZMXR2RzlHWUF6ZmhQQ2VjcHpOaTRRWEFPV1lRNmt1UWw3MkxkSzBHNHJ1eWVtbkdZZy1OWVB4dVZVWjN6SFc5ZjBlVEExQUE?oc=5"
-    }
-   ],
-   "places": []
-  },
-  {
-   "id": "n2bc0c5a45c",
-   "kind": "news",
-   "source": "NPR",
-   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "published": "2026-12-30T22:44+00:00",
-   "summary": "A New Mexico state commission found that institutional failure allowed Jeffrey Epstein's abuse at his ranch, which did not face the same legal scrutiny as his other homes.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n2b8ff4dc00",
-   "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods",
-   "url": "https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews",
-   "published": "2026-12-30T18:49+00:00",
-   "summary": "After a flood that killed thousands, Nepal has begun a risky project to lower four glacial lakes.",
-   "topic": "Climate",
+   "source": "BBC",
+   "title": "Wildcats breed in England for first time in a century",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T16:30+00:00",
+   "summary": "Critically endangered wildcats released in Somerset in 2025 have bred, the first such breeding in England in a century.",
+   "topic": "Science",
    "also": [],
    "places": [
-    "NP"
+    "GB"
    ]
   }
  ],
  "research": [
   {
+   "id": "rf8f1a4f8ce",
+   "kind": "research",
+   "title": "A High-Resolution Pulse-Echo Ultrasound Tomography System for Volumetric Breast Imaging",
+   "url": "https://doi.org/10.64898/2026.12.16.774287",
+   "published": "2026-12-23",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint",
+   "authors": [
+    "Minho Song",
+    "Yutong Guo",
+    "Ning Lu",
+    "Josquin L. Foiret",
+    "Steven P. Poplack",
+    "Katherine W. Ferrara"
+   ],
+   "followed_authors": [
+    "Ning Lu"
+   ],
+   "summary": "Researchers built an upright breast imaging system that uses a 1024-element half-ring ultrasound array, a GPU platform and sound speed estimates to improve beamforming without full water immersion. It reached about 0.24 mm in-plane resolution on wire targets and acquired whole-breast volumes within seconds."
+  },
+  {
    "id": "r255148c2a6",
    "kind": "research",
    "title": "Wave-Equation Migration Velocity Analysis for Multistatic Synthetic Aperture Ultrasound",
    "url": "https://doi.org/10.1109/tuson.2026.3766685",
-   "published": "2026-12-22",
+   "published": "2026-12-19",
    "venue": "IEEE Transactions on Ultrasonics",
    "type": "article",
    "authors": [
@@ -660,6 +718,33 @@ window.SITE_DATA = {
     "Vera Khokhlova"
    ],
    "summary": "Simulations examined whether burst wave lithotripsy, used to break up urinary stones, forms shock waves. Shock fronts of up to 40 MPa could form at the focus in water while peak negative pressure stayed below 10 MPa."
+  },
+  {
+   "id": "rc0ef402148",
+   "kind": "research",
+   "title": "Repeated low-intensity focused ultrasound combined with microbubbles induces microglial profile changes in the TgF344-AD rat model of Alzheimer's disease",
+   "url": "https://doi.org/10.1016/j.expneurol.2026.116194",
+   "published": "2026-12-01",
+   "venue": "Experimental Neurology",
+   "type": "article",
+   "authors": [
+    "Laurene Abjean",
+    "Anthony Novell",
+    "Benoît Larrat",
+    "Boris Rafael Gueorguiev",
+    "Thomas Cailly",
+    "Christine Fossey",
+    "Frédéric Fabis",
+    "Rares Vincent Salomir",
+    "Stergios Tsartsalis",
+    "Benjamin B. Tournier",
+    "Philippe Millet",
+    "Kelly Ceyzériat"
+   ],
+   "followed_authors": [
+    "Anthony Novell"
+   ],
+   "summary": ""
   },
   {
    "id": "rcd8513a017",
