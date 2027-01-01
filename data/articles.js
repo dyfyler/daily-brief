@@ -1,34 +1,66 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2026-12-31T22:04+00:00",
+ "updated": "2027-01-01T12:03+00:00",
  "curated": true,
- "note": "Iran says it is ready for war as President Trump is reported to be weighing new strikes.",
+ "note": "Trump's tariff increase on Canadian autos leads, alongside rising tensions with Iran and Cuba.",
  "news": [
   {
-   "id": "ne6628fd06b",
+   "id": "ne93a91870d",
    "kind": "news",
    "source": "New York Times",
-   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "published": "2026-12-31T15:08+00:00",
-   "summary": "Iran's foreign minister, Abbas Araghchi, said the country is ready for war after reports that President Trump is considering new strikes.",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "published": "2027-01-01T01:16+00:00",
+   "summary": "President Trump is raising tariffs on Canadian cars and auto parts from 25% to 35%. Canada responded defiantly, raising the prospect of another round of retaliation.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    }
+   ],
+   "places": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "id": "n3ba7fa6b4c",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "published": "2027-01-01T00:16+00:00",
+   "summary": "Iran's foreign minister says Tehran is ready for war as the U.S. weighs its next steps. Regional diplomatic efforts are intensifying amid fears of renewed fighting.",
    "topic": "World",
    "also": [
     {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
     },
     {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
     },
     {
      "source": "Washington Post",
      "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
     },
     {
-     "source": "Fox News",
-     "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     }
    ],
    "places": [
@@ -36,53 +68,30 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n3107503c56",
+   "id": "n6064ed8b92",
    "kind": "news",
-   "source": "BBC",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T17:53+00:00",
-   "summary": "At least 31 people are dead and dozens missing after a massive avalanche buried a village in a remote Kashmir valley. Some outlets report a death toll of 65 or more, and search and rescue work is continuing.",
+   "source": "Washington Post",
+   "title": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+   "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+   "published": "2027-01-01T00:07+00:00",
+   "summary": "Cuba's leaders are defiant after the U.S. strikes as the revolution turns 68, saying they will not betray Fidel Castro's legacy even under pressure.",
    "topic": "World",
    "also": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/"
     },
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaG91OFhUVlNPWU01bXR6OVBFYXVoNkxOUnA2MThTQVdjeEpMZTJEOWFNWG11ZEVRZGkya2N4bGlxejNTNnZCMzBMc3JXS2VTLURYRDY1eWpJUmh3MDQ3bm9yT2lMX1pCYmtQbTRYTWFaLWJMcG9mSDRwMXM2dEFIRUpPWG02R0YzczBFSDV6MUQ?oc=5"
-    }
-   ],
-   "places": [
-    "IN"
-   ]
-  },
-  {
-   "id": "n465c3bcf0c",
-   "kind": "news",
-   "source": "CBS News",
-   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
-   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
-   "published": "2026-12-31T16:19+00:00",
-   "summary": "The CIA assessed that Cuban-made drones could not reach the United States, two U.S. officials told CBS News.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "places": [
@@ -90,30 +99,53 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nfd6efd7998",
+   "id": "nc9afdddb20",
    "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "published": "2026-12-31T16:05+00:00",
-   "summary": "Russia and Ukraine swapped 700 prisoners as a New Year's truce took hold, while accusing each other of breaches. Efforts to end the war remain stalled.",
+   "source": "Axios",
+   "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+   "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+   "published": "2026-12-31T23:44+00:00",
+   "summary": "President Trump directed the Justice Department to revive a largely dormant Cold War-era anti-communist law against people and organizations, as part of a probe of Cuba-linked groups.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5"
+    },
+    {
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n201de138a4",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T20:15+00:00",
+   "summary": "A 48-hour New Year's truce between Russia and Ukraine appears to be largely holding as they exchange more prisoners. Both sides claim violations, and Ukraine says three people were killed on the first day.",
    "topic": "World",
    "also": [
     {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-    },
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
     }
    ],
    "places": [
@@ -122,117 +154,58 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n03a5f6effd",
+   "id": "n57cc174002",
    "kind": "news",
-   "source": "New York Times",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "published": "2026-12-31T17:04+00:00",
-   "summary": "Oil prices jumped on reports that President Trump is considering resuming attacks on Iran, a reminder of the war's economic toll.",
-   "topic": "Business",
+   "source": "PBS NewsHour",
+   "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+   "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+   "published": "2027-01-01T00:06+00:00",
+   "summary": "In his New Year message, Chinese President Xi Jinping called on more people in Taiwan to join the cause of reunification, without giving a timeline or plans.",
+   "topic": "World",
    "also": [
     {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
-    },
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5"
-    }
-   ],
-   "places": []
-  },
-  {
-   "id": "n9ca0ccbddc",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "Trump Announces 15% Tariff on Refined Copper",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
-   "published": "2026-12-31T16:43+00:00",
-   "summary": "The Trump administration will impose a 15% tariff on refined copper imports from Jan. 1, ending more than a year of uncertainty in global metal markets.",
-   "topic": "Business",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5"
-    },
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
     },
     {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n61d96335c9",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump signs bill banning Chinese car sales until at least 2042",
-   "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
-   "published": "2026-12-31T15:00+00:00",
-   "summary": "President Trump signed a law banning Chinese car sales in the U.S. until at least 2042. It is more expansive than earlier tariffs and regulations and can be extended.",
-   "topic": "Politics",
-   "also": [
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ABC News",
-     "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5"
     },
     {
      "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+     "url": "https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160?mod=rss_worldnews"
     }
    ],
    "places": [
-    "US"
+    "CN",
+    "TW"
    ]
   },
   {
    "id": "naa520129f7",
    "kind": "news",
    "source": "New York Times",
-   "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+   "title": "California Faces Flooding as Storm Disrupts New Years Plans",
    "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
-   "published": "2026-12-31T17:31+00:00",
-   "summary": "A powerful storm is battering California, bringing evacuation orders in Los Angeles County and New Year's cancellations, with the heaviest rain expected in the south.",
+   "published": "2027-01-01T00:43+00:00",
+   "summary": "A storm has brought heavy rain, mudslides and even a tornado to Southern California, disrupting New Year's plans and postponing the Rose Parade to Saturday.",
    "topic": "Climate",
    "also": [
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
-    },
     {
      "source": "Associated Press",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5"
     },
     {
-     "source": "NBC News",
-     "url": "https://www.today.com/video/wild-weather-forces-rose-parade-to-postpone-for-first-time-ever-276136517988"
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/video/california-storms-bring-record-rain-heavy-snow-new-years-eve/"
+    },
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
     }
    ],
    "places": [
@@ -240,26 +213,182 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nb82d26b77c",
+   "id": "ndb725910aa",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump’s allies hold New Year’s Eve session to rush president’s projects",
-   "url": "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/",
-   "published": "2026-12-31T16:16+00:00",
-   "summary": "Trump allies scheduled a New Year's Eve planning session to advance several of the president's Washington construction projects before Democrats take control of Congress.",
+   "source": "PBS NewsHour",
+   "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+   "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+   "published": "2026-12-31T22:01+00:00",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+    }
+   ],
+   "places": [
+    "IN"
+   ]
+  },
+  {
+   "id": "n986330f993",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "published": "2026-12-31T23:45+00:00",
+   "summary": "The Democratic Republic of Congo and a rebel alliance announced a humanitarian pause in fighting, which could open access to areas devastated by Ebola.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5"
+    }
+   ],
+   "places": [
+    "CD"
+   ]
+  },
+  {
+   "id": "nec9d008453",
+   "kind": "news",
+   "source": "Bloomberg",
+   "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+   "published": "2026-12-31T21:42+00:00",
+   "summary": "U.S. stocks and Treasuries fell on the last day of the year as oil prices climbed, amid Middle East tensions and doubts about the technology sector.",
+   "topic": "Business",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
+    },
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n24972c0680",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Lifelong smoking ban for under-18s starts in UK",
+   "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T00:03+00:00",
+   "summary": "A UK ban now means anyone turning 18 from Friday onward can never legally be sold tobacco, part of a government aim to create a smoke-free generation.",
+   "topic": "Health",
+   "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5"
+    }
+   ],
+   "places": [
+    "GB"
+   ]
+  },
+  {
+   "id": "n80c6c21a88",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "NSA issues rare public warning on AI's threat to digital security",
+   "url": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
+   "published": "2026-12-31T23:55+00:00",
+   "summary": "The National Security Agency issued a rare public warning that advances in artificial intelligence could threaten the digital security protecting services such as online banking.",
+   "topic": "Technology",
+   "also": [],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n1540da7798",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "Virginia is 5th state to declare emergency over cyberattacks",
+   "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+   "published": "2026-12-31T19:36+00:00",
+   "summary": "Virginia became the fifth state to declare an emergency over cyberattacks, following Maryland, Kansas, Wyoming and Missouri.",
+   "topic": "Technology",
+   "also": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n01b87e92cb",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "published": "2026-12-31T23:09+00:00",
+   "summary": "In his year-end report, Chief Justice John Roberts warned of inappropriate political influence over the Supreme Court and said the judiciary deserves respect from the other branches.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "Wall Street Journal",
+     "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nc3442fbe8f",
+   "kind": "news",
+   "source": "CBS News",
+   "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+   "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+   "published": "2026-12-31T23:36+00:00",
+   "summary": "President Trump named EPA Administrator Lee Zeldin acting U.S. ambassador to the United Nations, replacing Mike Waltz. Zeldin will continue to lead the EPA.",
    "topic": "Politics",
    "also": [
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
     },
     {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
     },
     {
      "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/"
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/"
     }
    ],
    "places": [
@@ -267,26 +396,68 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n62383a96e7",
+   "id": "n99a5f0cb5a",
    "kind": "news",
-   "source": "Washington Post",
-   "title": "Trump signs landmark aviation safety bill into law",
-   "url": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/",
-   "published": "2026-12-31T17:30+00:00",
-   "summary": "President Trump signed an aviation safety law prompted by the deadly 2025 midair collision near Reagan National Airport.",
+   "source": "CBS News",
+   "title": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
+   "url": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/",
+   "published": "2027-01-01T00:52+00:00",
+   "summary": "The Justice Department is investigating a former attorney at the law firm WilmerHale for allegedly spying for China. The lawyer has denied being a spy.",
    "topic": "U.S.",
    "also": [
     {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzRyOXpCUWJROFpRMzNHUV9iQ1JkdUZpa2hXajJHT1Fqc0RoajczX0s1M0RqaElfRjlyVGZFNnMydHRRTjJMbW91TktXUmZoM2o5ZjVOdnowQ1Q5SzRIeXVkVnJNTk04VEJxVHFRRF9VbWxtYTY5LVhNZkxrX3RmTXB5VjU1bmxWM2VZazhhVEVQT0E?oc=5"
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html"
     },
     {
      "source": "ABC News",
-     "url": "https://abcnews.com/Sports/wireStory/trump-signs-aviation-safety-bill-based-lessons-2025-139281984"
+     "url": "https://abcnews.com/International/doj-probing-former-lawyer-wilmerhale-position-compromise-diplomats/story?id=139273876"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/"
     }
    ],
    "places": [
     "US"
+   ]
+  },
+  {
+   "id": "nb026af0cf9",
+   "kind": "news",
+   "source": "Reuters",
+   "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+   "published": "2026-12-31T23:15+00:00",
+   "summary": "President Trump has banned money transfers from the United States to Somalia, threatening a vital financial lifeline.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-order-to-prohibit-money-transfers-to-somalia"
+    }
+   ],
+   "places": [
+    "US",
+    "SO"
+   ]
+  },
+  {
+   "id": "nade397af5f",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T00:03+00:00",
+   "summary": "Energy costs for millions of UK households are rising 26% under a new price cap, while more than 20 million will get a one-off £100 payment.",
+   "topic": "Business",
+   "also": [],
+   "places": [
+    "GB"
    ]
   },
   {
@@ -295,7 +466,7 @@ window.SITE_DATA = {
    "source": "New York Times",
    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "published": "2026-12-31T12:21+00:00",
+   "published": "2026-12-31T19:18+00:00",
    "summary": "Al Jazeera cameraman Eltayib Hassan was among three civilians killed in drone strikes on a hotel in Sudan, as clashes with Ethiopia risk a wider conflict.",
    "topic": "World",
    "also": [
@@ -305,7 +476,7 @@ window.SITE_DATA = {
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
     }
    ],
    "places": [
@@ -313,130 +484,13 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n2f4c2607ee",
+   "id": "n9f6f8dccdd",
    "kind": "news",
-   "source": "Wall Street Journal",
-   "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
-   "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews",
-   "published": "2026-12-31T17:37+00:00",
-   "summary": "A federal judge refused requests from Meta, Google and TikTok to block parts of a California law restricting addictive social-media features for children.",
-   "topic": "Technology",
-   "also": [],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n6ab29b8ffe",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T18:02+00:00",
-   "summary": "Snapchat's owner agreed to pay up to $500 million in a U.S. child safety settlement and to add features such as daily screen-time limits for teens in some states.",
-   "topic": "Technology",
-   "also": [
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n83dc651a73",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "A historic decline in crime continued in 2026. Trump wants credit.",
-   "url": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/",
-   "published": "2026-12-31T11:00+00:00",
-   "summary": "A historic decline in crime continued in 2026. Criminologists cite several reasons for five years of falling homicides and give the president's policies little mention.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n754d3ce542",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "US unemployment claims rise slightly as states recover from system breaches",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-   "published": "2026-12-31T15:36+00:00",
-   "summary": "U.S. jobless claims rose by 6,000 to 188,000, while continuing claims held at 1.6 million.",
-   "topic": "Business",
-   "also": [
-    {
-     "source": "Associated Press",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWhzUG5wemtuaHpQRlpvSGZQVm9pQkhaY2VMZFVmb0xhVGxGdHhMb2RtM2N2b1VRX193Y2hFMTRlcTNSa3FuUHVMdzlTYURmZWNoMWlsWG1sR3MwTGtNd1lUdzVYWlBHVkF5WkJjR1FyUG5mUElNcVVQY0lYc3BiVmtzR3JsYVc0UnIydUkxdWFBNkRkNEhITw?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "nc7c4d7576c",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-order-to-prohibit-money-transfers-to-somalia",
-   "published": "2026-12-31T03:54+00:00",
-   "summary": "President Trump signed an executive order prohibiting money transfers to Somalia, the latest step by the administration singling out migrants.",
-   "topic": "Politics",
-   "also": [
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "nc8cd7796a6",
-   "kind": "news",
-   "source": "Bloomberg",
-   "title": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact",
-   "published": "2026-12-31T04:32+00:00",
-   "summary": "President Trump is removing Rwanda and South Africa from the duty-free trade benefits of the African Growth and Opportunity Act.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n18877b4eeb",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T01:16+00:00",
-   "summary": "A bishop says more than 30 Christians were beheaded in Mozambique, in attacks that have drawn condemnation from countries around the world.",
+   "source": "New York Times",
+   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "published": "2026-12-31T21:10+00:00",
+   "summary": "Islamic State militants beheaded 34 Catholics in northern Mozambique, where insurgents have attacked several churches in recent weeks, church leaders said.",
    "topic": "World",
    "also": [],
    "places": [
@@ -444,58 +498,16 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n4f88a98238",
+   "id": "n08d3cc6c32",
    "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-   "published": "2026-12-31T16:58+00:00",
-   "summary": "Former Panama President Martinelli was sentenced to 10 years for money laundering over bribes from Brazilian construction firm Odebrecht.",
-   "topic": "World",
-   "also": [],
-   "places": [
-    "PA"
-   ]
-  },
-  {
-   "id": "n7ceea23252",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-   "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
-   "published": "2026-12-31T10:01+00:00",
-   "summary": "A year ago AI seemed able only to remix its training data, but even some skeptics now say it may be generating new ideas.",
+   "source": "PBS NewsHour",
+   "title": "The growing problem of fabricated scientific research",
+   "url": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
+   "published": "2026-12-31T23:40+00:00",
+   "summary": "Thousands of scientific papers were pulled in 2026 after investigations found fabricated data, highlighting a growing research integrity problem.",
    "topic": "Science",
    "also": [],
    "places": []
-  },
-  {
-   "id": "n2ecb725308",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
-   "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
-   "published": "2026-12-30T20:48+00:00",
-   "summary": "From Jan. 1, children under 15 in Greece will be barred from holding social media accounts.",
-   "topic": "Technology",
-   "also": [],
-   "places": [
-    "GR"
-   ]
-  },
-  {
-   "id": "n118bb11811",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Wildcats breed in England for first time in a century",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T16:30+00:00",
-   "summary": "Critically endangered wildcats released in Somerset in 2025 have bred, the first such breeding in England in a century.",
-   "topic": "Science",
-   "also": [],
-   "places": [
-    "GB"
-   ]
   }
  ],
  "research": [
