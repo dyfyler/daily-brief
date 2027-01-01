@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2027-01-01T12:03+00:00",
+ "updated": "2027-01-01T17:03+00:00",
  "curated": true,
  "note": "Trump's tariff increase on Canadian autos leads, alongside rising tensions with Iran and Cuba.",
  "news": [
