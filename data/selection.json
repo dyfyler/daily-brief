@@ -1,267 +1,278 @@
 {
- "note": "U.S. intelligence briefings on Cuba's drone program lead, with Iran tensions, deadly strikes in Gaza and a Kashmir avalanche close behind.",
+ "note": "New U.S. and Israeli strikes on Iran, and Iran's retaliation against Israel, lead today's news.",
  "news": [
   {
-   "id": "n347032decf",
+   "id": "n5b236f3b35",
    "topic": "World",
-   "summary": "U.S. intelligence agencies told Congress that Cuba has been developing drones since at least 2023, with more urgency over the past year, but did not assess an imminent threat before the U.S. strike.",
-   "places": [
-    "CU"
-   ],
-   "also": [
-    "n4d8ec43b46",
-    "na97fed93f8",
-    "n240e50f898",
-    "n4c79dc53a9"
-   ]
-  },
-  {
-   "id": "n1a82df211b",
-   "topic": "World",
-   "summary": "Iran says it will host officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran as President Trump considers renewed strikes.",
+   "summary": "The U.S. and Israel launched heavy new strikes on Iran, returning to major operations after a months-long lull in the 10-month-old conflict. Trump called Iran's Revolutionary Guard a \"cancer\" that \"must be eradicated.\"",
    "places": [
     "IR"
    ],
    "also": [
-    "n009cdab673",
-    "n6779964827",
-    "n0f7c6d1f6b",
-    "n4ad020d510"
+    "n3c68307b90",
+    "n0e73b41771",
+    "n064f15eaf4",
+    "n14f734c233"
+   ]
+  },
+  {
+   "id": "n258c9fcee1",
+   "topic": "World",
+   "summary": "Loud explosions were heard in Tel Aviv and Jerusalem after the U.S. and Israel resumed strikes on Iran.",
+   "places": [
+    "IL"
+   ],
+   "also": [
+    "n3df59835a1",
+    "n0504349423",
+    "ne83dbf6224"
+   ]
+  },
+  {
+   "id": "n0cd3e4eeb1",
+   "topic": "World",
+   "summary": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern city of Mashhad, Axios reports, citing sources briefed on the operation.",
+   "places": [
+    "IR"
+   ],
+   "also": [
+    "nc1d1d09fd4",
+    "n033ae397f0",
+    "nf26949e609"
+   ]
+  },
+  {
+   "id": "n031eaf2602",
+   "topic": "Politics",
+   "summary": "Democrats, about to take control of Congress, condemned the new strikes and said they plan legislation to halt the conflict.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n916033ffab",
+    "nf6234a1c50",
+    "nd3ddb449f4"
+   ]
+  },
+  {
+   "id": "nc61786dbb8",
+   "topic": "World",
+   "summary": "Burnham urged an alternative to Iran strikes in a call with Trump, according to Downing Street. The BBC has been told British bases were not used in Friday evening's strikes.",
+   "places": [
+    "GB"
+   ],
+   "also": [
+    "n0d241df170",
+    "ne18c6eed68"
+   ]
+  },
+  {
+   "id": "n2e94832074",
+   "topic": "U.S.",
+   "summary": "U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities, but stopped short of calling the threat imminent.",
+   "places": [
+    "CU",
+    "US"
+   ],
+   "also": [
+    "n8850860350",
+    "n4c79dc53a9",
+    "n80ae4e80d1",
+    "ncf9fa036e0"
+   ]
+  },
+  {
+   "id": "n85e3859ab4",
+   "topic": "World",
+   "summary": "The head of the Cuban military complex hit by U.S. strikes said it housed up to 30 aerial and 50 naval drones, none intended for offensive use.",
+   "places": [
+    "CU"
+   ],
+   "also": [
+    "n55cd0921d6",
+    "n707866bd52",
+    "n90fec42a55"
+   ]
+  },
+  {
+   "id": "nb7d7fb2451",
+   "topic": "World",
+   "summary": "Kyiv says Russian attacks killed six in Ukraine during the New Year ceasefire. Air raid alerts sounded again after the 48-hour truce ended.",
+   "places": [
+    "UA"
+   ],
+   "also": [
+    "nf2224ab3d1",
+    "n87a2f69799",
+    "n7c32fbeb01"
    ]
   },
   {
    "id": "nb03f61a693",
    "topic": "World",
-   "summary": "Israeli attacks killed at least 18 Palestinians in Gaza, according to medics and witnesses. There have been near daily attacks since Prime Minister Gadi Eisenkot took office.",
+   "summary": "Israeli attacks killed 20 Palestinians in Gaza, according to medics and witnesses.",
    "places": [
     "PS"
    ],
    "also": [
-    "n12d2b7271a",
-    "n02a881e7f2",
-    "n3d2ab2236a",
-    "n7beec3c3a2"
+    "n3d2ab2236a"
    ]
   },
   {
-   "id": "n6fcca62ff0",
-   "topic": "World",
-   "summary": "Two avalanches in Indian-administered Kashmir have killed 72 people, and rescue work continues with many still missing.",
-   "places": [
-    "IN"
-   ],
-   "also": [
-    "nbec2e3917a",
-    "n4e2f5247ce",
-    "n02eb53c2e0",
-    "nb33749f7b1"
-   ]
-  },
-  {
-   "id": "nc0e37da304",
+   "id": "n93af656e15",
    "topic": "Climate",
-   "summary": "Another powerful winter storm hit California on New Year's Day, flooding streets, unleashing mudslides in southern areas and bringing a blizzard to the mountains.",
+   "summary": "Another powerful winter storm is hitting California, bringing flooding and tornadoes to the south after days of drenching rain.",
    "places": [
     "US"
    ],
    "also": [
+    "nd4d8897d04",
+    "n7fd5a8f3e5",
     "nf33bc30257",
-    "n1ab1f15316",
-    "n679f0db2b1",
-    "nddf6e21b04"
+    "n14e9cd9c26"
    ]
   },
   {
    "id": "nf98e7f950a",
    "topic": "Business",
-   "summary": "President Trump raised tariffs on Canadian cars and auto parts to 35%. Experts say the levies could disrupt North America's automotive sector.",
+   "summary": "Trump raised U.S. auto tariffs on Canada, escalating the trade war. Experts say the levies could disrupt North America's automotive sector.",
    "places": [
     "US",
     "CA"
    ],
    "also": [
-    "ne93a91870d",
-    "n367e391381",
-    "nf9a914f6df",
-    "n65a90f6e4e"
+    "n26ac326437",
+    "n323ca3ca24",
+    "n126ba6b5cd"
    ]
   },
   {
-   "id": "neb5acf988c",
-   "topic": "World",
-   "summary": "Ukraine's military says Russian attacks killed six people and wounded 15 despite a U.S.-brokered New Year ceasefire, with both sides alleging violations.",
+   "id": "nc7a3684619",
+   "topic": "Business",
+   "summary": "China vowed to retaliate after a U.S. law passed this week barred domestic sales of Chinese vehicles until 2042.",
    "places": [
-    "UA"
+    "US",
+    "CN"
    ],
    "also": [
-    "nb7d7fb2451",
-    "n7c32fbeb01",
-    "n9780264c24"
-   ]
-  },
-  {
-   "id": "n9bc3f06c7f",
-   "topic": "World",
-   "summary": "Lebanon's army says army and police personnel were attacked, with 24 security officers hurt, amid a monthlong standoff between the government and Hezbollah.",
-   "places": [
-    "LB"
-   ],
-   "also": [
-    "n97ea3580af",
-    "nc95e1277cf",
-    "n2909b780d5"
-   ]
-  },
-  {
-   "id": "n3ccf670547",
-   "topic": "World",
-   "summary": "Raúl Castro says Cuba will overcome obstacles, while President Trump says he expects the Castro family to leave and that all options remain on the table.",
-   "places": [
-    "CU"
-   ],
-   "also": [
-    "n297b78062d",
-    "n51f78cd398"
-   ]
-  },
-  {
-   "id": "nd061170c36",
-   "topic": "Politics",
-   "summary": "President Trump directed his administration to identify people or organizations whose support for Cuba's government could be prosecuted under a 1950s anti-communist law.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "nc9afdddb20",
-    "n51f1a9e7d8"
-   ]
-  },
-  {
-   "id": "n7a08f8fb7b",
-   "topic": "U.S.",
-   "summary": "The California Supreme Court rejected Governor Gavin Newsom's plan to empty death row, a ruling affecting about 70 percent of those on it.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "ne4ee96c66c",
-    "nf4fd034727",
-    "nb4c96393ef",
-    "n20d2588db0"
+    "n61d96335c9",
+    "nf23be3a95c"
    ]
   },
   {
    "id": "n3415137ddd",
    "topic": "Health",
-   "summary": "New laws taking effect Jan. 1 bring lower drug costs, higher minimum wages and AI rules, while Medicaid recipients face new work requirements.",
+   "summary": "New laws taking effect Jan. 1 bring lower drug costs, higher minimum wages and AI regulations. Medicaid recipients also face new work requirements.",
    "places": [
     "US"
    ],
    "also": [
     "n2c7c6f0fbe",
-    "n63b390673c",
-    "nee6c2b81f9",
+    "ne412ca0185",
     "n69d873f14f"
    ]
   },
   {
-   "id": "na577acd32b",
-   "topic": "Technology",
-   "summary": "A proposed Chinese law would require AI companies, including those serving users in China, to keep their systems from posing extreme risks.",
-   "places": [
-    "CN"
-   ]
-  },
-  {
-   "id": "n80c6c21a88",
-   "topic": "Technology",
-   "summary": "The National Security Agency warns that advances in AI could threaten the digital security protecting services such as online banking.",
-   "places": [
-    "US"
-   ],
-   "also": [
-    "nd64d6e2446",
-    "n95608bd5e2"
-   ]
-  },
-  {
-   "id": "n699c464c54",
-   "topic": "Health",
-   "summary": "Britain has banned cigarette sales to anyone born after 2008, effectively raising the legal smoking age each year to phase out smoking.",
-   "places": [
-    "GB"
-   ],
-   "also": [
-    "naf9185c8fa",
-    "ne4aa271ea1",
-    "n50c3720e6c"
-   ]
-  },
-  {
-   "id": "nade397af5f",
-   "topic": "Business",
-   "summary": "Energy bills have risen for millions as a new price cap lifts costs 26% for variable-tariff customers in England, Scotland and Wales.",
-   "places": [
-    "GB"
-   ]
-  },
-  {
-   "id": "n5d133e1c5e",
+   "id": "ne6c7493239",
    "topic": "Politics",
-   "summary": "Chief Justice John Roberts urged mutual respect as Democrats prepare to take control of Congress, warning against intimidation through verbal threats.",
+   "summary": "The new Congress convenes Sunday, putting Democrats in charge of both chambers and bringing sweeping generational change.",
    "places": [
     "US"
    ],
    "also": [
-    "nf1e8a4c420",
-    "nd9f9e4e6ac",
-    "n1a689550c8"
+    "ndb3000f56f"
+   ]
+  },
+  {
+   "id": "n8bb504f481",
+   "topic": "U.S.",
+   "summary": "A man has been charged over a box truck explosion in New York City's East Village that injured eight people, sources told CBS News. Police had earlier attributed the blast to a propane tank on a makeshift stove and said it appeared accidental.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "n56bedb179c",
+    "n812e4b1703",
+    "nb70b456987",
+    "n6ed7cfc8c2"
+   ]
+  },
+  {
+   "id": "n0e610e8db4",
+   "topic": "Health",
+   "summary": "A new British law bans tobacco sales to anyone born after Dec. 31, 2008, so those under 18 on New Year's Day face a lifetime ban.",
+   "places": [
+    "GB"
+   ],
+   "also": [
+    "n699c464c54"
+   ]
+  },
+  {
+   "id": "n4e2f5247ce",
+   "topic": "World",
+   "summary": "Rescuers in Indian-administered Kashmir have found five survivors and more than 40 bodies after an avalanche. Some residents said the local government had ignored pleas to build barriers.",
+   "places": [
+    "IN"
+   ],
+   "also": [
+    "n6193089710",
+    "n02eb53c2e0",
+    "n8da95c1ea2"
+   ]
+  },
+  {
+   "id": "nbff73eec80",
+   "topic": "World",
+   "summary": "UN peacekeepers have begun withdrawing from Lebanon after their mandate ended. The UNIFIL force had served as a buffer between Israel and Lebanon since 1978.",
+   "places": [
+    "LB"
+   ],
+   "also": []
+  },
+  {
+   "id": "nb4c96393ef",
+   "topic": "U.S.",
+   "summary": "California's Supreme Court rejected Gov. Gavin Newsom's bid to commute hundreds of death sentences before he leaves office.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nf4fd034727",
+    "n7a08f8fb7b"
+   ]
+  },
+  {
+   "id": "n3759bb3584",
+   "topic": "U.S.",
+   "summary": "A JetBlue plane landed with its nose gear up at Fort Lauderdale's airport and was evacuated. Five passengers were taken to a hospital.",
+   "places": [
+    "US"
+   ],
+   "also": [
+    "nb7f9d5b51b",
+    "n64cd82582a",
+    "n9a35cf3568",
+    "n872adbebc2"
    ]
   },
   {
    "id": "na139419a68",
    "topic": "Business",
-   "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt.",
+   "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt, another step in dismantling the developer.",
    "places": [
     "CN"
-   ]
+   ],
+   "also": []
   },
   {
-   "id": "n9f6f8dccdd",
+   "id": "n1901c2b0aa",
    "topic": "World",
-   "summary": "Islamist insurgents in northern Mozambique beheaded 34 Catholics, one of several recent attacks on churches, and Pope Leo has voiced deep sorrow.",
+   "summary": "About 25,600 people crossed to the UK in small boats in 2026, down 38 percent from 2025 and the lowest in six years, as smugglers use larger boats and new routes.",
    "places": [
-    "MZ"
+    "GB"
    ],
-   "also": [
-    "n9eafed9754",
-    "n4279fc2c71"
-   ]
-  },
-  {
-   "id": "ne461dc3757",
-   "topic": "Climate",
-   "summary": "Storm Éric hit France, disrupting holiday travel with wind, rain and snow.",
-   "places": [
-    "FR"
-   ],
-   "also": [
-    "n0e2d3e5c6f"
-   ]
-  },
-  {
-   "id": "n713a43538b",
-   "topic": "Climate",
-   "summary": "Floods and landslides have affected at least six Indonesian provinces and killed at least five people.",
-   "places": [
-    "ID"
-   ]
-  },
-  {
-   "id": "n08d3cc6c32",
-   "topic": "Science",
-   "summary": "Thousands of scientific papers were pulled in 2026 after investigations found fabricated data, drawing attention to a growing research integrity problem.",
-   "places": []
+   "also": []
   }
  ],
  "research": [

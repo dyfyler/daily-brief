@@ -1,65 +1,34 @@
 window.SITE_DATA = {
  "title": "Daily Brief",
- "updated": "2027-01-01T22:04+00:00",
+ "updated": "2027-01-02T12:03+00:00",
  "curated": true,
- "note": "U.S. intelligence briefings on Cuba's drone program lead, with Iran tensions, deadly strikes in Gaza and a Kashmir avalanche close behind.",
+ "note": "New U.S. and Israeli strikes on Iran, and Iran's retaliation against Israel, lead today's news.",
  "news": [
   {
-   "id": "n347032decf",
+   "id": "n5b236f3b35",
    "kind": "news",
    "source": "PBS NewsHour",
-   "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-   "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-   "published": "2027-01-01T16:31+00:00",
-   "summary": "U.S. intelligence agencies told Congress that Cuba has been developing drones since at least 2023, with more urgency over the past year, but did not assess an imminent threat before the U.S. strike.",
+   "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+   "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+   "published": "2027-01-01T23:16+00:00",
+   "summary": "The U.S. and Israel launched heavy new strikes on Iran, returning to major operations after a months-long lull in the 10-month-old conflict. Trump called Iran's Revolutionary Guard a \"cancer\" that \"must be eradicated.\"",
    "topic": "World",
    "also": [
     {
      "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+     "url": "https://www.cbsnews.com/video/us-and-israel-launch-new-strikes-on-iran-as-explosions-heard-across-country/"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-    },
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
-    }
-   ],
-   "places": [
-    "CU"
-   ]
-  },
-  {
-   "id": "n1a82df211b",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "published": "2027-01-01T18:08+00:00",
-   "summary": "Iran says it will host officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran as President Trump considers renewed strikes.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes"
-    },
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
     }
    ],
    "places": [
@@ -67,30 +36,208 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nb03f61a693",
+   "id": "n258c9fcee1",
    "kind": "news",
-   "source": "BBC",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T16:22+00:00",
-   "summary": "Israeli attacks killed at least 18 Palestinians in Gaza, according to medics and witnesses. There have been near daily attacks since Prime Minister Gadi Eisenkot took office.",
+   "source": "Al Jazeera",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "published": "2027-01-02T00:24+00:00",
+   "summary": "Loud explosions were heard in Tel Aviv and Jerusalem after the U.S. and Israel resumed strikes on Iran.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846"
+    },
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles"
+    }
+   ],
+   "places": [
+    "IL"
+   ]
+  },
+  {
+   "id": "n0cd3e4eeb1",
+   "kind": "news",
+   "source": "Axios",
+   "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+   "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+   "published": "2027-01-01T23:06+00:00",
+   "summary": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern city of Mashhad, Axios reports, citing sources briefed on the operation.",
    "topic": "World",
    "also": [
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5"
+    }
+   ],
+   "places": [
+    "IR"
+   ]
+  },
+  {
+   "id": "n031eaf2602",
+   "kind": "news",
+   "source": "Axios",
+   "title": "Democrats, poised for new power, slam fresh Iran strikes",
+   "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+   "published": "2027-01-02T00:18+00:00",
+   "summary": "Democrats, about to take control of Congress, condemned the new strikes and said they plan legislation to halt the conflict.",
+   "topic": "Politics",
+   "also": [
+    {
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
     },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran"
+    },
+    {
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "nc61786dbb8",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T23:42+00:00",
+   "summary": "Burnham urged an alternative to Iran strikes in a call with Trump, according to Downing Street. The BBC has been told British bases were not used in Friday evening's strikes.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5"
+    }
+   ],
+   "places": [
+    "GB"
+   ]
+  },
+  {
+   "id": "n2e94832074",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+   "published": "2027-01-01T23:50+00:00",
+   "summary": "U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities, but stopped short of calling the threat imminent.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-intelligence-chiefs-cite-cuba-threat-in-letter-to-lawmakers"
+    },
+    {
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5"
+    }
+   ],
+   "places": [
+    "CU",
+    "US"
+   ]
+  },
+  {
+   "id": "n85e3859ab4",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T18:18+00:00",
+   "summary": "The head of the Cuban military complex hit by U.S. strikes said it housed up to 30 aerial and 50 naval drones, none intended for offensive use.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jNHNPTkV5RmtNbzF5U2ZtTEJ1SFBEenJma1dWRDF0UldGNmpjRWRkYjFSSFMzTm9PXzdvdGNEa01jZlBsMTdBWVF1dDhkYVN3TV9ra205VmZLRXdwcmZUU1Z2V0N1TUU?oc=5"
+    },
+    {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5"
+    }
+   ],
+   "places": [
+    "CU"
+   ]
+  },
+  {
+   "id": "nb7d7fb2451",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T21:47+00:00",
+   "summary": "Kyiv says Russian attacks killed six in Ukraine during the New Year ceasefire. Air raid alerts sounded again after the 48-hour truce ended.",
+   "topic": "World",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    },
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5"
+    }
+   ],
+   "places": [
+    "UA"
+   ]
+  },
+  {
+   "id": "nb03f61a693",
+   "kind": "news",
+   "source": "BBC",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T22:20+00:00",
+   "summary": "Israeli attacks killed 20 Palestinians in Gaza, according to medics and witnesses.",
+   "topic": "World",
+   "also": [
     {
      "source": "Associated Press",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
     }
    ],
    "places": [
@@ -98,61 +245,30 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n6fcca62ff0",
-   "kind": "news",
-   "source": "Al Jazeera",
-   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-   "published": "2027-01-01T17:33+00:00",
-   "summary": "Two avalanches in Indian-administered Kashmir have killed 72 people, and rescue work continues with many still missing.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
-    },
-    {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5"
-    }
-   ],
-   "places": [
-    "IN"
-   ]
-  },
-  {
-   "id": "nc0e37da304",
+   "id": "n93af656e15",
    "kind": "news",
    "source": "PBS NewsHour",
-   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-   "url": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
-   "published": "2027-01-01T17:31+00:00",
-   "summary": "Another powerful winter storm hit California on New Year's Day, flooding streets, unleashing mudslides in southern areas and bringing a blizzard to the mountains.",
+   "title": "Storm system brings flooding, tornadoes to Southern California",
+   "url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+   "published": "2027-01-01T23:55+00:00",
+   "summary": "Another powerful winter storm is hitting California, bringing flooding and tornadoes to the south after days of drenching rain.",
    "topic": "Climate",
    "also": [
+    {
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+    },
     {
      "source": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ABC News",
-     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
-    },
-    {
-     "source": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5"
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/"
     }
    ],
    "places": [
@@ -166,24 +282,20 @@ window.SITE_DATA = {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T04:10+00:00",
-   "summary": "President Trump raised tariffs on Canadian cars and auto parts to 35%. Experts say the levies could disrupt North America's automotive sector.",
+   "summary": "Trump raised U.S. auto tariffs on Canada, escalating the trade war. Experts say the levies could disrupt North America's automotive sector.",
    "topic": "Business",
    "also": [
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
-    },
-    {
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
     },
     {
      "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
+     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/31/trump-raise-tariffs-canadian-cars-auto-parts-35-percent/"
     }
    ],
    "places": [
@@ -192,134 +304,27 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "neb5acf988c",
+   "id": "nc7a3684619",
    "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-   "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-   "published": "2027-01-01T17:15+00:00",
-   "summary": "Ukraine's military says Russian attacks killed six people and wounded 15 despite a U.S.-brokered New Year ceasefire, with both sides alleging violations.",
-   "topic": "World",
+   "source": "CBS News",
+   "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+   "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+   "published": "2027-01-01T22:01+00:00",
+   "summary": "China vowed to retaliate after a U.S. law passed this week barred domestic sales of Chinese vehicles until 2042.",
+   "topic": "Business",
    "also": [
     {
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5"
-    },
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html"
     }
    ],
    "places": [
-    "UA"
-   ]
-  },
-  {
-   "id": "n9bc3f06c7f",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "published": "2027-01-01T16:39+00:00",
-   "summary": "Lebanon's army says army and police personnel were attacked, with 24 security officers hurt, amid a monthlong standoff between the government and Hezbollah.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5"
-    }
-   ],
-   "places": [
-    "LB"
-   ]
-  },
-  {
-   "id": "n3ccf670547",
-   "kind": "news",
-   "source": "BBC",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T10:41+00:00",
-   "summary": "Raúl Castro says Cuba will overcome obstacles, while President Trump says he expects the Castro family to leave and that all options remain on the table.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
-    },
-    {
-     "source": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjZNcmxTXzZRWHpSZllvSDhhZkpPNEFmaEhMSGU5OGVKM2wzUk00aWRTenBQLXRFWDBhNlRVNHF0UF92LW0xaFQzUGlYTDJ4TDJTQXFlUDdBRTc4V2IxTG01Y0R5Zm1hLWVWT3ZXcnFMOHBqRFFKRlY5bkR4RWtSQnlaWGlLSjg1aXJMV19oMC1BSVh6VXJLLQ?oc=5"
-    }
-   ],
-   "places": [
-    "CU"
-   ]
-  },
-  {
-   "id": "nd061170c36",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-   "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-   "published": "2027-01-01T01:48+00:00",
-   "summary": "President Trump directed his administration to identify people or organizations whose support for Cuba's government could be prosecuted under a 1950s anti-communist law.",
-   "topic": "Politics",
-   "also": [
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
-    },
-    {
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act"
-    }
-   ],
-   "places": [
-    "US"
-   ]
-  },
-  {
-   "id": "n7a08f8fb7b",
-   "kind": "news",
-   "source": "Washington Post",
-   "title": "California Supreme Court rejects Newsom’s plans to empty death row",
-   "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
-   "published": "2027-01-01T16:12+00:00",
-   "summary": "The California Supreme Court rejected Governor Gavin Newsom's plan to empty death row, a ruling affecting about 70 percent of those on it.",
-   "topic": "U.S.",
-   "also": [
-    {
-     "source": "ABC News",
-     "url": "https://abcnews.com/US/california-supreme-court-rejects-newsoms-request-commute-death/story?id=139298472"
-    },
-    {
-     "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
-    },
-    {
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317"
-    }
-   ],
-   "places": [
-    "US"
+    "US",
+    "CN"
    ]
   },
   {
@@ -329,7 +334,7 @@ window.SITE_DATA = {
    "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
    "url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
    "published": "2027-01-01T10:00+00:00",
-   "summary": "New laws taking effect Jan. 1 bring lower drug costs, higher minimum wages and AI rules, while Medicaid recipients face new work requirements.",
+   "summary": "New laws taking effect Jan. 1 bring lower drug costs, higher minimum wages and AI regulations. Medicaid recipients also face new work requirements.",
    "topic": "Health",
    "also": [
     {
@@ -337,12 +342,8 @@ window.SITE_DATA = {
      "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
-    },
-    {
      "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/new-laws-2027-what-to-know/"
+     "url": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/"
     },
     {
      "source": "New York Times",
@@ -354,36 +355,18 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "na577acd32b",
+   "id": "ne6c7493239",
    "kind": "news",
    "source": "PBS NewsHour",
-   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
-   "published": "2027-01-01T15:22+00:00",
-   "summary": "A proposed Chinese law would require AI companies, including those serving users in China, to keep their systems from posing extreme risks.",
-   "topic": "Technology",
-   "also": [],
-   "places": [
-    "CN"
-   ]
-  },
-  {
-   "id": "n80c6c21a88",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "NSA issues rare public warning on AI's threat to digital security",
-   "url": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
-   "published": "2026-12-31T23:55+00:00",
-   "summary": "The National Security Agency warns that advances in AI could threaten the digital security protecting services such as online banking.",
-   "topic": "Technology",
+   "title": "Congress gets generational makeover as new members take office",
+   "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+   "published": "2027-01-01T23:40+00:00",
+   "summary": "The new Congress convenes Sunday, putting Democrats in charge of both chambers and bringing sweeping generational change.",
+   "topic": "Politics",
    "also": [
     {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5"
     }
    ],
    "places": [
@@ -391,26 +374,49 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n699c464c54",
+   "id": "n8bb504f481",
    "kind": "news",
-   "source": "NBC News",
-   "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
-   "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
-   "published": "2027-01-01T12:52+00:00",
-   "summary": "Britain has banned cigarette sales to anyone born after 2008, effectively raising the legal smoking age each year to phase out smoking.",
-   "topic": "Health",
+   "source": "CBS News",
+   "title": "Man charged in NYC truck explosion that injured 8, sources say",
+   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+   "published": "2027-01-02T01:10+00:00",
+   "summary": "A man has been charged over a box truck explosion in New York City's East Village that injured eight people, sources told CBS News. Police had earlier attributed the blast to a propane tank on a makeshift stove and said it appeared accidental.",
+   "topic": "U.S.",
    "also": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5"
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
     },
     {
      "source": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+     "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html"
     },
     {
-     "source": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5"
+     "source": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n0e610e8db4",
+   "kind": "news",
+   "source": "PBS NewsHour",
+   "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+   "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+   "published": "2027-01-01T21:42+00:00",
+   "summary": "A new British law bans tobacco sales to anyone born after Dec. 31, 2008, so those under 18 on New Year's Day face a lifetime ban.",
+   "topic": "Health",
+   "also": [
+    {
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
     }
    ],
    "places": [
@@ -418,40 +424,94 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "nade397af5f",
+   "id": "n4e2f5247ce",
    "kind": "news",
-   "source": "BBC",
-   "title": "Energy bills rise for millions as price cap jumps by 26%",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T10:43+00:00",
-   "summary": "Energy bills have risen for millions as a new price cap lifts costs 26% for variable-tariff customers in England, Scotland and Wales.",
-   "topic": "Business",
-   "also": [],
-   "places": [
-    "GB"
-   ]
-  },
-  {
-   "id": "n5d133e1c5e",
-   "kind": "news",
-   "source": "ABC News",
-   "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
-   "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
-   "published": "2027-01-01T01:20+00:00",
-   "summary": "Chief Justice John Roberts urged mutual respect as Democrats prepare to take control of Congress, warning against intimidation through verbal threats.",
-   "topic": "Politics",
+   "source": "New York Times",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "published": "2027-01-01T20:25+00:00",
+   "summary": "Rescuers in Indian-administered Kashmir have found five survivors and more than 40 bodies after an avalanche. Some residents said the local government had ignored pleas to build barriers.",
+   "topic": "World",
    "also": [
     {
      "source": "Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/"
+     "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/"
     },
     {
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video"
+    }
+   ],
+   "places": [
+    "IN"
+   ]
+  },
+  {
+   "id": "nbff73eec80",
+   "kind": "news",
+   "source": "Al Jazeera",
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "published": "2027-01-01T20:18+00:00",
+   "summary": "UN peacekeepers have begun withdrawing from Lebanon after their mandate ended. The UNIFIL force had served as a buffer between Israel and Lebanon since 1978.",
+   "topic": "World",
+   "also": [],
+   "places": [
+    "LB"
+   ]
+  },
+  {
+   "id": "nb4c96393ef",
+   "kind": "news",
+   "source": "NPR",
+   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+   "published": "2027-01-01T05:22+00:00",
+   "summary": "California's Supreme Court rejected Gov. Gavin Newsom's bid to commute hundreds of death sentences before he leaves office.",
+   "topic": "U.S.",
+   "also": [
+    {
      "source": "Wall Street Journal",
-     "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews"
+     "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews"
+    },
+    {
+     "source": "Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
+    }
+   ],
+   "places": [
+    "US"
+   ]
+  },
+  {
+   "id": "n3759bb3584",
+   "kind": "news",
+   "source": "New York Times",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "published": "2027-01-02T00:28+00:00",
+   "summary": "A JetBlue plane landed with its nose gear up at Fort Lauderdale's airport and was evacuated. Five passengers were taken to a hospital.",
+   "topic": "U.S.",
+   "also": [
+    {
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/"
     },
     {
      "source": "NBC News",
-     "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257"
+     "url": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413"
     }
    ],
    "places": [
@@ -465,7 +525,7 @@ window.SITE_DATA = {
    "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
    "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
    "published": "2027-01-01T04:35+00:00",
-   "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt.",
+   "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt, another step in dismantling the developer.",
    "topic": "Business",
    "also": [],
    "places": [
@@ -473,72 +533,18 @@ window.SITE_DATA = {
    ]
   },
   {
-   "id": "n9f6f8dccdd",
-   "kind": "news",
-   "source": "New York Times",
-   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "published": "2026-12-31T21:10+00:00",
-   "summary": "Islamist insurgents in northern Mozambique beheaded 34 Catholics, one of several recent attacks on churches, and Pope Leo has voiced deep sorrow.",
-   "topic": "World",
-   "also": [
-    {
-     "source": "CBS News",
-     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
-    },
-    {
-     "source": "Fox News",
-     "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
-    }
-   ],
-   "places": [
-    "MZ"
-   ]
-  },
-  {
-   "id": "ne461dc3757",
-   "kind": "news",
-   "source": "Associated Press",
-   "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
-   "published": "2027-01-01T16:38+00:00",
-   "summary": "Storm Éric hit France, disrupting holiday travel with wind, rain and snow.",
-   "topic": "Climate",
-   "also": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5"
-    }
-   ],
-   "places": [
-    "FR"
-   ]
-  },
-  {
-   "id": "n713a43538b",
+   "id": "n1901c2b0aa",
    "kind": "news",
    "source": "Al Jazeera",
-   "title": "New Year floods and landslides hit Indonesia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-   "published": "2027-01-01T17:11+00:00",
-   "summary": "Floods and landslides have affected at least six Indonesian provinces and killed at least five people.",
-   "topic": "Climate",
+   "title": "UK migrant crossings fall to lowest level in six years in 2026",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "published": "2027-01-01T22:52+00:00",
+   "summary": "About 25,600 people crossed to the UK in small boats in 2026, down 38 percent from 2025 and the lowest in six years, as smugglers use larger boats and new routes.",
+   "topic": "World",
    "also": [],
    "places": [
-    "ID"
+    "GB"
    ]
-  },
-  {
-   "id": "n08d3cc6c32",
-   "kind": "news",
-   "source": "PBS NewsHour",
-   "title": "The growing problem of fabricated scientific research",
-   "url": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-   "published": "2026-12-31T23:40+00:00",
-   "summary": "Thousands of scientific papers were pulled in 2026 after investigations found fabricated data, drawing attention to a growing research integrity problem.",
-   "topic": "Science",
-   "also": [],
-   "places": []
   }
  ],
  "research": [
